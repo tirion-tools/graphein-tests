@@ -35,6 +35,8 @@
         "from_name": "Alectra Utilities",
         "auth_verdict": "verified",
         "verified_domain": "alectrautilities.com",
+        "has_plain": true,
+        "has_html": true,
         "links": [
           {"href": "https://www.alectrautilities.com/myaccount", "text": "View bill", "source": "html"},
           {"href": "https://www.facebook.com/alectrautilities", "text": "", "source": "html"},
@@ -58,6 +60,8 @@
         "from_name": "Utility Notice",
         "auth_verdict": "verified",
         "verified_domain": "utility-notice.example",
+        "has_plain": true,
+        "has_html": true,
         "links": [
           {"href": "https://login-check-a.example/x", "text": "Verify", "source": "html"},
           {"href": "https://verify-b.example/y", "text": "Sign in", "source": "html"},
