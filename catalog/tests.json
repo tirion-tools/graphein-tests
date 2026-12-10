@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "total_tests": 1979,
-  "catalog_sha256": "9f756ab5894a32e0e1f6898a773c0b56db1f5944ad07a04ab979145a614e8410",
+  "total_tests": 1990,
+  "catalog_sha256": "c41c71e38bc6c6c8b752b664de4619806c67de820f439561533b19a74b7fd084",
   "counts_by_layer": {
-    "conformance": 157,
+    "conformance": 161,
     "cpp-e2e": 16,
     "cpp-integration": 140,
-    "cpp-unit": 822,
-    "csharp-unit": 591,
+    "cpp-unit": 827,
+    "csharp-unit": 593,
     "fuzz": 42,
     "gui-xvfb": 53,
     "integration-e2e": 1,
@@ -463,6 +463,12 @@
       "layer": "conformance",
       "suite": "mime",
       "name": "MIME-016"
+    },
+    {
+      "id": "conformance:MIME-017",
+      "layer": "conformance",
+      "suite": "mime",
+      "name": "MIME-017"
     },
     {
       "id": "conformance:PERF-001",
@@ -955,6 +961,24 @@
       "layer": "conformance",
       "suite": "ui-invariants",
       "name": "UI-019"
+    },
+    {
+      "id": "conformance:UI-020",
+      "layer": "conformance",
+      "suite": "ui-invariants",
+      "name": "UI-020"
+    },
+    {
+      "id": "conformance:UI-021",
+      "layer": "conformance",
+      "suite": "ui-invariants",
+      "name": "UI-021"
+    },
+    {
+      "id": "conformance:UI-022",
+      "layer": "conformance",
+      "suite": "ui-invariants",
+      "name": "UI-022"
     },
     {
       "id": "cpp:AccountRecord.FromWireMatchesWhatTheEngineStores",
@@ -1969,6 +1993,12 @@
       "layer": "cpp-unit",
       "suite": "Conversation",
       "name": "ExpansionFocusAndEarlierFold"
+    },
+    {
+      "id": "cpp:CopyButtonVisual.HeaderCopyMenuKeepsCopyIconsVisible",
+      "layer": "cpp-unit",
+      "suite": "CopyButtonVisual",
+      "name": "HeaderCopyMenuKeepsCopyIconsVisible"
     },
     {
       "id": "cpp:CopyButtonVisual.SenderAndRecipientHideConsistentlyAfterPointerClick",
@@ -4173,6 +4203,12 @@
       "name": "OpenUriRefusesDangerousSchemes"
     },
     {
+      "id": "cpp:Prefs.AutoSelectFirstMessageRoundTrip",
+      "layer": "cpp-unit",
+      "suite": "Prefs",
+      "name": "AutoSelectFirstMessageRoundTrip"
+    },
+    {
       "id": "cpp:Prefs.FocusedInboxOffByDefault",
       "layer": "cpp-unit",
       "suite": "Prefs",
@@ -4345,6 +4381,12 @@
       "layer": "cpp-unit",
       "suite": "Profile",
       "name": "FocusTabsSplitInboxesAndSendOverrides"
+    },
+    {
+      "id": "cpp:Profile.FolderOpenAutoSelectMode",
+      "layer": "cpp-unit",
+      "suite": "Profile",
+      "name": "FolderOpenAutoSelectMode"
     },
     {
       "id": "cpp:Profile.FolderTreeOrderAndCollapse",
@@ -6405,6 +6447,12 @@
       "name": "BackupProfileWritesThroughAWriteOnlyDescriptor"
     },
     {
+      "id": "cpp:ToolsFixture.BodyLinkUnsubscribeFallback",
+      "layer": "cpp-unit",
+      "suite": "ToolsFixture",
+      "name": "BodyLinkUnsubscribeFallback"
+    },
+    {
       "id": "cpp:ToolsFixture.ExportFolderEmlWritesStoredMessagesWithSanitizedNames",
       "layer": "cpp-unit",
       "suite": "ToolsFixture",
@@ -6619,6 +6667,12 @@
       "layer": "cpp-unit",
       "suite": "TxtWire",
       "name": "ParsesRecordsAndJoinsStrings"
+    },
+    {
+      "id": "cpp:Unsubscribe.BodyLinkFallbackHeuristics",
+      "layer": "cpp-unit",
+      "suite": "Unsubscribe",
+      "name": "BodyLinkFallbackHeuristics"
     },
     {
       "id": "cpp:Unsubscribe.MailtoParser",
@@ -8313,10 +8367,22 @@
       "name": "Backfill_AddsBlobsToATreeStoredWithout_AndSkipsDone"
     },
     {
+      "id": "csharp:PartBlobTests.Backfill_ExpandsLegacyMultipartDigestTree_Idempotently",
+      "layer": "csharp-unit",
+      "suite": "PartBlobTests",
+      "name": "Backfill_ExpandsLegacyMultipartDigestTree_Idempotently"
+    },
+    {
       "id": "csharp:PartBlobTests.LocalFoldersImport_StoresTheTreeWithBlobs",
       "layer": "csharp-unit",
       "suite": "PartBlobTests",
       "name": "LocalFoldersImport_StoresTheTreeWithBlobs"
+    },
+    {
+      "id": "csharp:PartBlobTests.MultipartDigest_ExpandsAllChildMessagesAsInlinePlainParts_WithoutHtmlHijack",
+      "layer": "csharp-unit",
+      "suite": "PartBlobTests",
+      "name": "MultipartDigest_ExpandsAllChildMessagesAsInlinePlainParts_WithoutHtmlHijack"
     },
     {
       "id": "csharp:PartBlobTests.StoredBody_HasUtf8TextAndDecodedLeafBlobs",

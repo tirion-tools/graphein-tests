@@ -4,19 +4,19 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `1979`
-- **Catalog SHA-256 (`catalog_sha256`):** `9f756ab5894a32e0e1f6898a773c0b56db1f5944ad07a04ab979145a614e8410`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `2dda1221d9bf1d86533219f32e2db34e1ba45de4c9498f5f5b4a77fa6d8330a3`
+- **Total tests:** `1990`
+- **Catalog SHA-256 (`catalog_sha256`):** `c41c71e38bc6c6c8b752b664de4619806c67de820f439561533b19a74b7fd084`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `a6fed6668f0c97921799e66dc6a678dae77b738b4819a8b4d9ef510472939787`
 
 ## Breakdown by layer
 
 | Layer | Test Count |
 | --- | ---: |
-| `conformance` | 157 |
+| `conformance` | 161 |
 | `cpp-e2e` | 16 |
 | `cpp-integration` | 140 |
-| `cpp-unit` | 822 |
-| `csharp-unit` | 591 |
+| `cpp-unit` | 827 |
+| `csharp-unit` | 593 |
 | `fuzz` | 42 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
@@ -30,12 +30,12 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | `composer-editing` | 28 |
 | `conformance` | `html-sanitizer` | 21 |
 | `conformance` | `imap-sync` | 12 |
-| `conformance` | `mime` | 16 |
+| `conformance` | `mime` | 17 |
 | `conformance` | `performance-invariants` | 8 |
 | `conformance` | `phishing` | 12 |
 | `conformance` | `redteam-security` | 23 |
 | `conformance` | `threading` | 8 |
-| `conformance` | `ui-invariants` | 19 |
+| `conformance` | `ui-invariants` | 22 |
 | `cpp-e2e` | `CertExceptionE2E` | 1 |
 | `cpp-e2e` | `DenialMatrix` | 1 |
 | `cpp-e2e` | `DevSendE2E` | 1 |
@@ -103,7 +103,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ContentPolicy` | 1 |
 | `cpp-unit` | `Controller` | 6 |
 | `cpp-unit` | `Conversation` | 1 |
-| `cpp-unit` | `CopyButtonVisual` | 1 |
+| `cpp-unit` | `CopyButtonVisual` | 2 |
 | `cpp-unit` | `CorpusSweep` | 2 |
 | `cpp-unit` | `Dates` | 2 |
 | `cpp-unit` | `DbAccountSource` | 4 |
@@ -195,10 +195,10 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `Pointer` | 2 |
 | `cpp-unit` | `PopularDomains` | 3 |
 | `cpp-unit` | `PortalOpen` | 1 |
-| `cpp-unit` | `Prefs` | 8 |
+| `cpp-unit` | `Prefs` | 9 |
 | `cpp-unit` | `PrefsRoundTrip` | 1 |
 | `cpp-unit` | `PreviewSweep` | 1 |
-| `cpp-unit` | `Profile` | 31 |
+| `cpp-unit` | `Profile` | 32 |
 | `cpp-unit` | `ProfileFolder` | 7 |
 | `cpp-unit` | `ProtectedReader` | 10 |
 | `cpp-unit` | `ProtectionChip` | 1 |
@@ -257,13 +257,13 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `TokenEndpoint` | 1 |
 | `cpp-unit` | `TokenManager` | 8 |
 | `cpp-unit` | `TokenResponse` | 6 |
-| `cpp-unit` | `ToolsFixture` | 13 |
+| `cpp-unit` | `ToolsFixture` | 14 |
 | `cpp-unit` | `TooltipState` | 4 |
 | `cpp-unit` | `TrustedAccountSource` | 1 |
 | `cpp-unit` | `TxtBroker` | 12 |
 | `cpp-unit` | `TxtNamePolicy` | 3 |
 | `cpp-unit` | `TxtWire` | 4 |
-| `cpp-unit` | `Unsubscribe` | 4 |
+| `cpp-unit` | `Unsubscribe` | 5 |
 | `cpp-unit` | `Validate` | 18 |
 | `cpp-unit` | `Vercmp` | 1 |
 | `cpp-unit` | `ViewState` | 3 |
@@ -309,7 +309,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `csharp-unit` | `OpenBodyTestEnvTests` | 2 |
 | `csharp-unit` | `OpenDraftTests` | 4 |
 | `csharp-unit` | `OutboxTests` | 20 |
-| `csharp-unit` | `PartBlobTests` | 3 |
+| `csharp-unit` | `PartBlobTests` | 5 |
 | `csharp-unit` | `PerfInvariantTests` | 4 |
 | `csharp-unit` | `PermanentDeleteTestEnvTests` | 2 |
 | `csharp-unit` | `PhishCountsTests` | 9 |

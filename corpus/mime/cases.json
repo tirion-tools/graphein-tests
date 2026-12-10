@@ -166,6 +166,19 @@
         "attachment_filenames": ["invite.ics"],
         "must_not_crash": true
       }
+    },
+    {
+      "id": "MIME-017",
+      "title": "RFC 2046 multipart/digest expands all inline message/rfc822 child messages in order without letting an HTML child hijack the digest",
+      "eml": "eml/multipart_digest_rfc822.eml",
+      "source_ref": "RFC 2046 §5.1.5 + mailing-list digests",
+      "expect": {
+        "decoded_subject": "Digest of dev-list@lists.example issue 318",
+        "min_inline_plain_parts": 4,
+        "max_inline_html_parts": 0,
+        "has_link_href": "https://code.dev.example/reviews/31801",
+        "must_not_crash": true
+      }
     }
   ]
 }

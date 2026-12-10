@@ -1,0 +1,66 @@
+From: Mailing List Digest <list-digest@lists.example>
+To: subscribers@lists.example
+Subject: Digest of dev-list@lists.example issue 318
+Date: Wed, 09 Dec 2026 12:00:00 +0000
+Message-ID: <digest-318@lists.example>
+MIME-Version: 1.0
+Content-Type: multipart/digest; boundary="digest-boundary-318"
+
+--digest-boundary-318
+Content-Type: text/plain; charset=utf-8
+
+Today's Topics:
+  1. Scheduler regression fix (Alice)
+  2. Release notes preview (Bob)
+  3. HTML announcement (Carol)
+
+--digest-boundary-318
+Content-Type: message/rfc822
+
+From: Alice <alice@dev.example>
+To: dev-list@lists.example
+Subject: Scheduler regression fix
+Date: Wed, 09 Dec 2026 10:15:00 +0000
+Message-ID: <post-1@dev.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Patch attached in https://code.dev.example/reviews/31801 for review.
+
+--digest-boundary-318
+Content-Type: message/rfc822
+
+From: Bob <bob@dev.example>
+To: dev-list@lists.example
+Subject: Release notes preview
+Date: Wed, 09 Dec 2026 11:05:00 +0000
+Message-ID: <post-2@dev.example>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="alt-post-2"
+
+--alt-post-2
+Content-Type: text/plain; charset=utf-8
+
+Plain text release notes preview for issue 318.
+
+--alt-post-2
+Content-Type: text/html; charset=utf-8
+
+<p>HTML alternative that must not hijack the entire digest.</p>
+
+--alt-post-2--
+
+--digest-boundary-318
+Content-Type: message/rfc822
+
+From: Carol <carol@dev.example>
+To: dev-list@lists.example
+Subject: HTML announcement
+Date: Wed, 09 Dec 2026 11:45:00 +0000
+Message-ID: <post-3@dev.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<p>HTML-only digest post rendered as inline text.</p>
+
+--digest-boundary-318--

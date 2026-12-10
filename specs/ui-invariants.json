@@ -228,6 +228,42 @@
       ],
       "expect": "Tab/Shift+Tab cycle directly across panes without trapping focus on vertical splitters, while F6/Shift+F6 keep all splitters keyboard-operable.",
       "graphein_test": "desktop_ui_invariants_gui + desktop_sidebar_gui"
+    },
+    {
+      "id": "UI-020",
+      "category": "reader_header",
+      "title": "Opening the reader header right-click copy menu keeps header copy icons visible without blinking out",
+      "steps": [
+        "Hover the message header so the Copy subject, Copy sender address, and Copy recipient address icons are drawn",
+        "Right-click a header field or copy button to open the header copy context menu",
+        "Verify the copy icon pixels remain drawn while the menu is open and after choosing a copy item"
+      ],
+      "expect": "Header copy buttons stay visible while the header's own context menu is open (no disappearance or blink) and header text runs render without cold-frame jumps.",
+      "graphein_test": "desktop_header_copy_gui + desktop_app_test"
+    },
+    {
+      "id": "UI-021",
+      "category": "unsubscribe_chip",
+      "title": "Verified headerless newsletters with an HTML Unsubscribe body link offer a browser-only Unsubscribe chip while blocking unauthenticated or Danger mail",
+      "steps": [
+        "Open an authenticated (verified or verified_forwarded), non-danger message with no RFC 2369 List-Unsubscribe header but a visible HTTPS HTML Unsubscribe link",
+        "Verify the Unsubscribe chip offers only the browser confirmation flow (never RFC 8058 one-click POST) and prefers the sender's domain",
+        "Verify unauthenticated messages, hidden anchors, and live or stored Danger verdicts offer no Unsubscribe chip"
+      ],
+      "expect": "Headerless verified newsletters get a safe browser-only Unsubscribe chip; RFC 2369 headers still take precedence when present; Danger and unauthenticated messages are refused.",
+      "graphein_test": "desktop_tools_test"
+    },
+    {
+      "id": "UI-022",
+      "category": "folder_navigation",
+      "title": "Folder-open selection mode is configurable in Welcome and Settings (Responsive selects first message except Junk; Manual leaves reader empty)",
+      "steps": [
+        "With auto_select_first_message = true (Responsive), switch to Inbox or Sent and verify row 0 is selected and opened",
+        "With auto_select_first_message = true, switch to Junk and verify no message is auto-opened",
+        "Switch to auto_select_first_message = false (Manual), open Inbox, and verify focus and reading pane remain empty until the user selects a message"
+      ],
+      "expect": "Users pick Responsive or Manual in Welcome and Settings -> Mail; Junk never auto-opens in either mode; Manual leaves the reader empty on folder switch.",
+      "graphein_test": "desktop_app_test"
     }
   ]
 }
