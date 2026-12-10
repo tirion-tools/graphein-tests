@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `1944`
-- **Catalog SHA-256 (`catalog_sha256`):** `30524320782286ca37d7e2ab7fb81216a5f4a350a1cb0fe58746d8fa32fa3676`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `854b215b601a96304a19994bd895b5783a9f8fa46e625735f2ad49c528276618`
+- **Total tests:** `1945`
+- **Catalog SHA-256 (`catalog_sha256`):** `c44911adc0190cf817f2cc633ded86baeb0107485a9ae65eb03b006e55ed0d18`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `ac49b0a2eb4611713f8cfd89eade23fa1774522c7e65b12a01f47013453e2ebb`
 
 ## Breakdown by layer
 
@@ -20,7 +20,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `fuzz` | 42 |
 | `gui-xvfb` | 52 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 156 |
+| `rust-unit` | 157 |
 
 ## Suites
 
@@ -401,5 +401,5 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-previewer::serve` | 1 |
 | `rust-unit` | `graphein-proto::frame` | 3 |
 | `rust-unit` | `graphein-sanitizer::extract` | 1 |
-| `rust-unit` | `graphein-sanitizer::lib` | 6 |
+| `rust-unit` | `graphein-sanitizer::lib` | 7 |
 | `rust-unit` | `graphein-sanitizer::serve` | 7 |

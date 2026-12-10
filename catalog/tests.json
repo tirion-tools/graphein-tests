@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "total_tests": 1944,
-  "catalog_sha256": "30524320782286ca37d7e2ab7fb81216a5f4a350a1cb0fe58746d8fa32fa3676",
+  "total_tests": 1945,
+  "catalog_sha256": "c44911adc0190cf817f2cc633ded86baeb0107485a9ae65eb03b006e55ed0d18",
   "counts_by_layer": {
     "conformance": 125,
     "cpp-e2e": 16,
@@ -11,7 +11,7 @@
     "fuzz": 42,
     "gui-xvfb": 52,
     "integration-e2e": 1,
-    "rust-unit": 156
+    "rust-unit": 157
   },
   "tests": [
     {
@@ -11611,6 +11611,12 @@
       "layer": "rust-unit",
       "suite": "graphein-sanitizer::lib",
       "name": "hidden_reasons_keep_their_wire_values"
+    },
+    {
+      "id": "rust:graphein-sanitizer::lib::html_sanitizer_conformance_corpus",
+      "layer": "rust-unit",
+      "suite": "graphein-sanitizer::lib",
+      "name": "html_sanitizer_conformance_corpus"
     },
     {
       "id": "rust:graphein-sanitizer::lib::images_resolve_through_the_graphein_scheme",

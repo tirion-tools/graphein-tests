@@ -8,13 +8,13 @@ Email clients parse untrusted bytes over decades-old protocols and sit in front 
 
 Every fixture in this repository is **100% synthetic and harmless**: no personal addresses, no real user correspondence, no tracking tokens, and no live malware or active exploit payloads.
 
-## Complete Test Inventory (`1,944` tests)
+## Complete Test Inventory (`1,945` tests)
 
 Every commit in Graphein's repository runs `python3 tools/test_parity.py --verify` (via `workflow-lint.sh`, `land.sh`, and CTest `test_parity`) to prove **1-to-1 parity** against this repository:
 
-- **Total tests verified:** `1,944` (see [catalog/SUMMARY.md](catalog/SUMMARY.md) for all 380+ suites and [catalog/tests.json](catalog/tests.json) for every individual test ID)
-- **Catalog SHA-256 (`catalog_sha256`):** `30524320782286ca37d7e2ab7fb81216a5f4a350a1cb0fe58746d8fa32fa3676`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `854b215b601a96304a19994bd895b5783a9f8fa46e625735f2ad49c528276618`
+- **Total tests verified:** `1,945` (see [catalog/SUMMARY.md](catalog/SUMMARY.md) for all 380+ suites and [catalog/tests.json](catalog/tests.json) for every individual test ID)
+- **Catalog SHA-256 (`catalog_sha256`):** `c44911adc0190cf817f2cc633ded86baeb0107485a9ae65eb03b006e55ed0d18`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `ac49b0a2eb4611713f8cfd89eade23fa1774522c7e65b12a01f47013453e2ebb`
 
 ### Breakdown by layer
 
@@ -22,14 +22,14 @@ Every commit in Graphein's repository runs `python3 tools/test_parity.py --verif
 | --- | ---: | --- |
 | `cpp-unit` | 821 | Desktop C++ core: phishing scorer & feeds, `MessageSignals` T17 decoder, DB queries, OAuth2/PKCE, `mailto:` parsing, account setup, certificate pinning, key management, protection chips, rules, calendar, contacts, attachments, sandbox/platform mitigations |
 | `csharp-unit` | 591 | Mail engine (.NET NativeAOT): IMAP/SMTP sync, offline journal & transient-error retry, MIME/TNEF/MBOX/CalDAV/JMAP/Sieve parsers, DKIM/SPF/DMARC/ARC signal extraction, RFC 8058 unsubscribe, conversation threading, S/MIME & OpenPGP policy |
-| `rust-unit` | 156 | Sandboxed Rust helpers: HTML sanitizer (`graphein-sanitizer`), document/archive scanner (`graphein-docscan`), image previewer (`graphein-previewer`), remote image fetcher (`graphein-fetcher`), full-text search indexer (`graphein-indexer`), PGP/crypto helper (`graphein-crypto`), Landlock/seccomp confinement |
+| `rust-unit` | 157 | Sandboxed Rust helpers: HTML sanitizer (`graphein-sanitizer`), document/archive scanner (`graphein-docscan`), image previewer (`graphein-previewer`), remote image fetcher (`graphein-fetcher`), full-text search indexer (`graphein-indexer`), PGP/crypto helper (`graphein-crypto`), Landlock/seccomp confinement |
 | `cpp-integration` | 140 | Composer model, MIME assembly, address/reply/template/spelling checks, send checks, PDF/print rasterization & portal handoff, search indexer contract, CEF renderer channel |
 | `conformance` | 125 | Portable, client-agnostic JSON/EML conformance corpus & invariants (detailed below) |
 | `gui-xvfb` | 52 | Live desktop binary driven with real X11 pointer/wheel/keyboard events (`xdotool`) and screen-reader tree verification (`AT-SPI2`) under headless `Xvfb` (plus Wayland/KWin `fcitx5` input test) |
 | `fuzz` | 42 | Coverage-guided `libFuzzer` (C/C++), `SharpFuzz` (C#), and `cargo-fuzz` (Rust) harnesses over IPC envelopes, `MessageSignals`, MIME, TNEF, MBOX, S/MIME, Sieve, CalDAV, JMAP, `mailto:`, OAuth, and sanitizer manifests |
 | `cpp-e2e` | 16 | Full sandboxed end-to-end runs against local IMAP/SMTP servers: sync acceptance, send flow, certificate exceptions, sandbox denial matrix, search pipeline |
 | `integration-e2e` | 1 | Live Dovecot ManageSieve rule-watch end-to-end verification |
-| **Total** | **1,944** | |
+| **Total** | **1,945** | |
 
 ## Portable Conformance Suites (`125` cases + `23` raw fixtures)
 
