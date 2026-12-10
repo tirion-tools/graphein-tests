@@ -1,6 +1,6 @@
 # graphein-tests
 
-Public, client-agnostic test corpus, synthetic email fixtures, security red-team specs, performance invariants, and accessibility/UI invariants for desktop email clients — maintained by [Tirion](https://tirion.tools) and executed continuously against [Graphein](https://tirion.tools/graphein).
+Public, client-agnostic test corpus, synthetic email fixtures, security red-team specs, performance invariants, accessibility/UI invariants, and the complete machine-verified test catalog for [Graphein](https://tirion.tools/graphein) — maintained by [Tirion](https://tirion.tools).
 
 ## Why this repository is public
 
@@ -8,34 +8,59 @@ Email clients parse untrusted bytes over decades-old protocols and sit in front 
 
 Every fixture in this repository is **100% synthetic and harmless**: no personal addresses, no real user correspondence, no tracking tokens, and no live malware or active exploit payloads.
 
-## Suites
+## Complete Test Inventory (`1,924` tests)
 
-| Path | Cases | Contents |
-| --- | --- | --- |
-| `corpus/phishing/cases.json` | 12 | Brand spoofing, link-text mismatch `L1`, `C3` social-footer exclusion, `&zwnj;` `C2.invisible`, remote-tool vendor `F2`, real-world false-positive regressions |
-| `corpus/html-sanitizer/cases.json` | 16 | Script/event XSS, `javascript:`/`data:`, `<base>`/`<meta>`/`<form>`, CSS/SVG/mXSS bypasses (Roundcube `WashtmlTest`), `file://`/`smb://` NTLM leak blocking, remote GIF blocking, EFAIL |
-| `corpus/redteam-security/cases.json` | 18 | EFAIL / unauthenticated CBC, signature wrapping, RLO `A5` spoofed executables, zip-slip/bombs, QR `L11` & device-code `L10`, OAuth PKCE/loopback, `mailto:` CLI injection, TLS pinning, portal-only open, Landlock/seccomp sandbox, Family Safety |
-| `corpus/mime/cases.json` & `eml/` | 10 | Duplicate `From:`/`Content-Type:` smuggling, RFC 8058 `List-Unsubscribe` one-click, 3-level nested `message/rfc822`, mixed-charset RFC 2047, RFC 2231 filename continuations, Unicode RLO bidi overrides, deep `mixed→related→alternative` |
-| `corpus/threading/cases.json` | 8 | `References:`/`In-Reply-To:`, repeated same-sender non-reply notifications not merging, out-of-order delivery, nested `RE: Fwd: Re:`, missing-root siblings, cross-account isolation |
-| `specs/ui-invariants.json` | 15 | Full-row right-click, one-click menu switch, popup hover isolation, conversation-card scroll isolation, continuous virtualized wheel scroll, Unsubscribe open-in-browser, multi-select, keyboard `Shift+F10`, `Ctrl+F` search, bidi stripping |
-| `specs/imap-sync.json` | 8 | Transient IMAP retry, mid-sync journal replay interleaving, backoff recovery, Gmail `[Gmail]/` & special-use mapping, 7-day backfill guard, `UIDVALIDITY`, `EXPUNGE` races |
-| `specs/performance-invariants.json` | 8 | Zero unindexed SQLite FK delete scans, migration parity, hot-query plans, zero serial fsync/scrub loops, zero N+1 DB loops, background worker lanes, popup hover & wrapped-run guards |
-| `specs/accessibility-invariants.json` | 10 | AT-SPI2 completeness, WCAG 2.5.8 24px targets, 100%/125%/200% reflow, focus-visible rings, 20-dialog modal focus traps, spoof-safe header copy, mouse Back, grade-5 plain language, Wayland/X11 early input |
-| `corpus/reader-fixtures/` | 7 | Byte-for-byte mirror of Graphein's synthetic HTML reader acceptance & CSP canary fixtures (`js-canary.html`, `p4-data-image.html`, `p5-fonts-media.html`, etc.) |
-| `catalog/tests.json` & `catalog/SUMMARY.md` | all | Complete machine-verified inventory of every C++, C#, Rust, GUI, E2E, fuzz, and conformance test executed in Graphein |
-| `MANIFEST.sha256` | — | Cryptographic SHA-256 manifest of every corpus, spec, fixture, and catalog file — verified in Graphein CI by `tools/test_parity.py --verify` |
-| `specs/sources-and-cross-reference.md` | — | Cross-reference to Thunderbird, Roundcube, MimeKit, Delta Chat, K-9 Mail, Geary, NeoMutt, Dovecot, and Graphein's own red-team/perf/a11y audits |
+Every commit in Graphein's repository runs `python3 tools/test_parity.py --verify` (via `workflow-lint.sh`, `land.sh`, and CTest `test_parity`) to prove **1-to-1 parity** against this repository:
 
-## Cryptographic 1-to-1 parity proof
+- **Total tests verified:** `1,924` (see [catalog/SUMMARY.md](catalog/SUMMARY.md) for all 380+ suites and [catalog/tests.json](catalog/tests.json) for every individual test ID)
+- **Catalog SHA-256 (`catalog_sha256`):** `f0480346fdd548a5739972be5f24a3d2919a9f05f0c56e49af188c65529a17b2`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `d268b79630dcf2c8006fed32de67f52933866742de0621b2cd2a5d64a05482b5`
 
-Graphein's CI runs `python3 tools/test_parity.py --verify` on every commit and pull request, proving two invariants:
-1. **Catalog equivalence:** The sorted set of every test case defined in Graphein (`catalog_sha256`) matches `catalog/tests.json` with zero missing and zero extra tests.
-2. **Byte-for-byte fixture equivalence:** Every corpus file, spec, and reader HTML fixture matches `MANIFEST.sha256` identically, and Graphein records the exact `graphein-tests` commit SHA and `manifest_sha256` in `tests/conformance/SOURCE.txt`.
+### Breakdown by layer
 
-## Validating locally
+| Layer | Tests | What it verifies |
+| --- | ---: | --- |
+| `cpp-unit` | 821 | Desktop C++ core: phishing scorer & feeds, `MessageSignals` T17 decoder, DB queries, OAuth2/PKCE, `mailto:` parsing, account setup, certificate pinning, key management, protection chips, rules, calendar, contacts, attachments, sandbox/platform mitigations |
+| `csharp-unit` | 591 | Mail engine (.NET NativeAOT): IMAP/SMTP sync, offline journal & transient-error retry, MIME/TNEF/MBOX/CalDAV/JMAP/Sieve parsers, DKIM/SPF/DMARC/ARC signal extraction, RFC 8058 unsubscribe, conversation threading, S/MIME & OpenPGP policy |
+| `rust-unit` | 156 | Sandboxed Rust helpers: HTML sanitizer (`graphein-sanitizer`), document/archive scanner (`graphein-docscan`), image previewer (`graphein-previewer`), remote image fetcher (`graphein-fetcher`), full-text search indexer (`graphein-indexer`), PGP/crypto helper (`graphein-crypto`), Landlock/seccomp confinement |
+| `cpp-integration` | 140 | Composer model, MIME assembly, address/reply/template/spelling checks, send checks, PDF/print rasterization & portal handoff, search indexer contract, CEF renderer channel |
+| `conformance` | 105 | Portable, client-agnostic JSON/EML conformance corpus & invariants (detailed below) |
+| `gui-xvfb` | 52 | Live desktop binary driven with real X11 pointer/wheel/keyboard events (`xdotool`) and screen-reader tree verification (`AT-SPI2`) under headless `Xvfb` (plus Wayland/KWin `fcitx5` input test) |
+| `fuzz` | 42 | Coverage-guided `libFuzzer` (C/C++), `SharpFuzz` (C#), and `cargo-fuzz` (Rust) harnesses over IPC envelopes, `MessageSignals`, MIME, TNEF, MBOX, S/MIME, Sieve, CalDAV, JMAP, `mailto:`, OAuth, and sanitizer manifests |
+| `cpp-e2e` | 16 | Full sandboxed end-to-end runs against local IMAP/SMTP servers: sync acceptance, send flow, certificate exceptions, sandbox denial matrix, search pipeline |
+| `integration-e2e` | 1 | Live Dovecot ManageSieve rule-watch end-to-end verification |
+| **Total** | **1,924** | |
+
+## Portable Conformance Suites (`105` cases + `17` raw fixtures)
+
+| Suite | Path | Cases | Coverage |
+| --- | --- | ---: | --- |
+| **Phishing & False Positives** | [corpus/phishing/cases.json](corpus/phishing/cases.json) | 12 | `L1` link-text mismatch Danger, `C3` HTML-only links (popular social-footer exclusion vs shady domains), `C2.invisible` `&zwnj;` (verified same-domain vs unverified attack), `F2` remote-tool vendor self-mail vs tech-support scam, real-world brand regressions (Amex `go.amex`, Amazon, Canada Post, Sentry, Alectra, Wayfair), lookalike spoofing |
+| **HTML & CSS Sanitizer** | [corpus/html-sanitizer/cases.json](corpus/html-sanitizer/cases.json) | 16 | Script & inline event XSS, `javascript:`/`vbscript:`/`data:text/html`, `<base>`/`<meta refresh>`/`<form>`, CSS `url()`/`@import`/`@font-face` tracking, SVG/MathML/`<template>`/mXSS bypasses (Roundcube `WashtmlTest`), `file://`/`smb://`/UNC NTLM leak blocking, remote GIF blocking, EFAIL dangling-tag isolation, link-manifest capture |
+| **Red-Team & Security** | [corpus/redteam-security/cases.json](corpus/redteam-security/cases.json) | 18 | EFAIL / unauthenticated OpenPGP CBC, signature-wrapping / MIME injection, RLO `U+202E` spoofed executables (`A5`), encrypted archives, zip-slip & zip-bomb bounds, QR-code phishing (`L11`), device-code lures (`L10`), Cyrillic IDN homographs (`P5`), display-name spoofing (`P3`), OAuth2 PKCE/state/loopback, `mailto:` CRLF & `attach=` rejection, TLS pinning before `NeedSecret`, portal-only external open, Landlock + seccomp sandbox, T17 decoder bounds, `--profile` refusal, Family Safety zero-content alerts, RFC 8058 DKIM gating |
+| **MIME & Header Torture** | [corpus/mime/cases.json](corpus/mime/cases.json) & [corpus/mime/eml/](corpus/mime/eml/) | 10 | 10 raw `.eml` specimens: duplicate `From:` and `Content-Type:` smuggling, RFC 8058 `List-Unsubscribe` + one-click, 3-level nested `message/rfc822`, mixed ISO-8859-1/UTF-8 RFC 2047, RFC 2231 multi-section attachment filenames, Unicode RLO `U+202E` headers, HTML-only script/unclosed tags, deep `multipart/mixed → related → alternative` |
+| **Conversation Threading** | [corpus/threading/cases.json](corpus/threading/cases.json) | 8 | Strict `In-Reply-To`/`References` chains, non-merging repeated automated notifications (`Your balance update`), `Re:` fallback within 30-day window, cross-account isolation, out-of-order delivery, nested `RE: Fwd: Re:` normalization, missing-root sibling grouping |
+| **UI & Pointer Invariants** | [specs/ui-invariants.json](specs/ui-invariants.json) | 15 | Full-row right-click (20%/50%/90% over hover actions), one-click right-click switch while another menu is open, popup hover isolation, conversation-card scroll isolation (with body positive control), continuous wheel scroll past 64-row chunk boundaries, Unsubscribe `"Open in browser…"` link gating, multi-select (`Shift`/`Ctrl`/`Ctrl+A`), keyboard `Down`/`Shift+Down`/`Shift+F10`/`Escape`, `Ctrl+F` search & restore, bidi RLO stripping, sync-failed Operations visibility & recovery, inline layout & background-worker responsiveness |
+| **IMAP & Sync Quirks** | [specs/imap-sync.json](specs/imap-sync.json) | 8 | Transient IMAP `NO` retry (`System Error (Failure)`, `[UNAVAILABLE]`, `[SERVERBUG]`), mid-sync offline journal interleaving, automatic backoff recovery clearing `Sync failed`, Gmail `[Gmail]/` prefix stripping & special-use mapping, 7-day historical backfill guard, `UIDVALIDITY` reset, server `EXPUNGE` race |
+| **Performance Invariants** | [specs/performance-invariants.json](specs/performance-invariants.json) | 8 | Zero unindexed SQLite FK delete `SCAN`s, migration-vs-schema index parity, hot-query `EXPLAIN QUERY PLAN` guard (zero `SCAN` / `TEMP B-TREE`), zero serial fsync/scrub/prune loops in mail engine, zero N+1 DB or `O(G^2)` loops in desktop, background worker lane isolation, `ImGuiHoveredFlags_NoPopupHierarchy`, wrapped `TextRun` inline width guard |
+| **Accessibility (WCAG 2.1 AA)** | [specs/accessibility-invariants.json](specs/accessibility-invariants.json) | 10 | AT-SPI2 tree completeness, WCAG 2.5.8 24×24 px targets at 100% & 200%, 100%/125%/200% text reflow without pane drift, pointer vs keyboard focus-visible rings, 20-dialog modal focus traps & opener restoration, spoof-safe header copy to X11 `CLIPBOARD`, mouse Back button (button 8), grade-5 plain-language string lint, X11/Wayland `fcitx5` early input, clicking dialog buttons while text inputs hold focus |
+| **Reader HTML Canaries** | [corpus/reader-fixtures/](corpus/reader-fixtures/) | 7 files | Byte-for-byte mirror of Graphein's synthetic renderer CSP & security canaries (`js-canary.html`, `p4-data-image.html`, `p5-fonts-media.html`, `link-focus.html`, `long-scroll.html`, `reader-features.html`, `resources.html`) |
+
+See [specs/sources-and-cross-reference.md](specs/sources-and-cross-reference.md) for the upstream mapping to Thunderbird (`comm-central`), Roundcube (`WashtmlTest`), MimeKit, Delta Chat, K-9 Mail, Geary, NeoMutt, and Dovecot.
+
+## Verifying locally
+
+Verify schema integrity, privacy/synthetic-domain hygiene, `catalog_sha256`, and byte-for-byte `MANIFEST.sha256` hashes:
 
 ```bash
 python3 tools/validate.py
+sha256sum -c MANIFEST.sha256
+```
+
+To verify that a Graphein build's tests match this repository 1-to-1, compare `manifest_sha256` and `catalog_sha256` printed by Graphein's CI (`tools/test_parity.py --verify` / `tests/conformance/SOURCE.txt`) against:
+
+```bash
+sha256sum MANIFEST.sha256
 ```
 
 ## Contributing a test case
