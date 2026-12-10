@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 1974,
-  "catalog_sha256": "c66c47adfc1c665502276790a3f959fdb8298c6272dff51bd7a81b2d796a7116",
+  "total_tests": 1979,
+  "catalog_sha256": "9f756ab5894a32e0e1f6898a773c0b56db1f5944ad07a04ab979145a614e8410",
   "counts_by_layer": {
-    "conformance": 153,
+    "conformance": 157,
     "cpp-e2e": 16,
     "cpp-integration": 140,
-    "cpp-unit": 821,
+    "cpp-unit": 822,
     "csharp-unit": 591,
     "fuzz": 42,
     "gui-xvfb": 53,
@@ -931,6 +931,30 @@
       "layer": "conformance",
       "suite": "ui-invariants",
       "name": "UI-015"
+    },
+    {
+      "id": "conformance:UI-016",
+      "layer": "conformance",
+      "suite": "ui-invariants",
+      "name": "UI-016"
+    },
+    {
+      "id": "conformance:UI-017",
+      "layer": "conformance",
+      "suite": "ui-invariants",
+      "name": "UI-017"
+    },
+    {
+      "id": "conformance:UI-018",
+      "layer": "conformance",
+      "suite": "ui-invariants",
+      "name": "UI-018"
+    },
+    {
+      "id": "conformance:UI-019",
+      "layer": "conformance",
+      "suite": "ui-invariants",
+      "name": "UI-019"
     },
     {
       "id": "cpp:AccountRecord.FromWireMatchesWhatTheEngineStores",
@@ -4447,6 +4471,12 @@
       "layer": "cpp-unit",
       "suite": "Profile",
       "name": "SearchResultsSelectionAndDelete"
+    },
+    {
+      "id": "cpp:Profile.SelectAllCoversUnpagedFolderAndUnifiedRows",
+      "layer": "cpp-unit",
+      "suite": "Profile",
+      "name": "SelectAllCoversUnpagedFolderAndUnifiedRows"
     },
     {
       "id": "cpp:Profile.ServerLimits",

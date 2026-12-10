@@ -178,6 +178,56 @@
       "expect": "No blank/stale reader or lost focus after deleting the open message.",
       "graphein_test": "desktop_search_delete_gui",
       "thunderbird_ref": "mail/base/test/browser/browser_threadTree.js"
+    },
+    {
+      "id": "UI-016",
+      "category": "keyboard_selection",
+      "title": "Shift+PgDown, Shift+PgUp, Shift+Home, and Shift+End extend message selection without collapsing it",
+      "steps": [
+        "Focus a row in the message list or search results",
+        "Press Shift+Page_Down to extend selection across a full page of rows",
+        "Press Shift+Page_Up to contract/extend selection upward, and Shift+Home / Shift+End to extend to list boundaries"
+      ],
+      "expect": "Every message row between anchor and target is selected (skipping date-group headers) without collapsing to a single row.",
+      "graphein_test": "desktop_ui_invariants_gui + desktop_app_test",
+      "thunderbird_ref": "mail/base/test/browser/browser_threadTree.js"
+    },
+    {
+      "id": "UI-017",
+      "category": "search_selection",
+      "title": "Search results Shift+Down keeps anchor and focus inside its section across Top hits arrival, refresh, and pagination",
+      "steps": [
+        "Start Shift+Down selection in All results while Top hits contains overlapping message IDs",
+        "Deliver asynchronous Top hits pass-2, pagination (Phase::kMore), or refresh (Phase::kRefresh) without truncating loaded pages",
+        "Press Shift+Down again and verify contiguous selection with zero skipped rows and no stale deleted IDs"
+      ],
+      "expect": "Anchor and focus remain in All results (never snapping into Top hits), loaded row depth is preserved on refresh, and Shift+Down selects every consecutive row without gaps.",
+      "graphein_test": "desktop_ui_invariants_gui + desktop_app_test"
+    },
+    {
+      "id": "UI-018",
+      "category": "folder_select_all",
+      "title": "Ctrl+A selects every message in the open folder (including unpaged rows) even when invoked immediately from the Folders pane",
+      "steps": [
+        "Click a folder in the Folders tree (e.g. Trash or Inbox with >100 messages) without clicking any individual email row",
+        "Press Ctrl+A while focus is in the Folders pane",
+        "Verify focus moves to the Messages list, every message in the folder (not only the first cached 100-row page) is selected, and bulk commands target all messages across all pages and unified accounts"
+      ],
+      "expect": "Ctrl+A from Folders selects all messages in that folder (including unpaged rows beyond page 0), focuses the Messages table, and chunks bulk operations past kMaxTargets without truncating.",
+      "graphein_test": "desktop_ui_invariants_gui + desktop_app_test"
+    },
+    {
+      "id": "UI-019",
+      "category": "keyboard_navigation",
+      "title": "Tab and Shift+Tab skip pane splitters directly between Folders, Messages, and Reader while F6 retains splitters for WCAG 2.1.1",
+      "steps": [
+        "Click a folder in the Folders tree so focus is on Folders",
+        "Press Tab once and verify focus lands directly on the Messages list without stopping on the Folder pane width splitter",
+        "Press Shift+Tab once and verify focus returns directly to Folders",
+        "Press F6 from Folders and verify the Folder pane width splitter remains keyboard-reachable for WCAG 2.1.1 pane resizing"
+      ],
+      "expect": "Tab/Shift+Tab cycle directly across panes without trapping focus on vertical splitters, while F6/Shift+F6 keep all splitters keyboard-operable.",
+      "graphein_test": "desktop_ui_invariants_gui + desktop_sidebar_gui"
     }
   ]
 }

@@ -4,18 +4,18 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `1974`
-- **Catalog SHA-256 (`catalog_sha256`):** `c66c47adfc1c665502276790a3f959fdb8298c6272dff51bd7a81b2d796a7116`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `441a8085cf760f169ac253cdae8f4a4d255cb89bbe6d3b0a268d513b048d0376`
+- **Total tests:** `1979`
+- **Catalog SHA-256 (`catalog_sha256`):** `9f756ab5894a32e0e1f6898a773c0b56db1f5944ad07a04ab979145a614e8410`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `2dda1221d9bf1d86533219f32e2db34e1ba45de4c9498f5f5b4a77fa6d8330a3`
 
 ## Breakdown by layer
 
 | Layer | Test Count |
 | --- | ---: |
-| `conformance` | 153 |
+| `conformance` | 157 |
 | `cpp-e2e` | 16 |
 | `cpp-integration` | 140 |
-| `cpp-unit` | 821 |
+| `cpp-unit` | 822 |
 | `csharp-unit` | 591 |
 | `fuzz` | 42 |
 | `gui-xvfb` | 53 |
@@ -35,7 +35,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | `phishing` | 12 |
 | `conformance` | `redteam-security` | 23 |
 | `conformance` | `threading` | 8 |
-| `conformance` | `ui-invariants` | 15 |
+| `conformance` | `ui-invariants` | 19 |
 | `cpp-e2e` | `CertExceptionE2E` | 1 |
 | `cpp-e2e` | `DenialMatrix` | 1 |
 | `cpp-e2e` | `DevSendE2E` | 1 |
@@ -198,7 +198,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `Prefs` | 8 |
 | `cpp-unit` | `PrefsRoundTrip` | 1 |
 | `cpp-unit` | `PreviewSweep` | 1 |
-| `cpp-unit` | `Profile` | 30 |
+| `cpp-unit` | `Profile` | 31 |
 | `cpp-unit` | `ProfileFolder` | 7 |
 | `cpp-unit` | `ProtectedReader` | 10 |
 | `cpp-unit` | `ProtectionChip` | 1 |
