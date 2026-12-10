@@ -1,0 +1,14 @@
+<!doctype html>
+<!-- Link interception, find, double-click selection. Layout pinned: link block at (0,0)-(200,80);
+     the word "Selectable" starts at x=10 on the line y=120..160.
+     graphein-expect: color=#3366cc min=16000 -->
+<html><head><style>
+body { margin: 0; font: 32px/40px sans-serif; color: #000; background: #fff; }
+a#l { display: block; width: 200px; height: 80px; background: #3366cc; }
+p { margin: 0 10px; }
+</style></head><body>
+<a id="l" href="https://example.org/clicked"></a>
+<p>needle one</p>
+<p>Selectable sentence for selection</p>
+<p>needle two and needle three</p>
+</body></html>

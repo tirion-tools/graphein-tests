@@ -21,7 +21,16 @@ Every fixture in this repository is **100% synthetic and harmless**: no personal
 | `specs/imap-sync.json` | 8 | Transient IMAP retry, mid-sync journal replay interleaving, backoff recovery, Gmail `[Gmail]/` & special-use mapping, 7-day backfill guard, `UIDVALIDITY`, `EXPUNGE` races |
 | `specs/performance-invariants.json` | 8 | Zero unindexed SQLite FK delete scans, migration parity, hot-query plans, zero serial fsync/scrub loops, zero N+1 DB loops, background worker lanes, popup hover & wrapped-run guards |
 | `specs/accessibility-invariants.json` | 10 | AT-SPI2 completeness, WCAG 2.5.8 24px targets, 100%/125%/200% reflow, focus-visible rings, 20-dialog modal focus traps, spoof-safe header copy, mouse Back, grade-5 plain language, Wayland/X11 early input |
+| `corpus/reader-fixtures/` | 7 | Byte-for-byte mirror of Graphein's synthetic HTML reader acceptance & CSP canary fixtures (`js-canary.html`, `p4-data-image.html`, `p5-fonts-media.html`, etc.) |
+| `catalog/tests.json` & `catalog/SUMMARY.md` | all | Complete machine-verified inventory of every C++, C#, Rust, GUI, E2E, fuzz, and conformance test executed in Graphein |
+| `MANIFEST.sha256` | — | Cryptographic SHA-256 manifest of every corpus, spec, fixture, and catalog file — verified in Graphein CI by `tools/test_parity.py --verify` |
 | `specs/sources-and-cross-reference.md` | — | Cross-reference to Thunderbird, Roundcube, MimeKit, Delta Chat, K-9 Mail, Geary, NeoMutt, Dovecot, and Graphein's own red-team/perf/a11y audits |
+
+## Cryptographic 1-to-1 parity proof
+
+Graphein's CI runs `python3 tools/test_parity.py --verify` on every commit and pull request, proving two invariants:
+1. **Catalog equivalence:** The sorted set of every test case defined in Graphein (`catalog_sha256`) matches `catalog/tests.json` with zero missing and zero extra tests.
+2. **Byte-for-byte fixture equivalence:** Every corpus file, spec, and reader HTML fixture matches `MANIFEST.sha256` identically, and Graphein records the exact `graphein-tests` commit SHA and `manifest_sha256` in `tests/conformance/SOURCE.txt`.
 
 ## Validating locally
 

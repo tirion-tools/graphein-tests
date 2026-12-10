@@ -1,0 +1,17 @@
+<!doctype html>
+<!-- Keyboard link traversal (LinkFocus, WCAG 2.1.1) with CEF accessibility off. Layout pinned: link one at
+     (20,20)-(220,60); a link that is not rendered (display:none, skipped); link two at (20,100)-(220,140); a 1540 px
+     spacer; link three at (20,1720)-(220,1760), below the 600 px viewport until LinkFocus scrolls it into view.
+     graphein-expect: color=#2a7f62 min=16000 -->
+<html><head><style>
+body { margin: 0; background: #fff; }
+a { display: block; width: 200px; height: 40px; margin: 40px 20px 0; background: #2a7f62; }
+a.first { margin-top: 20px; }
+div { height: 1540px; }
+</style></head><body>
+<a class="first" href="https://example.org/one"></a>
+<a style="display:none" href="https://example.org/hidden"></a>
+<a href="https://example.org/two"></a>
+<div></div>
+<a href="https://example.org/three"></a>
+</body></html>

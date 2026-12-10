@@ -7,6 +7,7 @@ Checks:
   3. Referenced .eml files exist and use clean synthetic domains/addresses (privacy & safety linter).
   4. No real user addresses, tracking tokens, or suspicious live personal domains slip into commits.
 """
+import hashlib
 import json
 import os
 import re
@@ -129,6 +130,40 @@ def main():
                     with open(eml_path, encoding="utf-8") as efh:
                         check_text_privacy(os.path.relpath(eml_path, ROOT), efh.read(), problems)
             total_cases += 1
+
+    # Verify MANIFEST.sha256 matches every file in corpus/, specs/, and catalog/tests.json byte-for-byte.
+    manifest_path = os.path.join(ROOT, "MANIFEST.sha256")
+    cat_path = os.path.join(ROOT, "catalog", "tests.json")
+    if os.path.isfile(manifest_path):
+        rel_paths = []
+        for sub in ("corpus", "specs"):
+            for d, dirs, names in os.walk(os.path.join(ROOT, sub)):
+                dirs[:] = sorted(dirs)
+                for name in sorted(names):
+                    rel_paths.append(os.path.relpath(os.path.join(d, name), ROOT).replace(os.sep, "/"))
+        if os.path.isfile(cat_path):
+            rel_paths.append("catalog/tests.json")
+        rel_paths.sort()
+        actual_lines = []
+        for rp in rel_paths:
+            h = hashlib.sha256()
+            with open(os.path.join(ROOT, rp), "rb") as fh:
+                h.update(fh.read())
+            actual_lines.append(f"{h.hexdigest()}  {rp}\n")
+        actual_manifest = "".join(actual_lines)
+        with open(manifest_path, encoding="utf-8") as fh:
+            recorded_manifest = fh.read()
+        if recorded_manifest != actual_manifest:
+            problems.append("MANIFEST.sha256 does not match current corpus/, specs/, and catalog/tests.json files")
+    if os.path.isfile(cat_path):
+        with open(cat_path, encoding="utf-8") as fh:
+            cat = json.load(fh)
+        ids = [t["id"] for t in cat.get("tests", [])]
+        if ids != sorted(set(ids)):
+            problems.append("catalog/tests.json test IDs must be strictly sorted and unique")
+        canonical = ("\n".join(ids) + "\n").encode("utf-8")
+        if hashlib.sha256(canonical).hexdigest() != cat.get("catalog_sha256"):
+            problems.append("catalog/tests.json catalog_sha256 does not match sorted test IDs")
 
     for p in problems:
         print("FAIL:", p)

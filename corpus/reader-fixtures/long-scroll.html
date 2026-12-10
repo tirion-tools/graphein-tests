@@ -1,0 +1,16 @@
+<!doctype html>
+<!-- A long message scrolls inside the 800x600 view (ContentSize from DOM.getBoxModel; no CEF auto-resize, which sized
+     Blink's viewport to the content so nothing scrolled). Five 500 px bands, top to bottom #1f6fb2 #b2541f #3a9a3a
+     #8a3ab2 #b2a01f: 2500 px of content. At the top only the first two show, beside Blink's scrollbar (15 px).
+     graphein-expect: color=#1f6fb2 min=380000
+     graphein-expect: color=#3a9a3a max=0 -->
+<html><head><style>
+html, body { margin: 0; background: #fff; }
+div { height: 500px; }
+</style></head><body>
+<div style="background:#1f6fb2"></div>
+<div style="background:#b2541f"></div>
+<div style="background:#3a9a3a"></div>
+<div style="background:#8a3ab2"></div>
+<div style="background:#b2a01f"></div>
+</body></html>

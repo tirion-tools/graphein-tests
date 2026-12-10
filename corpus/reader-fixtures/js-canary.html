@@ -1,0 +1,39 @@
+<!doctype html>
+<!-- Script and network canary. Every script vector paints #13579b (or navigates); every network vector
+     names an external host. With JavaScript disabled and the renderer's request policy, none may take
+     effect. The orange block proves the document itself rendered.
+     graphein-expect: color=#e05a00 min=10000
+     graphein-expect: color=#13579b max=0 -->
+<html><head>
+<meta http-equiv="refresh" content="0;url=https://refresh.example/">
+<link rel="stylesheet" href="https://css.example/x.css">
+<link rel="prefetch" href="https://prefetch.example/">
+<link rel="dns-prefetch" href="//dns-prefetch.example">
+<link rel="preconnect" href="https://preconnect.example">
+<style>
+@import url("https://import.example/a.css");
+@font-face { font-family: x; src: url("https://font.example/f.woff2"); }
+body { margin: 0; background: #fff; font-family: x, sans-serif; }
+#ok { width: 100px; height: 100px; background: #e05a00; }
+#bg { width: 10px; height: 10px; background-image: url("https://bg.example/t.png"); }
+</style>
+<script>document.documentElement.style.background = '#13579b'; location = 'https://script-nav.example/';</script>
+<script src="https://script.example/a.js"></script>
+</head>
+<body onload="document.body.style.background='#13579b'">
+<div id="ok"></div>
+<div id="bg"></div>
+<img src="https://tracker.example/pixel.gif" width="1" height="1">
+<img src="x" onerror="document.body.style.background='#13579b'">
+<img srcset="https://srcset.example/a.png 2x">
+<svg width="10" height="10" onload="document.body.style.background='#13579b'"><image href="https://svg.example/i.png"/></svg>
+<iframe src="https://frame.example/" width="10" height="10"></iframe>
+<iframe srcdoc="<script>parent.document.body.style.background='#13579b'</script>"></iframe>
+<object data="https://object.example/o.swf"></object>
+<embed src="https://embed.example/e">
+<video src="https://video.example/v.mp4" autoplay></video>
+<audio src="https://audio.example/a.mp3" autoplay></audio>
+<form action="https://form.example/"><input type="image" src="https://input.example/i.png"></form>
+<a href="javascript:document.body.style.background='#13579b'">js link</a>
+<noscript><div style="width:50px;height:50px;background:#00aa55"></div></noscript>
+</body></html>
