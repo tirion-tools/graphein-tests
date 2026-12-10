@@ -118,6 +118,66 @@
       ],
       "expect": "Interactive folder switching and message opening never queue behind background sweeps.",
       "graphein_test": "tools/check_perf_invariants.py"
+    },
+    {
+      "id": "UI-011",
+      "category": "context_menu",
+      "title": "Right-clicking inside a multi-row selection preserves selection; right-clicking outside replaces it",
+      "steps": [
+        "Select rows 0..2 with click + Shift+click",
+        "Right-click row 1 (inside selection) -> rows 0..2 stay selected and menu opens",
+        "Close menu, right-click row 4 (outside selection) -> only row 4 is selected and menu opens"
+      ],
+      "expect": "Multi-select context menu preserves bulk targets; unselected right-click switches cleanly.",
+      "graphein_test": "desktop_ui_invariants_gui + desktop_pointer_click_gui",
+      "thunderbird_ref": "mail/base/test/browser/browser_mailContext.js"
+    },
+    {
+      "id": "UI-012",
+      "category": "keyboard_navigation",
+      "title": "Keyboard-only navigation (Down, Shift+Down, Shift+F10, Escape) operates list and row menu without pointer",
+      "steps": [
+        "Focus row 0, press Down, Shift+Down to extend selection, Shift+F10 to open row menu, Escape to close"
+      ],
+      "expect": "Selection updates, context menu opens via Shift+F10, and Escape dismisses menu keeping focus in list.",
+      "graphein_test": "desktop_ui_invariants_gui",
+      "thunderbird_ref": "mail/base/test/browser/browser_mailContext.js"
+    },
+    {
+      "id": "UI-013",
+      "category": "quick_filter",
+      "title": "Quick-filter / search narrows visible list and Escape restores the full message list cleanly",
+      "steps": [
+        "Press Ctrl+F, type a search term, verify results table updates",
+        "Press Escape until back in the folder message list"
+      ],
+      "expect": "Search narrows results cleanly and clearing/escaping restores full folder list without losing rows.",
+      "graphein_test": "desktop_ui_invariants_gui + desktop_list_features_gui",
+      "thunderbird_ref": "mail/base/test/browser/browser_quickFilterBar.js"
+    },
+    {
+      "id": "UI-014",
+      "category": "spoofing_display",
+      "title": "Unicode RLO (U+202E) bidi override characters in sender or subject are stripped from list row labels",
+      "steps": [
+        "Insert a message whose subject and display name contain U+202E",
+        "Inspect AT-SPI row name in the Messages table"
+      ],
+      "expect": "Rendered row name contains zero bidi override control characters (U+202A..U+202E, U+2066..U+2069).",
+      "graphein_test": "desktop_ui_invariants_gui + desktop_list_pane_gui",
+      "thunderbird_ref": "mail/base/test/browser/browser_messageHeader.js"
+    },
+    {
+      "id": "UI-015",
+      "category": "deletion_focus",
+      "title": "Deleting the focused message advances selection and reader cleanly to the next surviving row",
+      "steps": [
+        "Select top rows in search/folder list and press Delete",
+        "Verify deleted messages move to Trash and the surviving row in focus opens in the reader"
+      ],
+      "expect": "No blank/stale reader or lost focus after deleting the open message.",
+      "graphein_test": "desktop_search_delete_gui",
+      "thunderbird_ref": "mail/base/test/browser/browser_threadTree.js"
     }
   ]
 }

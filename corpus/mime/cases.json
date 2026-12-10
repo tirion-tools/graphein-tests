@@ -31,6 +31,78 @@
         "attachment_filenames": ["invoice_2026.pdf"],
         "must_not_crash": true
       }
+    },
+    {
+      "id": "MIME-004",
+      "title": "Nested 3-level message/rfc822 forwarding chain parses cleanly without recursion crash",
+      "eml": "eml/nested_rfc822_chain.eml",
+      "thunderbird_ref": "mailnews/mime/test/unit/test_message_rfc822.js",
+      "expect": {
+        "decoded_subject": "Fwd: Quarterly Review Chain",
+        "must_not_crash": true
+      }
+    },
+    {
+      "id": "MIME-005",
+      "title": "RFC 2047 mixed ISO-8859-1 and UTF-8 encoded words decode cleanly",
+      "eml": "eml/rfc2047_mixed_charsets.eml",
+      "thunderbird_ref": "mailnews/mime/test/unit/test_rfc2047.js",
+      "expect": {
+        "decoded_subject": "Caf\u00e9 \u2014 Annual Report",
+        "from_name": "Ren\u00e9 Dupont",
+        "must_not_crash": true
+      }
+    },
+    {
+      "id": "MIME-006",
+      "title": "RFC 2231 multi-section percent-encoded attachment filename reconstructs cleanly",
+      "eml": "eml/rfc2231_continuation_filename.eml",
+      "thunderbird_ref": "mailnews/mime/test/unit/test_rfc2231.js",
+      "expect": {
+        "attachment_filenames": ["quarterly report 2026 final.pdf"],
+        "must_not_crash": true
+      }
+    },
+    {
+      "id": "MIME-007",
+      "title": "Duplicate Content-Type headers are detected as a structural smuggling anomaly",
+      "eml": "eml/duplicate_content_type.eml",
+      "thunderbird_ref": "mailnews/mime/test/unit/",
+      "expect": {
+        "structural_tricks": ["repeated_content_type"],
+        "must_not_crash": true
+      }
+    },
+    {
+      "id": "MIME-008",
+      "title": "Unicode RLO (U+202E) bidi overrides in sender and subject parse safely for UI stripping",
+      "eml": "eml/bidi_rlo_subject_sender.eml",
+      "thunderbird_ref": "mail/base/test/browser/browser_messageHeader.js",
+      "expect": {
+        "has_bidi_in_raw_subject": true,
+        "must_not_crash": true
+      }
+    },
+    {
+      "id": "MIME-009",
+      "title": "HTML-only email with script tag, javascript: URI, and unclosed tag extracts safe links and flags non-web scheme",
+      "eml": "eml/html_only_script_unclosed.eml",
+      "thunderbird_ref": "mailnews/mime/test/unit/",
+      "expect": {
+        "has_link_href": "https://publisher.example/story/42",
+        "non_web_schemes": ["javascript"],
+        "must_not_crash": true
+      }
+    },
+    {
+      "id": "MIME-010",
+      "title": "Deep multipart/mixed -> related -> alternative preserves inline CID image and real PDF attachment",
+      "eml": "eml/mixed_related_alternative.eml",
+      "thunderbird_ref": "mailnews/mime/test/unit/test_attachment_size.js",
+      "expect": {
+        "attachment_filenames": ["spec.pdf"],
+        "must_not_crash": true
+      }
     }
   ]
 }

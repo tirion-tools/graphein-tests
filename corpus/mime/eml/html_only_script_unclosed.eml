@@ -1,0 +1,14 @@
+From: "Newsletter" <news@publisher.example>
+To: reader@recipient.example
+Subject: HTML-Only With Active Script And Non-Web Link
+Date: Wed, 09 Dec 2026 15:50:00 +0000
+Message-ID: <mime-009@publisher.example>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><body>
+<h1>Weekly Digest</h1>
+<script>alert('inert')</script>
+<p>Read more at <a href="https://publisher.example/story/42">our story</a> or <a href="javascript:void(0)">inert js</a>.</p>
+<p>Unclosed paragraph tag intentionally left open
+</body></html>

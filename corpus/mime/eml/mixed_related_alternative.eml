@@ -1,0 +1,42 @@
+From: "Design Team" <design@studio.example>
+To: reader@recipient.example
+Subject: Inline CID Image Plus PDF Attachment
+Date: Wed, 09 Dec 2026 16:00:00 +0000
+Message-ID: <mime-010@studio.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix-10"
+
+--mix-10
+Content-Type: multipart/related; boundary="rel-10"
+
+--rel-10
+Content-Type: multipart/alternative; boundary="alt-10"
+
+--alt-10
+Content-Type: text/plain; charset=utf-8
+
+Plain fallback text alongside inline image and attachment.
+
+--alt-10
+Content-Type: text/html; charset=utf-8
+
+<html><body><p>Hello with inline pixel <img src="cid:logo1@studio.example" alt="Logo"></p></body></html>
+
+--alt-10--
+--rel-10
+Content-Type: image/png; name="logo.png"
+Content-ID: <logo1@studio.example>
+Content-Disposition: inline; filename="logo.png"
+Content-Transfer-Encoding: base64
+
+iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNk+A8AAQUBAScY42YAAAAASUVORK5CYII=
+
+--rel-10--
+--mix-10
+Content-Type: application/pdf; name="spec.pdf"
+Content-Disposition: attachment; filename="spec.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKJSBTcGVjIGZpeHR1cmUK
+
+--mix-10--

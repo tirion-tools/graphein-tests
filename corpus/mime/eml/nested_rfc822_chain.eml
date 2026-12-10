@@ -1,0 +1,46 @@
+From: "Alice Forwarder" <alice@sender.example>
+To: bob@recipient.example
+Subject: Fwd: Quarterly Review Chain
+Date: Wed, 09 Dec 2026 15:00:00 +0000
+Message-ID: <mime-004-outer@sender.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="outer-rfc822"
+
+--outer-rfc822
+Content-Type: text/plain; charset=utf-8
+
+Forwarding the inner chain for review.
+
+--outer-rfc822
+Content-Type: message/rfc822
+Content-Disposition: inline
+
+From: "Carol Middle" <carol@partner.example>
+To: alice@sender.example
+Subject: Fwd: Original Note
+Date: Tue, 08 Dec 2026 11:00:00 +0000
+Message-ID: <mime-004-mid@partner.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mid-rfc822"
+
+--mid-rfc822
+Content-Type: text/plain; charset=utf-8
+
+See innermost message below.
+
+--mid-rfc822
+Content-Type: message/rfc822
+Content-Disposition: inline
+
+From: "Dave Origin" <dave@origin.example>
+To: carol@partner.example
+Subject: Original Note
+Date: Mon, 07 Dec 2026 09:00:00 +0000
+Message-ID: <mime-004-inner@origin.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Innermost payload text from level 3.
+
+--mid-rfc822--
+--outer-rfc822--

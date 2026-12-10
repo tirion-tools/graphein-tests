@@ -1,0 +1,9 @@
+From: =?UTF-8?Q?Ren=C3=A9_Dupont?= <rene@sender.example>
+To: reader@recipient.example
+Subject: =?ISO-8859-1?Q?Caf=E9?= =?UTF-8?B?IOKAlCBBbm51YWwgUmVwb3J0?=
+Date: Wed, 09 Dec 2026 15:10:00 +0000
+Message-ID: <mime-005@sender.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Mixed ISO-8859-1 and UTF-8 RFC 2047 encoded words in headers.

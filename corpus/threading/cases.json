@@ -50,6 +50,36 @@
         {"id": "w2", "account": 1, "from": "news@digest.example", "subject": "Monthly Statement Ready", "message_id": "<w2@digest.example>", "date": "2026-10-01T09:00:00Z"}
       ],
       "expect_groups": [["w1"], ["w2"]]
+    },
+    {
+      "id": "THREAD-006",
+      "title": "Out-of-order delivery (reply arrives before root message) still links into one conversation",
+      "thunderbird_ref": "mailnews/db/msgdb/test/unit/test_threading.js",
+      "messages": [
+        {"id": "o2", "account": 1, "from": "bob@recipient.example", "subject": "Re: Budget review", "message_id": "<o2@recipient.example>", "in_reply_to": "<o1@sender.example>", "references": ["<o1@sender.example>"], "date": "2026-12-06T12:15:00Z"},
+        {"id": "o1", "account": 1, "from": "alice@sender.example", "subject": "Budget review", "message_id": "<o1@sender.example>", "date": "2026-12-06T12:00:00Z"}
+      ],
+      "expect_groups": [["o1", "o2"]]
+    },
+    {
+      "id": "THREAD-007",
+      "title": "Nested Re:/Fwd:/RE: reply prefixes normalize to the same conversation subject",
+      "thunderbird_ref": "mailnews/db/msgdb/test/unit/test_threading.js",
+      "messages": [
+        {"id": "p1", "account": 1, "from": "alice@sender.example", "subject": "Release Checklist", "message_id": "<p1@sender.example>", "date": "2026-12-06T10:00:00Z"},
+        {"id": "p2", "account": 1, "from": "bob@recipient.example", "subject": "RE: Fwd: Re: Release Checklist", "message_id": "<p2@recipient.example>", "date": "2026-12-06T10:30:00Z"}
+      ],
+      "expect_groups": [["p1", "p2"]]
+    },
+    {
+      "id": "THREAD-008",
+      "title": "Sibling replies sharing a deleted/missing root Message-ID in References group together",
+      "thunderbird_ref": "mailnews/db/msgdb/test/unit/test_threading.js",
+      "messages": [
+        {"id": "s1", "account": 1, "from": "alice@sender.example", "subject": "Re: Missing root", "message_id": "<s1@sender.example>", "in_reply_to": "<gone-root@origin.example>", "references": ["<gone-root@origin.example>"], "date": "2026-12-07T09:00:00Z"},
+        {"id": "s2", "account": 1, "from": "bob@recipient.example", "subject": "Re: Missing root", "message_id": "<s2@recipient.example>", "in_reply_to": "<gone-root@origin.example>", "references": ["<gone-root@origin.example>"], "date": "2026-12-07T09:10:00Z"}
+      ],
+      "expect_groups": [["s1", "s2"]]
     }
   ]
 }

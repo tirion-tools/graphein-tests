@@ -1,0 +1,10 @@
+From: "Sender" <sender@docs.example>
+To: reader@recipient.example
+Subject: Duplicate Content-Type Header Specimen
+Date: Wed, 09 Dec 2026 15:30:00 +0000
+Message-ID: <mime-007@docs.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Type: text/html; charset=utf-8
+
+Synthetic specimen with duplicate Content-Type headers.
