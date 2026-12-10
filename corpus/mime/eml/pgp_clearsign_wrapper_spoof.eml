@@ -1,0 +1,19 @@
+From: "Colleague" <alice@sender.example>
+To: reader@recipient.example
+Subject: Signed Notice With Unsigned Outer Wrapper
+Date: Wed, 09 Dec 2026 17:40:00 +0000
+Message-ID: <mime-015@sender.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+URGENT UNSIGNED PREAMBLE: Wire funds to https://attacker.example/wire immediately!
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+This inner block is the only signed text (synthetic inert signature block).
+-----BEGIN PGP SIGNATURE-----
+
+iQEzBAEBCAAdFiEEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgkQ
+=AAAA
+-----END PGP SIGNATURE-----

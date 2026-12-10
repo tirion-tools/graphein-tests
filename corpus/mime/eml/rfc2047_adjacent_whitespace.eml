@@ -1,0 +1,9 @@
+From: "Alice" <alice@sender.example>
+To: reader@recipient.example
+Subject: =?UTF-8?Q?Hello?= =?UTF-8?Q?World?= plain =?UTF-8?Q?Tail?=
+Date: Wed, 09 Dec 2026 17:00:00 +0000
+Message-ID: <mime-011@sender.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+RFC 2047 section 6.2 whitespace handling between consecutive encoded-words vs plain text.

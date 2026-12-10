@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "total_tests": 1924,
-  "catalog_sha256": "f0480346fdd548a5739972be5f24a3d2919a9f05f0c56e49af188c65529a17b2",
+  "total_tests": 1944,
+  "catalog_sha256": "30524320782286ca37d7e2ab7fb81216a5f4a350a1cb0fe58746d8fa32fa3676",
   "counts_by_layer": {
-    "conformance": 105,
+    "conformance": 125,
     "cpp-e2e": 16,
     "cpp-integration": 140,
     "cpp-unit": 821,
@@ -171,6 +171,36 @@
       "name": "HTML-016"
     },
     {
+      "id": "conformance:HTML-017",
+      "layer": "conformance",
+      "suite": "html-sanitizer",
+      "name": "HTML-017"
+    },
+    {
+      "id": "conformance:HTML-018",
+      "layer": "conformance",
+      "suite": "html-sanitizer",
+      "name": "HTML-018"
+    },
+    {
+      "id": "conformance:HTML-019",
+      "layer": "conformance",
+      "suite": "html-sanitizer",
+      "name": "HTML-019"
+    },
+    {
+      "id": "conformance:HTML-020",
+      "layer": "conformance",
+      "suite": "html-sanitizer",
+      "name": "HTML-020"
+    },
+    {
+      "id": "conformance:HTML-021",
+      "layer": "conformance",
+      "suite": "html-sanitizer",
+      "name": "HTML-021"
+    },
+    {
       "id": "conformance:MIME-001",
       "layer": "conformance",
       "suite": "mime",
@@ -229,6 +259,42 @@
       "layer": "conformance",
       "suite": "mime",
       "name": "MIME-010"
+    },
+    {
+      "id": "conformance:MIME-011",
+      "layer": "conformance",
+      "suite": "mime",
+      "name": "MIME-011"
+    },
+    {
+      "id": "conformance:MIME-012",
+      "layer": "conformance",
+      "suite": "mime",
+      "name": "MIME-012"
+    },
+    {
+      "id": "conformance:MIME-013",
+      "layer": "conformance",
+      "suite": "mime",
+      "name": "MIME-013"
+    },
+    {
+      "id": "conformance:MIME-014",
+      "layer": "conformance",
+      "suite": "mime",
+      "name": "MIME-014"
+    },
+    {
+      "id": "conformance:MIME-015",
+      "layer": "conformance",
+      "suite": "mime",
+      "name": "MIME-015"
+    },
+    {
+      "id": "conformance:MIME-016",
+      "layer": "conformance",
+      "suite": "mime",
+      "name": "MIME-016"
     },
     {
       "id": "conformance:PERF-001",
@@ -459,6 +525,36 @@
       "name": "SEC-018"
     },
     {
+      "id": "conformance:SEC-019",
+      "layer": "conformance",
+      "suite": "redteam-security",
+      "name": "SEC-019"
+    },
+    {
+      "id": "conformance:SEC-020",
+      "layer": "conformance",
+      "suite": "redteam-security",
+      "name": "SEC-020"
+    },
+    {
+      "id": "conformance:SEC-021",
+      "layer": "conformance",
+      "suite": "redteam-security",
+      "name": "SEC-021"
+    },
+    {
+      "id": "conformance:SEC-022",
+      "layer": "conformance",
+      "suite": "redteam-security",
+      "name": "SEC-022"
+    },
+    {
+      "id": "conformance:SEC-023",
+      "layer": "conformance",
+      "suite": "redteam-security",
+      "name": "SEC-023"
+    },
+    {
       "id": "conformance:SYNC-001",
       "layer": "conformance",
       "suite": "imap-sync",
@@ -505,6 +601,30 @@
       "layer": "conformance",
       "suite": "imap-sync",
       "name": "SYNC-008"
+    },
+    {
+      "id": "conformance:SYNC-009",
+      "layer": "conformance",
+      "suite": "imap-sync",
+      "name": "SYNC-009"
+    },
+    {
+      "id": "conformance:SYNC-010",
+      "layer": "conformance",
+      "suite": "imap-sync",
+      "name": "SYNC-010"
+    },
+    {
+      "id": "conformance:SYNC-011",
+      "layer": "conformance",
+      "suite": "imap-sync",
+      "name": "SYNC-011"
+    },
+    {
+      "id": "conformance:SYNC-012",
+      "layer": "conformance",
+      "suite": "imap-sync",
+      "name": "SYNC-012"
     },
     {
       "id": "conformance:THREAD-001",

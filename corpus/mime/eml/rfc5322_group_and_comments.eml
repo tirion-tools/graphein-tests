@@ -1,0 +1,10 @@
+From: (Operations) "Alice Smith" <alice@sender.example>
+To: Undisclosed recipients:;
+Cc: Engineering Team: bob@team.example, carol@team.example;
+Subject: RFC 5322 Group Syntax And Comments
+Date: Wed, 09 Dec 2026 17:10:00 +0000
+Message-ID: <mime-012@sender.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Synthetic specimen testing RFC 5322 group address lists and header comments.

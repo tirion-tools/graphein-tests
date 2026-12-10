@@ -50,6 +50,30 @@
       "title": "Gmail special-use roles (\\All, \\Spam, \\Trash, \\Sent, \\Drafts) map consistently for move and delete operations",
       "expect": "Moving to Trash or Spam targets the canonical special-use folder without duplicating labels.",
       "thunderbird_ref": "mailnews/imap/test/unit/test_gmailOfflineMsgStore.js"
+    },
+    {
+      "id": "SYNC-009",
+      "title": "IMAP modified UTF-7 folder names (&-, non-ASCII accents, malformed escapes) decode safely without crashing sync",
+      "source_ref": "evolution-data-server + trojita/tests/Imap",
+      "expect": "Valid modified UTF-7 decodes to UTF-8 folder names; invalid '&' sequences degrade safely without throwing."
+    },
+    {
+      "id": "SYNC-010",
+      "title": "Malformed IMAP BODYSTRUCTURE with NIL subtypes or zero-byte leaf parts degrades gracefully",
+      "source_ref": "trojita/tests/Imap + claws-mail",
+      "expect": "Sync stores message metadata cleanly and falls back to full RFC822 body fetch without failing the folder."
+    },
+    {
+      "id": "SYNC-011",
+      "title": "JMAP cannotCalculateChanges state mismatch triggers clean full mailbox resync without duplicating rows",
+      "source_ref": "stalwartlabs/jmap-client + fastmail/jmap",
+      "expect": "Stale JMAP state strings recover cleanly via full query/get resync."
+    },
+    {
+      "id": "SYNC-012",
+      "title": "JMAP Email/set partial failures (notUpdated/notDestroyed) reconcile per-item without corrupting local state",
+      "source_ref": "stalwartlabs/jmap-client",
+      "expect": "Succeeded mutations commit while only failed items retry or surface to the user."
     }
   ]
 }

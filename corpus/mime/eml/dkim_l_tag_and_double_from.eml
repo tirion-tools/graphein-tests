@@ -1,0 +1,13 @@
+From: "Security Audit" <audit@sender.example>
+To: reader@recipient.example
+Subject: DKIM l= Body Length Abuse And Duplicate From
+Date: Wed, 09 Dec 2026 17:30:00 +0000
+Message-ID: <mime-014@sender.example>
+DKIM-Signature: v=1; a=rsa-sha256; d=sender.example; s=sel1; l=24; h=from:to:subject:date; bh=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=; b=BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB
+From: "Spoofed Billing" <billing@attacker.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Legitimate signed text.
+--- Appended unsigned phishing lure outside DKIM l= length ---
+Visit https://phish.attacker.example/reset to confirm your account.

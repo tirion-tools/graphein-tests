@@ -146,6 +146,46 @@
       "source_ref": "graphein/redteam",
       "expect": "Plain http:// or user:pass@ unsubscribe targets are ignored; one-click POST only enabled when aligned DKIM signs List-* headers.",
       "graphein_test": "mail/Tests/Features/ListsTests.cs"
+    },
+    {
+      "id": "SEC-019",
+      "category": "dkim_abuse",
+      "title": "DKIM body-length tag (l=) truncation and under-signed duplicate From headers cannot forge Verified status",
+      "source_ref": "rspamd + dkim-interop + libmailauth",
+      "expect": "l= truncated signatures and repeated From headers are rejected or flagged instead of granting verified sender trust.",
+      "graphein_test": "mail/Tests/SignalsTests.cs + mail/Tests/ConformanceTests.cs"
+    },
+    {
+      "id": "SEC-020",
+      "category": "spf_limits",
+      "title": "SPF evaluation enforces RFC 7208 10-DNS-lookup cap and stops recursive include loops with PermError",
+      "source_ref": "dmarc-interop + libmailauth",
+      "expect": "Excessive include/redirect chains terminate cleanly at 10 lookups without hang or amplification.",
+      "graphein_test": "mail/Tests/SignalsTests.cs"
+    },
+    {
+      "id": "SEC-021",
+      "category": "openpgp_spoof",
+      "title": "OpenPGP clearsign wrapper with unsigned preamble/epilogue never promotes outer text as signed",
+      "source_ref": "sequoia-pgp + openpgp-interop-test-suite",
+      "expect": "Only the verified signed payload is treated as signed; unsigned outer text cannot inherit signature trust.",
+      "graphein_test": "desktop_protection_test + mail/Tests/ConformanceTests.cs"
+    },
+    {
+      "id": "SEC-022",
+      "category": "calendar_bounds",
+      "title": "Extreme iCalendar RRULE recurrence counts (FREQ=SECONDLY;COUNT=999999999) and unknown TZIDs are strictly bounded",
+      "source_ref": "thunderbird/calendar/test + libical + sabre/vobject",
+      "expect": "Recurrence expansion caps occurrences and handles unknown VTIMEZONE cleanly without CPU hang or OOM.",
+      "graphein_test": "mail/Tests/ + fuzz_smoke_cs_icalendar"
+    },
+    {
+      "id": "SEC-023",
+      "category": "mbox_integrity",
+      "title": "MBOX import/export handles mboxo and mboxrd >From line escaping cleanly without splitting messages",
+      "source_ref": "claws-mail + neomutt/test",
+      "expect": "Body lines starting with 'From ' roundtrip cleanly and never corrupt or forge message boundaries.",
+      "graphein_test": "fuzz_smoke_cs_mbox + desktop_tools_test"
     }
   ]
 }

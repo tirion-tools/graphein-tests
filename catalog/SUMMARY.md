@@ -4,15 +4,15 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `1924`
-- **Catalog SHA-256 (`catalog_sha256`):** `f0480346fdd548a5739972be5f24a3d2919a9f05f0c56e49af188c65529a17b2`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `d268b79630dcf2c8006fed32de67f52933866742de0621b2cd2a5d64a05482b5`
+- **Total tests:** `1944`
+- **Catalog SHA-256 (`catalog_sha256`):** `30524320782286ca37d7e2ab7fb81216a5f4a350a1cb0fe58746d8fa32fa3676`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `854b215b601a96304a19994bd895b5783a9f8fa46e625735f2ad49c528276618`
 
 ## Breakdown by layer
 
 | Layer | Test Count |
 | --- | ---: |
-| `conformance` | 105 |
+| `conformance` | 125 |
 | `cpp-e2e` | 16 |
 | `cpp-integration` | 140 |
 | `cpp-unit` | 821 |
@@ -27,12 +27,12 @@ between the tests executed in Graphein's CI and this public repository.
 | Layer | Suite | Tests |
 | --- | --- | ---: |
 | `conformance` | `accessibility-invariants` | 10 |
-| `conformance` | `html-sanitizer` | 16 |
-| `conformance` | `imap-sync` | 8 |
-| `conformance` | `mime` | 10 |
+| `conformance` | `html-sanitizer` | 21 |
+| `conformance` | `imap-sync` | 12 |
+| `conformance` | `mime` | 16 |
 | `conformance` | `performance-invariants` | 8 |
 | `conformance` | `phishing` | 12 |
-| `conformance` | `redteam-security` | 18 |
+| `conformance` | `redteam-security` | 23 |
 | `conformance` | `threading` | 8 |
 | `conformance` | `ui-invariants` | 15 |
 | `cpp-e2e` | `CertExceptionE2E` | 1 |

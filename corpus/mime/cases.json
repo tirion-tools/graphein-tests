@@ -103,6 +103,69 @@
         "attachment_filenames": ["spec.pdf"],
         "must_not_crash": true
       }
+    },
+    {
+      "id": "MIME-011",
+      "title": "RFC 2047 section 6.2 collapses whitespace between adjacent encoded-words while preserving whitespace around plain text",
+      "eml": "eml/rfc2047_adjacent_whitespace.eml",
+      "source_ref": "evolution-data-server/tests/libcamel/mime-utils",
+      "expect": {
+        "decoded_subject": "HelloWorld plain Tail",
+        "must_not_crash": true
+      }
+    },
+    {
+      "id": "MIME-012",
+      "title": "RFC 5322 address group syntax (Undisclosed recipients:;) and header comments parse cleanly",
+      "eml": "eml/rfc5322_group_and_comments.eml",
+      "source_ref": "stalwartlabs/mail-parser + neomutt/test",
+      "expect": {
+        "decoded_subject": "RFC 5322 Group Syntax And Comments",
+        "from_name": "Alice Smith",
+        "must_not_crash": true
+      }
+    },
+    {
+      "id": "MIME-013",
+      "title": "60-level deeply nested multipart/mixed MIME bomb parses with bounded recursion and zero stack overflow",
+      "eml": "eml/deep_nested_multipart_bomb.eml",
+      "source_ref": "evolution-data-server + jstedfast/MimeKit",
+      "expect": {
+        "decoded_subject": "Deeply Nested Multipart Torture Specimen",
+        "must_not_crash": true
+      }
+    },
+    {
+      "id": "MIME-014",
+      "title": "DKIM l= body-length truncation combined with duplicate From header smuggling flags repeated_from",
+      "eml": "eml/dkim_l_tag_and_double_from.eml",
+      "source_ref": "rspamd + dkim-interop",
+      "expect": {
+        "structural_tricks": ["repeated_from"],
+        "has_link_href": "https://phish.attacker.example/reset",
+        "must_not_crash": true
+      }
+    },
+    {
+      "id": "MIME-015",
+      "title": "OpenPGP clearsign wrapper with unsigned attacker preamble parses safely without trusting outer text",
+      "eml": "eml/pgp_clearsign_wrapper_spoof.eml",
+      "source_ref": "sequoia-pgp + openpgp-interop-test-suite",
+      "expect": {
+        "decoded_subject": "Signed Notice With Unsigned Outer Wrapper",
+        "has_link_href": "https://attacker.example/wire",
+        "must_not_crash": true
+      }
+    },
+    {
+      "id": "MIME-016",
+      "title": "iCalendar attachment with extreme RRULE (FREQ=SECONDLY;COUNT=999999999) parses safely without CPU hang or OOM",
+      "eml": "eml/ical_rrule_extreme.eml",
+      "source_ref": "thunderbird/calendar/test + libical",
+      "expect": {
+        "attachment_filenames": ["invite.ics"],
+        "must_not_crash": true
+      }
     }
   ]
 }
