@@ -8,13 +8,13 @@ Email clients parse untrusted bytes over decades-old protocols and sit in front 
 
 Every fixture in this repository is **100% synthetic and harmless**: no personal addresses, no real user correspondence, no tracking tokens, and no live malware or active exploit payloads.
 
-## Complete Test Inventory (`1,945` tests)
+## Complete Test Inventory (`1,974` tests)
 
 Every commit in Graphein's repository runs `python3 tools/test_parity.py --verify` (via `workflow-lint.sh`, `land.sh`, and CTest `test_parity`) to prove **1-to-1 parity** against this repository:
 
-- **Total tests verified:** `1,945` (see [catalog/SUMMARY.md](catalog/SUMMARY.md) for all 380+ suites and [catalog/tests.json](catalog/tests.json) for every individual test ID)
-- **Catalog SHA-256 (`catalog_sha256`):** `c44911adc0190cf817f2cc633ded86baeb0107485a9ae65eb03b006e55ed0d18`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `ac49b0a2eb4611713f8cfd89eade23fa1774522c7e65b12a01f47013453e2ebb`
+- **Total tests verified:** `1,974` (see [catalog/SUMMARY.md](catalog/SUMMARY.md) for all 380+ suites and [catalog/tests.json](catalog/tests.json) for every individual test ID)
+- **Catalog SHA-256 (`catalog_sha256`):** `c66c47adfc1c665502276790a3f959fdb8298c6272dff51bd7a81b2d796a7116`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `441a8085cf760f169ac253cdae8f4a4d255cb89bbe6d3b0a268d513b048d0376`
 
 ### Breakdown by layer
 
@@ -23,15 +23,15 @@ Every commit in Graphein's repository runs `python3 tools/test_parity.py --verif
 | `cpp-unit` | 821 | Desktop C++ core: phishing scorer & feeds, `MessageSignals` T17 decoder, DB queries, OAuth2/PKCE, `mailto:` parsing, account setup, certificate pinning, key management, protection chips, rules, calendar, contacts, attachments, sandbox/platform mitigations |
 | `csharp-unit` | 591 | Mail engine (.NET NativeAOT): IMAP/SMTP sync, offline journal & transient-error retry, MIME/TNEF/MBOX/CalDAV/JMAP/Sieve parsers, DKIM/SPF/DMARC/ARC signal extraction, RFC 8058 unsubscribe, conversation threading, S/MIME & OpenPGP policy |
 | `rust-unit` | 157 | Sandboxed Rust helpers: HTML sanitizer (`graphein-sanitizer`), document/archive scanner (`graphein-docscan`), image previewer (`graphein-previewer`), remote image fetcher (`graphein-fetcher`), full-text search indexer (`graphein-indexer`), PGP/crypto helper (`graphein-crypto`), Landlock/seccomp confinement |
+| `conformance` | 153 | Portable, client-agnostic JSON/EML conformance corpus & invariants (detailed below) |
 | `cpp-integration` | 140 | Composer model, MIME assembly, address/reply/template/spelling checks, send checks, PDF/print rasterization & portal handoff, search indexer contract, CEF renderer channel |
-| `conformance` | 125 | Portable, client-agnostic JSON/EML conformance corpus & invariants (detailed below) |
-| `gui-xvfb` | 52 | Live desktop binary driven with real X11 pointer/wheel/keyboard events (`xdotool`) and screen-reader tree verification (`AT-SPI2`) under headless `Xvfb` (plus Wayland/KWin `fcitx5` input test) |
+| `gui-xvfb` | 53 | Live desktop binary driven with real X11 pointer/wheel/keyboard events (`xdotool`) and screen-reader tree verification (`AT-SPI2`) under headless `Xvfb` (plus Wayland/KWin `fcitx5` input test) |
 | `fuzz` | 42 | Coverage-guided `libFuzzer` (C/C++), `SharpFuzz` (C#), and `cargo-fuzz` (Rust) harnesses over IPC envelopes, `MessageSignals`, MIME, TNEF, MBOX, S/MIME, Sieve, CalDAV, JMAP, `mailto:`, OAuth, and sanitizer manifests |
 | `cpp-e2e` | 16 | Full sandboxed end-to-end runs against local IMAP/SMTP servers: sync acceptance, send flow, certificate exceptions, sandbox denial matrix, search pipeline |
 | `integration-e2e` | 1 | Live Dovecot ManageSieve rule-watch end-to-end verification |
-| **Total** | **1,945** | |
+| **Total** | **1,974** | |
 
-## Portable Conformance Suites (`125` cases + `23` raw fixtures)
+## Portable Conformance Suites (`153` cases + `23` raw fixtures)
 
 | Suite | Path | Cases | Coverage |
 | --- | --- | ---: | --- |
@@ -40,6 +40,7 @@ Every commit in Graphein's repository runs `python3 tools/test_parity.py --verif
 | **Red-Team & Security** | [corpus/redteam-security/cases.json](corpus/redteam-security/cases.json) | 23 | EFAIL / unauthenticated OpenPGP CBC, signature-wrapping & clearsign wrapper spoofing, RLO `U+202E` spoofed executables (`A5`), encrypted archives, zip-slip & zip-bomb bounds, QR-code phishing (`L11`), device-code lures (`L10`), Cyrillic IDN homographs (`P5`), display-name spoofing (`P3`), DKIM `l=` & SPF 10-lookup limits, extreme iCal `RRULE` bounds, MBOX `>From ` integrity, OAuth2 PKCE/state/loopback, `mailto:` CRLF & `attach=` rejection, TLS pinning before `NeedSecret`, portal-only external open, Landlock + seccomp sandbox, T17 decoder bounds, `--profile` refusal, Family Safety zero-content alerts, RFC 8058 DKIM gating |
 | **MIME & Header Torture** | [corpus/mime/cases.json](corpus/mime/cases.json) & [corpus/mime/eml/](corpus/mime/eml/) | 16 | 16 raw `.eml` specimens: duplicate `From:` and `Content-Type:` smuggling, RFC 8058 `List-Unsubscribe` + one-click, 3-level nested `message/rfc822`, mixed ISO-8859-1/UTF-8 RFC 2047 & §6.2 adjacent-word whitespace, RFC 2231 multi-section attachment filenames, RFC 5322 group syntax + header comments, 60-level nested multipart bomb, DKIM `l=` + double `From:`, OpenPGP clearsign wrapper, extreme iCal `RRULE`, Unicode RLO `U+202E` headers, HTML-only script/unclosed tags, deep `multipart/mixed → related → alternative` |
 | **Conversation Threading** | [corpus/threading/cases.json](corpus/threading/cases.json) | 8 | Strict `In-Reply-To`/`References` chains, non-merging repeated automated notifications (`Your balance update`), `Re:` fallback within 30-day window, cross-account isolation, out-of-order delivery, nested `RE: Fwd: Re:` normalization, missing-root sibling grouping |
+| **Composer Markup & Keyboard** | [specs/composer-editing.json](specs/composer-editing.json) | 28 | Every composer formatting option (`B`/`I`/`U`/`S`, 4 font families, 6 font sizes, 8 text colours, 5 highlights, 4 alignments, bullet/numbered lists, indent/outdent/quote, links & unsafe URL rejection, inline PNG images, signatures, Clear formatting, Rich↔Plain text), touch-typing editing/selection (`Shift+Home`/`Shift+End`, word jumps/selection, mouse drag-select, `Ctrl+Z`/`Y`/`Shift+Z` without re-clicking body, Squire shortcuts `Ctrl+D`/`Shift+5/6/7/8/9`), Wayland `text-input-v3` empty-preedit guard, full `Tab`/`Shift+Tab` focus cycle, recipient chips, Light/Dark chrome outline checks, and inline reply flow |
 | **UI & Pointer Invariants** | [specs/ui-invariants.json](specs/ui-invariants.json) | 15 | Full-row right-click (20%/50%/90% over hover actions), one-click right-click switch while another menu is open, popup hover isolation, conversation-card scroll isolation (with body positive control), continuous wheel scroll past 64-row chunk boundaries, Unsubscribe `"Open in browser…"` link gating, multi-select (`Shift`/`Ctrl`/`Ctrl+A`), keyboard `Down`/`Shift+Down`/`Shift+F10`/`Escape`, `Ctrl+F` search & restore, bidi RLO stripping, sync-failed Operations visibility & recovery, inline layout & background-worker responsiveness |
 | **IMAP & Sync Quirks** | [specs/imap-sync.json](specs/imap-sync.json) | 12 | Transient IMAP `NO` retry (`System Error (Failure)`, `[UNAVAILABLE]`, `[SERVERBUG]`), mid-sync offline journal interleaving, automatic backoff recovery clearing `Sync failed`, Gmail `[Gmail]/` prefix stripping & special-use mapping, 7-day historical backfill guard, `UIDVALIDITY` reset, server `EXPUNGE` race, IMAP modified UTF-7 folders, malformed `BODYSTRUCTURE`, JMAP `cannotCalculateChanges` & partial `Email/set` recovery |
 | **Performance Invariants** | [specs/performance-invariants.json](specs/performance-invariants.json) | 8 | Zero unindexed SQLite FK delete `SCAN`s, migration-vs-schema index parity, hot-query `EXPLAIN QUERY PLAN` guard (zero `SCAN` / `TEMP B-TREE`), zero serial fsync/scrub/prune loops in mail engine, zero N+1 DB or `O(G^2)` loops in desktop, background worker lane isolation, `ImGuiHoveredFlags_NoPopupHierarchy`, wrapped `TextRun` inline width guard |

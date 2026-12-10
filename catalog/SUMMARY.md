@@ -4,21 +4,21 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `1945`
-- **Catalog SHA-256 (`catalog_sha256`):** `c44911adc0190cf817f2cc633ded86baeb0107485a9ae65eb03b006e55ed0d18`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `ac49b0a2eb4611713f8cfd89eade23fa1774522c7e65b12a01f47013453e2ebb`
+- **Total tests:** `1974`
+- **Catalog SHA-256 (`catalog_sha256`):** `c66c47adfc1c665502276790a3f959fdb8298c6272dff51bd7a81b2d796a7116`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `441a8085cf760f169ac253cdae8f4a4d255cb89bbe6d3b0a268d513b048d0376`
 
 ## Breakdown by layer
 
 | Layer | Test Count |
 | --- | ---: |
-| `conformance` | 125 |
+| `conformance` | 153 |
 | `cpp-e2e` | 16 |
 | `cpp-integration` | 140 |
 | `cpp-unit` | 821 |
 | `csharp-unit` | 591 |
 | `fuzz` | 42 |
-| `gui-xvfb` | 52 |
+| `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
 | `rust-unit` | 157 |
 
@@ -27,6 +27,7 @@ between the tests executed in Graphein's CI and this public repository.
 | Layer | Suite | Tests |
 | --- | --- | ---: |
 | `conformance` | `accessibility-invariants` | 10 |
+| `conformance` | `composer-editing` | 28 |
 | `conformance` | `html-sanitizer` | 21 |
 | `conformance` | `imap-sync` | 12 |
 | `conformance` | `mime` | 16 |
@@ -359,7 +360,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `fuzz` | `fuzz-c` | 1 |
 | `fuzz` | `fuzz-cc` | 30 |
 | `fuzz` | `fuzz-rs` | 11 |
-| `gui-xvfb` | `composer-gui` | 3 |
+| `gui-xvfb` | `composer-gui` | 4 |
 | `gui-xvfb` | `desktop-gui` | 46 |
 | `gui-xvfb` | `e2e-gui` | 1 |
 | `gui-xvfb` | `reader-gui` | 2 |

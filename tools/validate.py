@@ -22,6 +22,7 @@ CORPUS_FILES = [
     "corpus/threading/cases.json",
     "corpus/mime/cases.json",
     "specs/ui-invariants.json",
+    "specs/composer-editing.json",
     "specs/imap-sync.json",
     "specs/performance-invariants.json",
     "specs/accessibility-invariants.json",

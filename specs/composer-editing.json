@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "suite": "composer-editing",
+  "description": "Portable specification of all composer text markup options, touch-typing keyboard editing/navigation workflows, focus retention, and Wayland IME invariants (COMP-001..COMP-028).",
+  "cases": [
+    {
+      "id": "COMP-001",
+      "category": "markup",
+      "title": "Inline emphasis toggles (Bold, Italic, Underline, Strikethrough)",
+      "controls": ["B", "I", "U", "S", "Ctrl+B", "Ctrl+I", "Ctrl+U", "Ctrl+Shift+7"],
+      "expected": "Exports <b>, <i>, <u>, <s>, reports active_formats flags, and toggles each cleanly back off."
+    },
+    {
+      "id": "COMP-002",
+      "category": "markup",
+      "title": "Font family menu (all 4 options)",
+      "controls": ["Sans-serif", "Serif", "Monospace", "Default"],
+      "expected": "Applies font-family for each face and removes font-family cleanly on Default."
+    },
+    {
+      "id": "COMP-003",
+      "category": "markup",
+      "title": "Font size menu (all 6 options)",
+      "controls": ["12px", "14px", "18px", "24px", "32px", "Default"],
+      "expected": "Applies font-size for all 5 sizes and removes font-size cleanly on Default."
+    },
+    {
+      "id": "COMP-004",
+      "category": "markup",
+      "title": "Text colour menu (all 8 options) and immediate Ctrl+Z undo",
+      "controls": ["#111827", "#4b5563", "#b91c1c", "#b45309", "#15803d", "#1d4ed8", "#6d28d9", "Default", "Ctrl+Z"],
+      "expected": "Applies color for every swatch, keeps editor focused so immediate Ctrl+Z undoes without re-clicking body, and renders no stray gold outline on Colour."
+    },
+    {
+      "id": "COMP-005",
+      "category": "markup",
+      "title": "Highlight colour menu (all 5 options) and immediate Ctrl+Z undo",
+      "controls": ["#fef08a", "#bbf7d0", "#bfdbfe", "#fbcfe8", "None", "Ctrl+Z"],
+      "expected": "Applies background-color without erasing text, clears on None, and immediate Ctrl+Z undoes without re-clicking body."
+    },
+    {
+      "id": "COMP-006",
+      "category": "markup",
+      "title": "Paragraph alignment menu (all 4 options)",
+      "controls": ["left", "center", "right", "justify"],
+      "expected": "Exports text-align for every alignment option."
+    },
+    {
+      "id": "COMP-007",
+      "category": "markup",
+      "title": "Bulleted and numbered lists",
+      "controls": ["Bullets", "Numbers", "Ctrl+Shift+8", "Ctrl+Shift+9", "Enter"],
+      "expected": "Creates <ul> and <ol> with multi-item Enter, switches between list types, and exports '- ' / '1. ' plain-text markers."
+    },
+    {
+      "id": "COMP-008",
+      "category": "markup",
+      "title": "Indent, outdent, and blockquote nesting",
+      "controls": ["Indent", "Outdent", "Quote", "Ctrl+]", "Ctrl+["],
+      "expected": "Wraps and nests <blockquote> / list levels and exports RFC 3676 '> ' / '>> ' prefixes in text/plain."
+    },
+    {
+      "id": "COMP-009",
+      "category": "markup",
+      "title": "Links (insert, unlink, unsafe scheme rejection)",
+      "controls": ["Link", "Ctrl+K", "Unlink"],
+      "expected": "Inserts https:// and mailto: links with rel='noopener noreferrer' and plain-text 'text <url>', unlinks cleanly, and rejects javascript:/data: URLs."
+    },
+    {
+      "id": "COMP-010",
+      "category": "markup",
+      "title": "Inline static PNG picture and signature block replacement",
+      "controls": ["Insert picture", "Signature"],
+      "expected": "Inserts graphein-composer://app/inline/<id> <img> and replaces .graphein-signature without duplicating prior signatures."
+    },
+    {
+      "id": "COMP-011",
+      "category": "markup",
+      "title": "Combined markup stack and Clear formatting",
+      "controls": ["Clear formatting"],
+      "expected": "Stacks B/I/U/S/Font/Size/Colour/Highlight in one span, exports all styles, then strips all inline formatting while preserving exact text."
+    },
+    {
+      "id": "COMP-012",
+      "category": "markup",
+      "title": "Rich text to plain text switch and round-trip",
+      "controls": ["Options -> Plain text", "Options -> Rich text"],
+      "expected": "Switches cleanly to PlainEditor, accepts keyboard edits and Shift+Home, exports text/plain, and returns to rich text."
+    },
+    {
+      "id": "COMP-013",
+      "category": "editing",
+      "title": "Shift+Home / Shift+End with Wayland empty-preedit guard",
+      "controls": ["Shift+Home", "Shift+End", "SDL_EVENT_TEXT_EDITING('')"],
+      "expected": "Selects line to start/end in Body, To/Cc/Bcc, Subject, and PlainEditor; empty non-commit IME preedit never erases the active selection."
+    },
+    {
+      "id": "COMP-014",
+      "category": "editing",
+      "title": "Character, word, and document selection and navigation",
+      "controls": ["Arrows", "Home", "End", "Ctrl+Arrows", "Shift+Arrows", "Ctrl+Shift+Arrows", "PageUp", "PageDown", "Ctrl+A"],
+      "expected": "Moves and extends selection accurately; typing replaces only the selected range."
+    },
+    {
+      "id": "COMP-015",
+      "category": "editing",
+      "title": "Mouse drag-select, double-click, and triple-click under Wayland IME",
+      "controls": ["Mouse drag", "Double-click", "Triple-click", "SDL_EVENT_TEXT_EDITING('')"],
+      "expected": "Selection remains visible and text is never erased when empty IME preedit updates arrive during or after selection."
+    },
+    {
+      "id": "COMP-016",
+      "category": "editing",
+      "title": "Word deletion and paragraph editing",
+      "controls": ["Backspace", "Delete", "Ctrl+Backspace", "Ctrl+Delete", "Enter", "Shift+Enter"],
+      "expected": "Deletes characters, words, and selections accurately; splits and joins paragraphs cleanly."
+    },
+    {
+      "id": "COMP-017",
+      "category": "editing",
+      "title": "Clipboard copy, cut, rich paste, and plain-text paste",
+      "controls": ["Ctrl+C", "Ctrl+X", "Ctrl+V", "Ctrl+Shift+V"],
+      "expected": "Copies/cuts from Body and Subject; sanitizes rich HTML paste and strips formatting on plain paste."
+    },
+    {
+      "id": "COMP-018",
+      "category": "editing",
+      "title": "Multi-step Undo and Redo across typing and format bar actions",
+      "controls": ["Ctrl+Z", "Ctrl+Y", "Ctrl+Shift+Z"],
+      "expected": "Unwinds and replays typing, inline shortcuts, Colour, Highlight, and deletion without needing to click back into the body."
+    },
+    {
+      "id": "COMP-019",
+      "category": "editing",
+      "title": "Power-user Squire shortcuts",
+      "controls": ["Ctrl+D", "Ctrl+Shift+5", "Ctrl+Shift+6", "Ctrl+Shift+7", "Ctrl+Shift+8", "Ctrl+Shift+9", "Ctrl+[", "Ctrl+]"],
+      "expected": "Toggles <code>, <sub>, <sup>, <s>, lists, and quote/list indentation."
+    },
+    {
+      "id": "COMP-020",
+      "category": "editing",
+      "title": "Active IME composition commit and cancellation",
+      "controls": ["ImeSetComposition", "ImeCommitText", "ImeCancelComposition"],
+      "expected": "Updates and commits multi-character IME preedit cleanly mid-sentence; cancelling active preedit drops only preedit text."
+    },
+    {
+      "id": "COMP-021",
+      "category": "navigation",
+      "title": "Full Tab / Shift+Tab focus ring cycle",
+      "controls": ["Tab", "Shift+Tab"],
+      "expected": "Cycles through From, Cc/Bcc toggles, To, Cc, Bcc, Subject, Attachments, Body, Format bar, and Toolbar with no focus trap in CEF body."
+    },
+    {
+      "id": "COMP-022",
+      "category": "navigation",
+      "title": "Rapid touch-typing across focus transitions",
+      "controls": ["Ctrl+N", "Tab", "fast typing"],
+      "expected": "Zero dropped or duplicated initial characters immediately after opening or tabbing into the composer body."
+    },
+    {
+      "id": "COMP-023",
+      "category": "navigation",
+      "title": "Recipient chip keyboard workflow",
+      "controls": ["Ctrl+Shift+C", "Ctrl+Shift+B", "Enter", ",", ";", "Left", "Right", "Home", "End", "Backspace", "Delete", "Escape"],
+      "expected": "Reveals Cc/Bcc, commits chips via delimiters, navigates chips via arrows/Home/End, and removes chips via Backspace/Delete."
+    },
+    {
+      "id": "COMP-024",
+      "category": "navigation",
+      "title": "Keyboard-only From picker and Attachments strip",
+      "controls": ["Up", "Down", "Left", "Right", "Home", "End", "Delete", "Backspace"],
+      "expected": "Cycles identities on From and navigates/removes attachments, returning focus to Subject when the last attachment is removed."
+    },
+    {
+      "id": "COMP-025",
+      "category": "navigation",
+      "title": "Keyboard-only Toolbar and Format bar navigation",
+      "controls": ["Left", "Right", "Home", "End", "Space", "Enter", "Escape"],
+      "expected": "Moves focus ring across toolbar/format controls, activates popups, and restores focus cleanly on Escape."
+    },
+    {
+      "id": "COMP-026",
+      "category": "navigation",
+      "title": "Composer window action shortcuts",
+      "controls": ["Ctrl+S", "Ctrl+Shift+A", "Ctrl+K", "Ctrl+Enter", "Ctrl+Z", "Ctrl+W"],
+      "expected": "Saves draft without losing focus, opens/cancels Link dialog returning focus to body, starts undo-send and cancels via Ctrl+Z."
+    },
+    {
+      "id": "COMP-027",
+      "category": "chrome",
+      "title": "Visual focus-ring and NavCursor invariants across themes",
+      "controls": ["Send", "Colour", "Highlight", "Ctrl+Z"],
+      "expected": "Zero stray ImGui square NavCursor gold outlines outside Send, Colour, or any toolbar/format button on Light and Dark themes."
+    },
+    {
+      "id": "COMP-028",
+      "category": "navigation",
+      "title": "Inline reply keyboard-only workflow",
+      "controls": ["R", "A", "Shift+Home", "Ctrl+Z", "Ctrl+Enter"],
+      "expected": "Opens inline reply with body immediately focused, handles typing, Shift+Home, Wayland empty preedit, formatting, and undo without mouse."
+    }
+  ]
+}

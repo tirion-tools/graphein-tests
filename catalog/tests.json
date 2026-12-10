@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "total_tests": 1945,
-  "catalog_sha256": "c44911adc0190cf817f2cc633ded86baeb0107485a9ae65eb03b006e55ed0d18",
+  "total_tests": 1974,
+  "catalog_sha256": "c66c47adfc1c665502276790a3f959fdb8298c6272dff51bd7a81b2d796a7116",
   "counts_by_layer": {
-    "conformance": 125,
+    "conformance": 153,
     "cpp-e2e": 16,
     "cpp-integration": 140,
     "cpp-unit": 821,
     "csharp-unit": 591,
     "fuzz": 42,
-    "gui-xvfb": 52,
+    "gui-xvfb": 53,
     "integration-e2e": 1,
     "rust-unit": 157
   },
@@ -73,6 +73,174 @@
       "layer": "conformance",
       "suite": "accessibility-invariants",
       "name": "A11Y-010"
+    },
+    {
+      "id": "conformance:COMP-001",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-001"
+    },
+    {
+      "id": "conformance:COMP-002",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-002"
+    },
+    {
+      "id": "conformance:COMP-003",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-003"
+    },
+    {
+      "id": "conformance:COMP-004",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-004"
+    },
+    {
+      "id": "conformance:COMP-005",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-005"
+    },
+    {
+      "id": "conformance:COMP-006",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-006"
+    },
+    {
+      "id": "conformance:COMP-007",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-007"
+    },
+    {
+      "id": "conformance:COMP-008",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-008"
+    },
+    {
+      "id": "conformance:COMP-009",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-009"
+    },
+    {
+      "id": "conformance:COMP-010",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-010"
+    },
+    {
+      "id": "conformance:COMP-011",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-011"
+    },
+    {
+      "id": "conformance:COMP-012",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-012"
+    },
+    {
+      "id": "conformance:COMP-013",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-013"
+    },
+    {
+      "id": "conformance:COMP-014",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-014"
+    },
+    {
+      "id": "conformance:COMP-015",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-015"
+    },
+    {
+      "id": "conformance:COMP-016",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-016"
+    },
+    {
+      "id": "conformance:COMP-017",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-017"
+    },
+    {
+      "id": "conformance:COMP-018",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-018"
+    },
+    {
+      "id": "conformance:COMP-019",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-019"
+    },
+    {
+      "id": "conformance:COMP-020",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-020"
+    },
+    {
+      "id": "conformance:COMP-021",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-021"
+    },
+    {
+      "id": "conformance:COMP-022",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-022"
+    },
+    {
+      "id": "conformance:COMP-023",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-023"
+    },
+    {
+      "id": "conformance:COMP-024",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-024"
+    },
+    {
+      "id": "conformance:COMP-025",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-025"
+    },
+    {
+      "id": "conformance:COMP-026",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-026"
+    },
+    {
+      "id": "conformance:COMP-027",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-027"
+    },
+    {
+      "id": "conformance:COMP-028",
+      "layer": "conformance",
+      "suite": "composer-editing",
+      "name": "COMP-028"
     },
     {
       "id": "conformance:HTML-001",
@@ -10429,6 +10597,12 @@
       "layer": "gui-xvfb",
       "suite": "composer-gui",
       "name": "composer_gui_check"
+    },
+    {
+      "id": "gui:composer-gui/composer_keyboard_check",
+      "layer": "gui-xvfb",
+      "suite": "composer-gui",
+      "name": "composer_keyboard_check"
     },
     {
       "id": "gui:composer-gui/composer_memory",
