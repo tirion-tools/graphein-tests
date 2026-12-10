@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "suite": "accessibility-invariants",
+  "description": "WCAG 2.1 AA, AT-SPI2 screen-reader, keyboard-only navigation, scaling, and plain-language invariants verified live under Xvfb.",
+  "cases": [
+    {
+      "id": "A11Y-001",
+      "category": "atspi_tree",
+      "title": "Every interactive region (Folders tree, Messages table, Reader header/body, menus, dialogs) exposes accurate AT-SPI roles, names, and states",
+      "expect": "Complete accessible tree exposed via AccessKit/AT-SPI2 with zero unnamed controls.",
+      "graphein_test": "desktop_atspi_gui"
+    },
+    {
+      "id": "A11Y-002",
+      "category": "target_size",
+      "title": "Interactive pointer targets meet WCAG 2.5.8 minimum 24x24 px hit dimensions at 100% and 200% text scale",
+      "expect": "Zero undersized buttons, menu rows, or header controls.",
+      "graphein_test": "desktop_targets_gui + desktop_targets_text200_gui"
+    },
+    {
+      "id": "A11Y-003",
+      "category": "text_reflow",
+      "title": "UI reflows cleanly at 100%, 125%, and 200% display/text scaling without clipping or pane width drift",
+      "expect": "All controls stay reachable and readable; repeated clicks never drift pane splitters.",
+      "graphein_test": "desktop_list_pane_gui + desktop_list_pane_gui_x125 + desktop_list_pane_gui_x2"
+    },
+    {
+      "id": "A11Y-004",
+      "category": "focus_visible",
+      "title": "Mouse clicks focus controls without drawing keyboard focus rings; Tab draws rounded high-contrast focus rings",
+      "expect": "Distinguishes pointer activation from keyboard navigation cleanly.",
+      "graphein_test": "desktop_pointer_focus_gui + desktop_menu_focus_gui"
+    },
+    {
+      "id": "A11Y-005",
+      "category": "modal_focus_trap",
+      "title": "All 20 dialogs trap Tab/Shift+Tab inside the modal, close on Escape, and restore focus to the opener",
+      "expect": "Keyboard-only users can operate every Settings tab, account wizard, certificate, key, rule, and warning modal end to end.",
+      "graphein_test": "desktop_dialog_keys_* + desktop_modal_gui"
+    },
+    {
+      "id": "A11Y-006",
+      "category": "header_copy",
+      "title": "Header copy buttons, copy menus, selectable header text, and Ctrl+C copy the true sender address to X11 CLIPBOARD",
+      "expect": "Works at 100% and 200% text scale even when display name looks like a spoofed email address.",
+      "graphein_test": "desktop_header_copy_gui + desktop_header_copy_text200_gui"
+    },
+    {
+      "id": "A11Y-007",
+      "category": "mouse_back",
+      "title": "Mouse Back button (X11 button 8) closes attachment viewer, exits search, and navigates Back in setup/drill-down; Forward (button 9) is ignored",
+      "expect": "Consistent pointer history navigation across views.",
+      "graphein_test": "desktop_pointer_focus_gui"
+    },
+    {
+      "id": "A11Y-008",
+      "category": "plain_language",
+      "title": "User-facing prose strings stay at plain reading level (~grade 5-6) with zero jargon or raw error codes",
+      "expect": "Automated ui_string_lint verifies readability grade across all desktop UI prose.",
+      "graphein_test": "owner-check (ui-strings)"
+    },
+    {
+      "id": "A11Y-009",
+      "category": "early_input",
+      "title": "Keystrokes typed immediately from the first rendered frame are never dropped or doubled under X11 or Wayland IME (fcitx5)",
+      "expect": "Early Ctrl+F typing and Wayland fcitx5 text input produce exact single characters.",
+      "graphein_test": "desktop_early_keys_gui + desktop_kwin_input_gui"
+    },
+    {
+      "id": "A11Y-010",
+      "category": "focused_field_buttons",
+      "title": "Clicking dialog buttons (Continue, Block, Cancel, Close) while a text input holds keyboard focus always activates the button",
+      "expect": "Text input active state never swallows pointer clicks on buttons in the same or another window.",
+      "graphein_test": "desktop_pointer_click_gui + desktop_setup_focus_gui"
+    }
+  ]
+}

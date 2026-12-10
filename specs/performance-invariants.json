@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "suite": "performance-invariants",
+  "description": "Static, SQLite EXPLAIN QUERY PLAN, and worker-lane performance invariants verified on every commit to prevent O(N^2) regressions and UI stalls.",
+  "cases": [
+    {
+      "id": "PERF-001",
+      "category": "sqlite_fk",
+      "title": "Deleting from any referenced parent table never full-scans an unbounded child table",
+      "expect": "EXPLAIN QUERY PLAN DELETE FROM every parent table with PRAGMA foreign_keys = ON has zero unindexed child SCANs.",
+      "graphein_test": "tools/check_perf_invariants.py"
+    },
+    {
+      "id": "PERF-002",
+      "category": "sqlite_schema",
+      "title": "Sequential SQL migrations produce the exact same index set as schema/schema.sql",
+      "expect": "Zero missing or divergent indexes between fresh installs and upgraded profiles.",
+      "graphein_test": "tools/check_perf_invariants.py"
+    },
+    {
+      "id": "PERF-003",
+      "category": "sqlite_hot_queries",
+      "title": "Hot queries (ExtractionService, RuleEngine, SyncStore, AccountRemoval, recovery_signals, CalendarStore) use indexes without temp B-tree sorts",
+      "expect": "EXPLAIN QUERY PLAN reports zero full table SCANs and zero USE TEMP B-TREE FOR ORDER BY.",
+      "graphein_test": "tools/check_perf_invariants.py"
+    },
+    {
+      "id": "PERF-004",
+      "category": "mail_io_loops",
+      "title": "Mail engine loops never invoke serial ScrubBlob, BlobStore.Scrub, FsyncDirectory, PruneOrphans, or RefreshCoverage per item",
+      "expect": "Bulk/batched APIs used outside loops so deleting accounts or syncing thousands of messages stays O(N) with bounded fsyncs.",
+      "graphein_test": "tools/check_perf_invariants.py"
+    },
+    {
+      "id": "PERF-005",
+      "category": "desktop_n_plus_1",
+      "title": "Desktop C++ loops never call N+1 db::folders_of, db::conversation_of, or O(G^2) set_group_collapsed",
+      "expect": "Batched queries (folders_of_messages, conversation_members_for_messages, set_all_groups) used instead.",
+      "graphein_test": "tools/check_perf_invariants.py"
+    },
+    {
+      "id": "PERF-006",
+      "category": "worker_lanes",
+      "title": "Background sweeps (sweep_phish, scan_recovery, refresh_feed_marks) run exclusively on submit_background()",
+      "expect": "Interactive folder switching and message loading never block behind background DB scans.",
+      "graphein_test": "tools/check_perf_invariants.py"
+    },
+    {
+      "id": "PERF-007",
+      "category": "popup_hover",
+      "title": "ImGui::IsWindowHovered(ImGuiHoveredFlags_ChildWindows) always includes ImGuiHoveredFlags_NoPopupHierarchy",
+      "expect": "Open popups and context menus never leak hover or wheel events to underlying panes.",
+      "graphein_test": "tools/check_perf_invariants.py"
+    },
+    {
+      "id": "PERF-008",
+      "category": "layout_width",
+      "title": "Wrapped TextRun .size().x is never used directly for inline horizontal button positioning without runs.measure()",
+      "expect": "Inline status actions sit right after single-line text rather than jumping to the wrap-box edge.",
+      "graphein_test": "tools/check_perf_invariants.py"
+    }
+  ]
+}

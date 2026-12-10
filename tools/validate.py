@@ -16,13 +16,17 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 CORPUS_FILES = [
     "corpus/phishing/cases.json",
+    "corpus/html-sanitizer/cases.json",
+    "corpus/redteam-security/cases.json",
     "corpus/threading/cases.json",
     "corpus/mime/cases.json",
     "specs/ui-invariants.json",
     "specs/imap-sync.json",
+    "specs/performance-invariants.json",
+    "specs/accessibility-invariants.json",
 ]
 
-ID_RE = re.compile(r"^[A-Z]+-\d{3}$")
+ID_RE = re.compile(r"^[A-Z0-9]+-\d{3}$")
 
 # Public brand domains explicitly permitted in phishing false-positive regression fixtures with synthetic local-parts.
 ALLOWED_BRAND_DOMAINS = {

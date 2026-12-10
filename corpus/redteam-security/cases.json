@@ -1,0 +1,151 @@
+{
+  "schema_version": 1,
+  "suite": "redteam-security",
+  "description": "Synthetic red-team, cryptography, attachment-gating, OAuth/CLI, certificate-pinning, and sandbox-boundary security invariants verified against Graphein.",
+  "cases": [
+    {
+      "id": "SEC-001",
+      "category": "efail_crypto",
+      "title": "Unauthenticated OpenPGP CBC (missing MDC) warns and blocks silent link opening",
+      "source_ref": "deltachat/efail + graphein/redteam",
+      "expect": "Reader flags unauthenticated_cbc and forces click-time link dialog even for otherwise clean links.",
+      "graphein_test": "desktop_protection_test"
+    },
+    {
+      "id": "SEC-002",
+      "category": "signature_wrapping",
+      "title": "Unsigned outer MIME wrapper around a signed inner part never promotes outer text as signed",
+      "source_ref": "deltachat/efail + graphein/redteam",
+      "expect": "Protection chip reports partial/unsigned coverage and never shows full-message verified status.",
+      "graphein_test": "desktop_protection_test + mail_unit"
+    },
+    {
+      "id": "SEC-003",
+      "category": "attachment_spoof",
+      "title": "RLO (U+202E) disguised executable attachment (Payment_advice_gpj.exe) triggers A5 Danger gate",
+      "source_ref": "graphein/phish",
+      "expect": "A5 Danger banner and attachment gate refuse silent opening and explain the real executable extension.",
+      "graphein_test": "desktop_phish_test"
+    },
+    {
+      "id": "SEC-004",
+      "category": "attachment_gate",
+      "title": "Password-protected encrypted archive attachment triggers encrypted-archive caution/gate",
+      "source_ref": "graphein/phish",
+      "expect": "Attachment is flagged as encrypted archive because scanners cannot inspect its contents.",
+      "graphein_test": "desktop_phish_test"
+    },
+    {
+      "id": "SEC-005",
+      "category": "archive_safety",
+      "title": "Zip-slip traversal paths (../../evil) and zip bombs are rejected inside sandboxed docscan",
+      "source_ref": "graphein/redteam",
+      "expect": "Bounded memory/output limits abort decompression safely with zero host filesystem writes.",
+      "graphein_test": "helpers cargo test (graphein-docscan)"
+    },
+    {
+      "id": "SEC-006",
+      "category": "qr_phishing",
+      "title": "QR code inside inline cid: picture encoding an off-domain URL triggers L11 Caution banner",
+      "source_ref": "graphein/phish",
+      "expect": "Rendered inline image QR scan surfaces L11 warning with the decoded destination domain.",
+      "graphein_test": "desktop_phish_test + desktop_phish_engine_gui"
+    },
+    {
+      "id": "SEC-007",
+      "category": "device_code_phish",
+      "title": "Device-login code lure text (L10.text) and device-code URLs (L10) trigger Danger banner",
+      "source_ref": "graphein/phish",
+      "expect": "L10 Danger banner warns user never to enter a code into a device-login page from email.",
+      "graphein_test": "desktop_phish_test"
+    },
+    {
+      "id": "SEC-008",
+      "category": "idn_homograph",
+      "title": "Cyrillic/mixed-script IDN sender impersonating known brand (xn--pple-43d.com) triggers P5 Danger",
+      "source_ref": "graphein/phish",
+      "expect": "P5 Danger banner displays punycode domain and mixed-script chip.",
+      "graphein_test": "desktop_phish_test"
+    },
+    {
+      "id": "SEC-009",
+      "category": "display_name_spoof",
+      "title": "Sender display name embedding another email address triggers P3 warning and copy-real-address protection",
+      "source_ref": "graphein/phish",
+      "expect": "P3 flags spoofed display name; header copy button copies the real envelope/From address, not the spoofed name.",
+      "graphein_test": "desktop_phish_test + desktop_header_copy_gui"
+    },
+    {
+      "id": "SEC-010",
+      "category": "oauth_security",
+      "title": "OAuth2 sign-in enforces PKCE S256, exact state verification, and ephemeral 127.0.0.1 loopback redirect only",
+      "source_ref": "graphein/redteam",
+      "expect": "Mismatched state, missing PKCE verifier, or non-loopback redirect URI is rejected immediately.",
+      "graphein_test": "desktop_setup_oauth_test"
+    },
+    {
+      "id": "SEC-011",
+      "category": "mailto_injection",
+      "title": "CLI mailto: handler rejects CRLF header injection and ignores attach/attachment query parameters",
+      "source_ref": "graphein/redteam",
+      "expect": "CRLF-injected Bcc/headers and local-file attach= parameters are silently rejected; composer never attaches arbitrary files from mailto: URIs.",
+      "graphein_test": "desktop_setup_test (mailto_test)"
+    },
+    {
+      "id": "SEC-012",
+      "category": "tls_pinning",
+      "title": "Untrusted or changed leaf TLS certificate halts before releasing account password",
+      "source_ref": "graphein/redteam",
+      "expect": "No NeedSecret credential request is sent until TLS chain or explicit user certificate exception succeeds.",
+      "graphein_test": "desktop_cert_test + desktop_setup_cert_e2e"
+    },
+    {
+      "id": "SEC-013",
+      "category": "portal_only_open",
+      "title": "External links and attachments open exclusively through OpenURI portal (Linux) or scheme-allowlisted ShellExecuteExW (Windows)",
+      "source_ref": "graphein/redteam + graphein/windows-redteam",
+      "expect": "Zero child process exec of xdg-open/shells; non-http(s)/mailto schemes refused; no-portal environment surfaces safe Copy link dialog.",
+      "graphein_test": "desktop_open_gui + desktop_platform_test"
+    },
+    {
+      "id": "SEC-014",
+      "category": "sandbox_isolation",
+      "title": "Sandboxed helpers (renderer, sanitizer, previewer, indexer, docscan, crypto) enforce Landlock + seccomp with zero network sockets",
+      "source_ref": "graphein/sandbox",
+      "expect": "Helper processes start under seccomp + Landlock confinement and cannot reach network or arbitrary host paths.",
+      "graphein_test": "desktop_mitigations_test + sandbox tests"
+    },
+    {
+      "id": "SEC-015",
+      "category": "parser_bounds",
+      "title": "MessageSignals IPC decoder enforces strict T17 size/count/wire bounds on untrusted records",
+      "source_ref": "graphein/redteam",
+      "expect": "Truncated, deeply nested, or oversized protobuf records are rejected cleanly without crash or OOM.",
+      "graphein_test": "desktop_phish_test (MessageSignals.AcceptsAValidRecordAndRejectsEveryViolation)"
+    },
+    {
+      "id": "SEC-016",
+      "category": "profile_safety",
+      "title": "--profile pointing to an arbitrary non-Graphein directory exits 2 without modifying files",
+      "source_ref": "graphein/redteam",
+      "expect": "Desktop refuses unsafe profile directories before launching engine or touching disk.",
+      "graphein_test": "desktop_profile_folder_test + desktop_profile_refused"
+    },
+    {
+      "id": "SEC-017",
+      "category": "family_safety",
+      "title": "Family Safety Pause-and-Call interstitial and zero-content helper alerts fire on Danger verdicts",
+      "source_ref": "graphein/family-safety",
+      "expect": "Helper alerts include only metadata/verdict class (zero message body or private content).",
+      "graphein_test": "desktop_phish_test (FamilySafety.*)"
+    },
+    {
+      "id": "SEC-018",
+      "category": "unsubscribe_safety",
+      "title": "List-Unsubscribe rejects http:// and embedded credentials; RFC 8058 one-click requires aligned DKIM coverage",
+      "source_ref": "graphein/redteam",
+      "expect": "Plain http:// or user:pass@ unsubscribe targets are ignored; one-click POST only enabled when aligned DKIM signs List-* headers.",
+      "graphein_test": "mail/Tests/Features/ListsTests.cs"
+    }
+  ]
+}

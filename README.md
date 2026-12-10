@@ -1,23 +1,27 @@
 # graphein-tests
 
-Public, client-agnostic test cases, synthetic email fixtures, and interaction invariants for desktop email clients — maintained by [Tirion](https://tirion.tools) and executed continuously against [Graphein](https://tirion.tools/graphein).
+Public, client-agnostic test corpus, synthetic email fixtures, security red-team specs, performance invariants, and accessibility/UI invariants for desktop email clients — maintained by [Tirion](https://tirion.tools) and executed continuously against [Graphein](https://tirion.tools/graphein).
 
 ## Why this repository is public
 
-Email clients handle untrusted input over decades-old protocols and sit in front of people's most sensitive accounts. Publishing our test cases lets users, security researchers, and other mail-client authors inspect exactly what we verify — and contribute new edge cases, malformed MIME specimens, phishing false-positive regressions, and UI invariants.
+Email clients parse untrusted bytes over decades-old protocols and sit in front of people's most sensitive accounts. Publishing **every test suite and invariant we run** lets users, security researchers, and other mail-client authors inspect exactly what Graphein is verified against — and contribute new edge cases, XSS/MIME specimens, phishing false-positive regressions, and UI invariants.
 
 Every fixture in this repository is **100% synthetic and harmless**: no personal addresses, no real user correspondence, no tracking tokens, and no live malware or active exploit payloads.
 
-## Layout
+## Suites
 
-| Path | Contents |
-| --- | --- |
-| `corpus/phishing/cases.json` | Synthetic phishing detection & false-positive regression cases (brand spoofing, IDN/homograph, link-text mismatch, `&zwnj;` invisible text, social-footer HTML links, remote-tool vendor self-mail, ARC sealing, link gating) |
-| `corpus/threading/cases.json` | Conversation threading & grouping cases (`References:` / `In-Reply-To:`, `Re:` fallback, non-merging repeated same-sender notifications, cross-account isolation) |
-| `corpus/mime/cases.json` & `corpus/mime/eml/` | Malformed MIME, header-smuggling, RFC 2047 encoding, `List-Unsubscribe` / RFC 8058 one-click, and bidi/control-character fixtures |
-| `specs/ui-invariants.json` & `specs/ui-invariants.md` | Real-pointer, wheel-scroll, context-menu, link/unsubscribe gating, sync-status transparency, and WCAG 2.1 AA / AT-SPI UI invariants |
-| `specs/imap-sync.json` & `specs/imap-sync.md` | IMAP/SMTP sync, transient error retry, offline journal replay interleaving, `UIDVALIDITY`, and Gmail namespace normalization scenarios |
-| `tools/validate.py` | Zero-dependency schema, ID uniqueness, and privacy/safety validator run on every PR |
+| Path | Cases | Contents |
+| --- | --- | --- |
+| `corpus/phishing/cases.json` | 12 | Brand spoofing, link-text mismatch `L1`, `C3` social-footer exclusion, `&zwnj;` `C2.invisible`, remote-tool vendor `F2`, real-world false-positive regressions |
+| `corpus/html-sanitizer/cases.json` | 16 | Script/event XSS, `javascript:`/`data:`, `<base>`/`<meta>`/`<form>`, CSS/SVG/mXSS bypasses (Roundcube `WashtmlTest`), `file://`/`smb://` NTLM leak blocking, remote GIF blocking, EFAIL |
+| `corpus/redteam-security/cases.json` | 18 | EFAIL / unauthenticated CBC, signature wrapping, RLO `A5` spoofed executables, zip-slip/bombs, QR `L11` & device-code `L10`, OAuth PKCE/loopback, `mailto:` CLI injection, TLS pinning, portal-only open, Landlock/seccomp sandbox, Family Safety |
+| `corpus/mime/cases.json` & `eml/` | 10 | Duplicate `From:`/`Content-Type:` smuggling, RFC 8058 `List-Unsubscribe` one-click, 3-level nested `message/rfc822`, mixed-charset RFC 2047, RFC 2231 filename continuations, Unicode RLO bidi overrides, deep `mixed→related→alternative` |
+| `corpus/threading/cases.json` | 8 | `References:`/`In-Reply-To:`, repeated same-sender non-reply notifications not merging, out-of-order delivery, nested `RE: Fwd: Re:`, missing-root siblings, cross-account isolation |
+| `specs/ui-invariants.json` | 15 | Full-row right-click, one-click menu switch, popup hover isolation, conversation-card scroll isolation, continuous virtualized wheel scroll, Unsubscribe open-in-browser, multi-select, keyboard `Shift+F10`, `Ctrl+F` search, bidi stripping |
+| `specs/imap-sync.json` | 8 | Transient IMAP retry, mid-sync journal replay interleaving, backoff recovery, Gmail `[Gmail]/` & special-use mapping, 7-day backfill guard, `UIDVALIDITY`, `EXPUNGE` races |
+| `specs/performance-invariants.json` | 8 | Zero unindexed SQLite FK delete scans, migration parity, hot-query plans, zero serial fsync/scrub loops, zero N+1 DB loops, background worker lanes, popup hover & wrapped-run guards |
+| `specs/accessibility-invariants.json` | 10 | AT-SPI2 completeness, WCAG 2.5.8 24px targets, 100%/125%/200% reflow, focus-visible rings, 20-dialog modal focus traps, spoof-safe header copy, mouse Back, grade-5 plain language, Wayland/X11 early input |
+| `specs/sources-and-cross-reference.md` | — | Cross-reference to Thunderbird, Roundcube, MimeKit, Delta Chat, K-9 Mail, Geary, NeoMutt, Dovecot, and Graphein's own red-team/perf/a11y audits |
 
 ## Validating locally
 
