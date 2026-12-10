@@ -1,0 +1,10 @@
+From: "Trusted Sender" <news@shop.example>
+From: "Second Header" <spoof@attacker.example>
+To: reader@recipient.example
+Subject: Duplicate From Header Smuggling Specimen
+Date: Wed, 09 Dec 2026 12:00:00 +0000
+Message-ID: <mime-001@shop.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Synthetic specimen containing repeated From headers to verify structural anomaly detection.

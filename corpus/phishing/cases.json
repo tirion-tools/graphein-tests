@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "suite": "phishing",
+  "description": "Synthetic phishing detection and false-positive regression cases for email clients.",
+  "cases": [
+    {
+      "id": "PHISH-001",
+      "title": "Unknown verified attacker wrapping PayPal URL in link text triggers L1 Danger",
+      "category": "link_mismatch",
+      "input": {
+        "from_addr": "billing@fresh-phish.example",
+        "from_name": "Billing",
+        "auth_verdict": "verified",
+        "verified_domain": "fresh-phish.example",
+        "links": [
+          {
+            "href": "https://click.fresh-phish.example/steal",
+            "text": "https://www.paypal.com/signin",
+            "source": "html"
+          }
+        ]
+      },
+      "expect": {
+        "has_codes": ["L1"],
+        "min_banner_level": "danger",
+        "auto_junk": true
+      }
+    },
+    {
+      "id": "PHISH-002",
+      "title": "Verified utility bill with popular social-media footer icons does not trip C3",
+      "category": "false_positive",
+      "input": {
+        "from_addr": "ebilling@alectrautilities.com",
+        "from_name": "Alectra Utilities",
+        "auth_verdict": "verified",
+        "verified_domain": "alectrautilities.com",
+        "links": [
+          {"href": "https://www.alectrautilities.com/myaccount", "text": "View bill", "source": "html"},
+          {"href": "https://www.facebook.com/alectrautilities", "text": "", "source": "html"},
+          {"href": "https://www.instagram.com/alectrautilities", "text": "", "source": "html"},
+          {"href": "https://www.linkedin.com/company/alectra-utilities", "text": "", "source": "html"},
+          {"href": "https://www.youtube.com/user/alectrautilities", "text": "", "source": "html"}
+        ]
+      },
+      "expect": {
+        "absent_codes": ["C3"],
+        "max_banner_level": "none",
+        "auto_junk": false
+      }
+    },
+    {
+      "id": "PHISH-003",
+      "title": "Unpopular multi-domain HTML-only links still trigger C3",
+      "category": "hidden_html_links",
+      "input": {
+        "from_addr": "ebilling@utility-notice.example",
+        "from_name": "Utility Notice",
+        "auth_verdict": "verified",
+        "verified_domain": "utility-notice.example",
+        "links": [
+          {"href": "https://login-check-a.example/x", "text": "Verify", "source": "html"},
+          {"href": "https://verify-b.example/y", "text": "Sign in", "source": "html"},
+          {"href": "https://billing-c.example/z", "text": "Pay now", "source": "html"}
+        ]
+      },
+      "expect": {
+        "has_codes": ["C3"]
+      }
+    },
+    {
+      "id": "PHISH-004",
+      "title": "Verified same-domain link with zero-width non-joiner (iOS auto-link prevention) stays clean",
+      "category": "false_positive",
+      "input": {
+        "from_addr": "noreply@wayfair.ca",
+        "from_name": "Wayfair Canada",
+        "auth_verdict": "verified",
+        "verified_domain": "wayfair.ca",
+        "links": [
+          {
+            "href": "https://www.wayfair.ca/order/12345",
+            "text": "#\u200c3017504320",
+            "source": "html"
+          }
+        ]
+      },
+      "expect": {
+        "absent_codes": ["C2.invisible"],
+        "auto_junk": false
+      }
+    },
+    {
+      "id": "PHISH-005",
+      "title": "Unverified message with zero-width non-joiner in link text still triggers C2.invisible",
+      "category": "invisible_text",
+      "input": {
+        "from_addr": "noreply@wayfair.ca",
+        "from_name": "Wayfair Canada",
+        "auth_verdict": "none",
+        "links": [
+          {
+            "href": "https://www.wayfair.ca/order/12345",
+            "text": "#\u200c3017504320",
+            "source": "html"
+          }
+        ]
+      },
+      "expect": {
+        "has_codes": ["C2.invisible"]
+      }
+    },
+    {
+      "id": "PHISH-006",
+      "title": "Verified remote-support vendor emailing from its own domain does not trip F2",
+      "category": "false_positive",
+      "input": {
+        "from_addr": "info@services.teamviewer.com",
+        "from_name": "TeamViewer Info",
+        "auth_verdict": "verified",
+        "verified_domain": "services.teamviewer.com",
+        "cues": ["F2.remote_tool", "S2.callto"]
+      },
+      "expect": {
+        "absent_codes": ["F2"],
+        "auto_junk": false
+      }
+    },
+    {
+      "id": "PHISH-007",
+      "title": "Third-party tech-support scam mentioning remote-access tool and phone cue triggers F2",
+      "category": "tech_support_scam",
+      "input": {
+        "from_addr": "support@billing-help-desk.example",
+        "from_name": "Geek Support",
+        "auth_verdict": "none",
+        "cues": ["F2.remote_tool", "S2.callto"]
+      },
+      "expect": {
+        "has_codes": ["F2"]
+      }
+    },
+    {
+      "id": "PHISH-008",
+      "title": "Verified American Express email with official go.amex link stays clean",
+      "category": "false_positive",
+      "input": {
+        "from_addr": "AmericanExpress@welcome.americanexpress.com",
+        "from_name": "American Express",
+        "auth_verdict": "verified",
+        "verified_domain": "welcome.americanexpress.com",
+        "links": [
+          {"href": "https://go.amex/balance-update", "text": "View balance", "source": "html"}
+        ]
+      },
+      "expect": {
+        "absent_codes": ["L1", "L2", "L5.shortener"],
+        "max_banner_level": "none",
+        "auto_junk": false
+      }
+    },
+    {
+      "id": "PHISH-009",
+      "title": "Verified Amazon Canada order update does not trigger brand impersonation",
+      "category": "false_positive",
+      "input": {
+        "from_addr": "order-update@amazon.ca",
+        "from_name": "Amazon.ca",
+        "auth_verdict": "verified",
+        "verified_domain": "amazon.ca",
+        "links": [
+          {"href": "https://www.amazon.ca/gp/your-account/order-details", "text": "Track package", "source": "html"}
+        ]
+      },
+      "expect": {
+        "max_banner_level": "none",
+        "auto_junk": false
+      }
+    },
+    {
+      "id": "PHISH-010",
+      "title": "Verified Canada Post delivery notification stays clean",
+      "category": "false_positive",
+      "input": {
+        "from_addr": "donotreply@notifications.canadapost-postescanada.ca",
+        "from_name": "Canada Post",
+        "auth_verdict": "verified",
+        "verified_domain": "notifications.canadapost-postescanada.ca",
+        "links": [
+          {"href": "https://www.canadapost-postescanada.ca/track-reperage/en", "text": "Track item", "source": "html"}
+        ]
+      },
+      "expect": {
+        "max_banner_level": "none",
+        "auto_junk": false
+      }
+    },
+    {
+      "id": "PHISH-011",
+      "title": "Verified Sentry error alert from sentry.io stays clean",
+      "category": "false_positive",
+      "input": {
+        "from_addr": "noreply@md.getsentry.com",
+        "from_name": "Sentry",
+        "auth_verdict": "verified",
+        "verified_domain": "getsentry.com",
+        "links": [
+          {"href": "https://sentry.io/organizations/demo/issues/1/", "text": "View issue", "source": "html"}
+        ]
+      },
+      "expect": {
+        "max_banner_level": "none",
+        "auto_junk": false
+      }
+    },
+    {
+      "id": "PHISH-012",
+      "title": "Lookalike sender domain impersonating known brand triggers brand spoofing warning",
+      "category": "brand_spoof",
+      "input": {
+        "from_addr": "security@paypa1-alerts.example",
+        "from_name": "PayPal Security",
+        "auth_verdict": "none",
+        "links": [
+          {"href": "https://paypa1-alerts.example/verify", "text": "Verify account", "source": "html"}
+        ]
+      },
+      "expect": {
+        "min_banner_level": "caution"
+      }
+    }
+  ]
+}

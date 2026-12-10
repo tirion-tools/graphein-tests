@@ -1,0 +1,21 @@
+From: "Store Promotions" <editor@members.retailer.example>
+To: shopper@recipient.example
+Subject: =?UTF-8?B?V2ludGVyIFNhbGUg4oCUIFVwIHRvIDUwJSBPRkY=?=
+Date: Wed, 09 Dec 2026 13:00:00 +0000
+Message-ID: <mime-002@members.retailer.example>
+List-Unsubscribe: <https://www.retailer.example/account/unsubscribe?topic=1&channel=1>
+List-Unsubscribe-Post: List-Unsubscribe=One-Click
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="----=_Part_100"
+
+------=_Part_100
+Content-Type: text/plain; charset=utf-8
+
+Winter sale details. To unsubscribe visit https://www.retailer.example/account/unsubscribe?topic=1&channel=1
+
+------=_Part_100
+Content-Type: text/html; charset=utf-8
+
+<html><body><p>Winter sale details.</p><p><a href="https://www.retailer.example/account/unsubscribe?topic=1&amp;channel=1">Unsubscribe</a></p></body></html>
+
+------=_Part_100--

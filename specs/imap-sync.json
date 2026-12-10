@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "suite": "imap-sync",
+  "description": "IMAP/SMTP sync, offline journal replay, transient server-error retry, and Gmail namespace conformance scenarios.",
+  "cases": [
+    {
+      "id": "SYNC-001",
+      "title": "Transient IMAP NO responses (System Error (Failure), [UNAVAILABLE], [SERVERBUG]) retry without permanent failure",
+      "expect": "Operation remains queued with bounded exponential backoff instead of failing permanently to Needs Attention.",
+      "thunderbird_ref": "mailnews/imap/test/unit/test_imapStatusClose.js"
+    },
+    {
+      "id": "SYNC-002",
+      "title": "Pending offline journal mutations interleave during large body downloads",
+      "expect": "User moves, deletes, and flag changes replay promptly mid-sync instead of waiting behind multi-thousand-message backfill.",
+      "graphein_test": "mail/Tests/ReplayTransientErrorTests.cs"
+    },
+    {
+      "id": "SYNC-003",
+      "title": "Automatic backoff sync recovery emits SyncDone(OK) so desktop clears Sync Failed",
+      "expect": "After a transient sync failure, when an automatic retry succeeds, the engine emits SyncDone(OK) even though no explicit user StartSync requested it."
+    },
+    {
+      "id": "SYNC-004",
+      "title": "Gmail [Gmail]/ and [Google Mail]/ namespace prefixes strip cleanly in folder display names",
+      "expect": "Folders such as [Gmail]/Spam and [Gmail]/Drafts display as Spam and Drafts without duplicating top-level namespace clutter.",
+      "graphein_test": "desktop_app_test (Profile.StripsGmailNamespacePrefix)"
+    },
+    {
+      "id": "SYNC-005",
+      "title": "7-day historical backfill guard prevents auto-Junking older synced archive messages",
+      "expect": "Initial historical sync older than 7 days records phishing signals without silently moving legacy mail out of Inbox."
+    }
+  ]
+}

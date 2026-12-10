@@ -1,0 +1,21 @@
+From: "Normal" <sender@docs.example>
+To: reader@recipient.example
+Subject: Invoice =?UTF-8?Q?2026?= with RLO bidi control
+Date: Wed, 09 Dec 2026 14:00:00 +0000
+Message-ID: <mime-003@docs.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="outer-boundary-1"
+
+--outer-boundary-1
+Content-Type: text/plain; charset=utf-8
+
+Attached is the synthetic invoice specimen.
+
+--outer-boundary-1
+Content-Type: application/pdf; name="invoice_2026.pdf"
+Content-Disposition: attachment; filename="invoice_2026.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKJSBTeW50aGV0aWMgaW5lcnQgc3BlY2ltZW4K
+
+--outer-boundary-1--

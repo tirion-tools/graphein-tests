@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "suite": "ui-invariants",
+  "description": "Interactive pointer, wheel-scroll, context-menu, link/unsubscribe gating, sync transparency, and accessibility invariants verified against the live desktop binary under Xvfb + xdotool + AT-SPI.",
+  "cases": [
+    {
+      "id": "UI-001",
+      "category": "context_menu",
+      "title": "Right-click opens row context menu across full row width including hover-actions strip",
+      "steps": [
+        "Hover row 0 at 20%, 50%, and 90% width (over right-side hover action icons)",
+        "Send real X11 button-3 click at each coordinate"
+      ],
+      "expect": "Context menu ('Message actions') opens at every horizontal position on the row.",
+      "graphein_test": "desktop_ui_invariants_gui",
+      "thunderbird_ref": "mail/base/test/browser/browser_mailContext.js"
+    },
+    {
+      "id": "UI-002",
+      "category": "context_menu",
+      "title": "Single right-click on another row while a context menu is open switches rows and opens its menu",
+      "steps": [
+        "Right-click row 0 so its context menu opens",
+        "Move pointer onto another visible row outside the open menu bounds and send ONE button-3 click"
+      ],
+      "expect": "Selection moves to the clicked row and its context menu opens in a single right-click (no extra dismiss click required).",
+      "graphein_test": "desktop_ui_invariants_gui",
+      "thunderbird_ref": "mail/base/test/browser/browser_mailContext.js"
+    },
+    {
+      "id": "UI-003",
+      "category": "popup_isolation",
+      "title": "Moving pointer across an open context menu never changes hover or selection on rows underneath",
+      "steps": [
+        "Open row 0 context menu",
+        "Sweep pointer across menu items positioned directly over underlying message rows"
+      ],
+      "expect": "Row 0 stays selected and menu remains open; underlying pane never receives popup hover or click bleed-through.",
+      "graphein_test": "desktop_ui_invariants_gui + check_perf_invariants.py (NoPopupHierarchy)"
+    },
+    {
+      "id": "UI-004",
+      "category": "scroll_isolation",
+      "title": "Mouse-wheel scrolling inside Conversation cards strip never scrolls the reader header or body below",
+      "steps": [
+        "Open a multi-message conversation with overflowing cards and a scrollable body",
+        "Wheel down inside the Conversation cards strip and compare card, header, and body positions",
+        "Positive control: wheel down inside the reader body and verify the body scrolls"
+      ],
+      "expect": "Conversation cards scroll independently while reader header and body stay fixed; body wheel still scrolls body.",
+      "graphein_test": "desktop_ui_invariants_gui"
+    },
+    {
+      "id": "UI-005",
+      "category": "virtual_scroll",
+      "title": "Continuous mouse-wheel scrolling in conversation mode advances past chunk boundaries without stalling",
+      "steps": [
+        "Open an Inbox with >100 conversation rows (conversations = true)",
+        "Send repeated wheel-down bursts over the Messages table past the 64-row chunk boundary",
+        "Scroll back up to the top"
+      ],
+      "expect": "Visible rows advance smoothly past row 80+ with no stalls or snap-backs, and scrolling up returns to row 0.",
+      "graphein_test": "desktop_ui_invariants_gui",
+      "thunderbird_ref": "mail/base/test/browser/browser_threadTree.js"
+    },
+    {
+      "id": "UI-006",
+      "category": "link_gating",
+      "title": "Unsubscribe 'Open in browser...' opens safe HTTPS unsubscribe links through the external URI portal",
+      "steps": [
+        "Open a clean message with a verified same-domain HTTPS List-Unsubscribe header",
+        "Open the Unsubscribe dialog, choose 'Open the unsubscribe page', and click 'Open in browser...'"
+      ],
+      "expect": "Link check returns kOpen and hands the URL to the platform OpenURI portal (or surfaces the portal-unavailable copy dialog in headless tests) rather than silently closing.",
+      "graphein_test": "desktop_ui_invariants_gui + [[nodiscard]] MailView::activate_link",
+      "thunderbird_ref": "mail/base/test/browser/browser_messageHeader.js"
+    },
+    {
+      "id": "UI-007",
+      "category": "selection",
+      "title": "Plain click, Shift+click, Ctrl+click, Ctrl+Shift+click, Shift+Down, and Ctrl+A match desktop selection semantics",
+      "steps": [
+        "Click row a, Shift+click row b, Ctrl+click add/remove, Ctrl+Shift+click range, plain click reset",
+        "Repeat in unified All inboxes and Search results"
+      ],
+      "expect": "AT-SPI selected states and reader multi-select summary match exact expected row sets.",
+      "graphein_test": "desktop_pointer_click_gui",
+      "thunderbird_ref": "mail/base/test/browser/browser_threadTree.js"
+    },
+    {
+      "id": "UI-008",
+      "category": "sync_status",
+      "title": "Account sync failures surface in Operations with a Retry action and clear automatically on recovery",
+      "steps": [
+        "Emit account Error + SyncDone(FAILED)",
+        "Verify Operations drawer surfaces the failure with a Try again action",
+        "Emit automatic backoff recovery SyncDone(OK)"
+      ],
+      "expect": "Sync failed badge and Operations entry clear cleanly with no stale error state.",
+      "graphein_test": "desktop_app_test (Profile.SyncFailureSurfacesInOperationsAndClearsOnRecovery)"
+    },
+    {
+      "id": "UI-009",
+      "category": "layout_invariants",
+      "title": "Inline action buttons beside single-line status banners sit directly after the text, not at wrap-box edge",
+      "steps": [
+        "Static analysis rejects wrapped TextRun .size().x in inline horizontal positioning without runs.measure()"
+      ],
+      "expect": "Zero wrapped-TextRun positioning regressions across desktop/ui/.",
+      "graphein_test": "tools/check_perf_invariants.py"
+    },
+    {
+      "id": "UI-010",
+      "category": "responsiveness",
+      "title": "Background security/recovery sweeps stay on the low-priority worker lane and yield to interactive queries",
+      "steps": [
+        "Static analysis rejects interactive worker_->submit() inside MailView::sweep_phish, scan_recovery, and refresh_feed_marks"
+      ],
+      "expect": "Interactive folder switching and message opening never queue behind background sweeps.",
+      "graphein_test": "tools/check_perf_invariants.py"
+    }
+  ]
+}

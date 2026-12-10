@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "suite": "mime",
+  "description": "Synthetic RFC 5322, MIME, encoding, header-smuggling, and unsubscribe specimens (informed by real-world mailers and Thunderbird mailnews/mime edge cases).",
+  "cases": [
+    {
+      "id": "MIME-001",
+      "title": "Duplicate From headers are detected as a structural smuggling anomaly",
+      "eml": "eml/duplicate_from.eml",
+      "expect": {
+        "structural_tricks": ["repeated_from"],
+        "must_not_crash": true
+      }
+    },
+    {
+      "id": "MIME-002",
+      "title": "RFC 8058 List-Unsubscribe + List-Unsubscribe-Post extracts HTTPS target and one-click capability",
+      "eml": "eml/list_unsubscribe_oneclick.eml",
+      "expect": {
+        "unsubscribe_https": "https://www.retailer.example/account/unsubscribe?topic=1&channel=1",
+        "unsubscribe_one_click": true,
+        "decoded_subject": "Winter Sale \u2014 Up to 50% OFF",
+        "must_not_crash": true
+      }
+    },
+    {
+      "id": "MIME-003",
+      "title": "Multipart attachment parses cleanly without executing content or crashing on truncated payload",
+      "eml": "eml/malformed_and_attachment.eml",
+      "expect": {
+        "attachment_filenames": ["invoice_2026.pdf"],
+        "must_not_crash": true
+      }
+    }
+  ]
+}
