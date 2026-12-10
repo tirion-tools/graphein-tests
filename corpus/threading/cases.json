@@ -7,9 +7,9 @@
       "id": "THREAD-001",
       "title": "Strict In-Reply-To and References chain groups messages into one conversation",
       "messages": [
-        {"id": "m1", "account": 1, "from": "alice@sender.example", "subject": "Q4 Launch Plan", "message_id": "<m1@sender.example>", "date": "2026-12-01T10:00:00Z"},
-        {"id": "m2", "account": 1, "from": "bob@recipient.example", "subject": "Re: Q4 Launch Plan", "message_id": "<m2@recipient.example>", "in_reply_to": "<m1@sender.example>", "references": ["<m1@sender.example>"], "date": "2026-12-01T10:15:00Z"},
-        {"id": "m3", "account": 1, "from": "alice@sender.example", "subject": "Re: Q4 Launch Plan", "message_id": "<m3@sender.example>", "in_reply_to": "<m2@recipient.example>", "references": ["<m1@sender.example>", "<m2@recipient.example>"], "date": "2026-12-01T11:00:00Z"}
+        {"id": "m1", "account": 1, "from": "alice@sender.example", "to": ["bob@recipient.example"], "subject": "Q4 Launch Plan", "message_id": "<m1@sender.example>", "date": "2026-12-01T10:00:00Z"},
+        {"id": "m2", "account": 1, "from": "bob@recipient.example", "to": ["alice@sender.example"], "subject": "Re: Q4 Launch Plan", "message_id": "<m2@recipient.example>", "in_reply_to": "<m1@sender.example>", "references": ["<m1@sender.example>"], "date": "2026-12-01T10:15:00Z"},
+        {"id": "m3", "account": 1, "from": "alice@sender.example", "to": ["bob@recipient.example"], "subject": "Re: Q4 Launch Plan", "message_id": "<m3@sender.example>", "in_reply_to": "<m2@recipient.example>", "references": ["<m1@sender.example>", "<m2@recipient.example>"], "date": "2026-12-01T11:00:00Z"}
       ],
       "expect_groups": [["m1", "m2", "m3"]]
     },
@@ -18,9 +18,9 @@
       "title": "Repeated non-reply automated notifications with identical subject must NOT merge",
       "rationale": "Prevents collapsing 70+ weekly balance updates or delivery alerts into one mega-thread.",
       "messages": [
-        {"id": "n1", "account": 1, "from": "alerts@bank.example", "subject": "Your balance update", "message_id": "<n1@bank.example>", "date": "2026-11-01T08:00:00Z"},
-        {"id": "n2", "account": 1, "from": "alerts@bank.example", "subject": "Your balance update", "message_id": "<n2@bank.example>", "date": "2026-11-08T08:00:00Z"},
-        {"id": "n3", "account": 1, "from": "alerts@bank.example", "subject": "Your balance update", "message_id": "<n3@bank.example>", "date": "2026-11-15T08:00:00Z"}
+        {"id": "n1", "account": 1, "from": "alerts@bank.example", "to": ["reader@recipient.example"], "subject": "Your balance update", "message_id": "<n1@bank.example>", "date": "2026-11-01T08:00:00Z"},
+        {"id": "n2", "account": 1, "from": "alerts@bank.example", "to": ["reader@recipient.example"], "subject": "Your balance update", "message_id": "<n2@bank.example>", "date": "2026-11-08T08:00:00Z"},
+        {"id": "n3", "account": 1, "from": "alerts@bank.example", "to": ["reader@recipient.example"], "subject": "Your balance update", "message_id": "<n3@bank.example>", "date": "2026-11-15T08:00:00Z"}
       ],
       "expect_groups": [["n1"], ["n2"], ["n3"]]
     },
@@ -28,8 +28,8 @@
       "id": "THREAD-003",
       "title": "Reply with Re: prefix and missing References falls back to matching recent conversation",
       "messages": [
-        {"id": "r1", "account": 1, "from": "alice@sender.example", "subject": "Dinner Friday?", "message_id": "<r1@sender.example>", "date": "2026-12-05T14:00:00Z"},
-        {"id": "r2", "account": 1, "from": "bob@recipient.example", "subject": "Re: Dinner Friday?", "message_id": "<r2@recipient.example>", "date": "2026-12-05T15:30:00Z"}
+        {"id": "r1", "account": 1, "from": "alice@sender.example", "to": ["bob@recipient.example"], "subject": "Dinner Friday?", "message_id": "<r1@sender.example>", "date": "2026-12-05T14:00:00Z"},
+        {"id": "r2", "account": 1, "from": "bob@recipient.example", "to": ["alice@sender.example"], "subject": "Re: Dinner Friday?", "message_id": "<r2@recipient.example>", "date": "2026-12-05T15:30:00Z"}
       ],
       "expect_groups": [["r1", "r2"]]
     },
@@ -37,8 +37,8 @@
       "id": "THREAD-004",
       "title": "Same subject and headers across two distinct accounts never merge across account boundaries",
       "messages": [
-        {"id": "a1", "account": 1, "from": "alice@sender.example", "subject": "Contract draft", "message_id": "<c1@sender.example>", "date": "2026-12-05T10:00:00Z"},
-        {"id": "a2", "account": 2, "from": "alice@sender.example", "subject": "Re: Contract draft", "message_id": "<c2@sender.example>", "in_reply_to": "<c1@sender.example>", "date": "2026-12-05T10:30:00Z"}
+        {"id": "a1", "account": 1, "from": "alice@sender.example", "to": ["bob@recipient.example"], "subject": "Contract draft", "message_id": "<c1@sender.example>", "date": "2026-12-05T10:00:00Z"},
+        {"id": "a2", "account": 2, "from": "alice@sender.example", "to": ["bob@recipient.example"], "subject": "Re: Contract draft", "message_id": "<c2@sender.example>", "in_reply_to": "<c1@sender.example>", "date": "2026-12-05T10:30:00Z"}
       ],
       "expect_groups": [["a1"], ["a2"]]
     },
@@ -46,8 +46,8 @@
       "id": "THREAD-005",
       "title": "Non-reply messages separated beyond fallback window stay independent",
       "messages": [
-        {"id": "w1", "account": 1, "from": "news@digest.example", "subject": "Monthly Statement Ready", "message_id": "<w1@digest.example>", "date": "2026-09-01T09:00:00Z"},
-        {"id": "w2", "account": 1, "from": "news@digest.example", "subject": "Monthly Statement Ready", "message_id": "<w2@digest.example>", "date": "2026-10-01T09:00:00Z"}
+        {"id": "w1", "account": 1, "from": "news@digest.example", "to": ["reader@recipient.example"], "subject": "Monthly Statement Ready", "message_id": "<w1@digest.example>", "date": "2026-09-01T09:00:00Z"},
+        {"id": "w2", "account": 1, "from": "news@digest.example", "to": ["reader@recipient.example"], "subject": "Monthly Statement Ready", "message_id": "<w2@digest.example>", "date": "2026-10-01T09:00:00Z"}
       ],
       "expect_groups": [["w1"], ["w2"]]
     },
@@ -56,8 +56,8 @@
       "title": "Out-of-order delivery (reply arrives before root message) still links into one conversation",
       "thunderbird_ref": "mailnews/db/msgdb/test/unit/test_threading.js",
       "messages": [
-        {"id": "o2", "account": 1, "from": "bob@recipient.example", "subject": "Re: Budget review", "message_id": "<o2@recipient.example>", "in_reply_to": "<o1@sender.example>", "references": ["<o1@sender.example>"], "date": "2026-12-06T12:15:00Z"},
-        {"id": "o1", "account": 1, "from": "alice@sender.example", "subject": "Budget review", "message_id": "<o1@sender.example>", "date": "2026-12-06T12:00:00Z"}
+        {"id": "o2", "account": 1, "from": "bob@recipient.example", "to": ["alice@sender.example"], "subject": "Re: Budget review", "message_id": "<o2@recipient.example>", "in_reply_to": "<o1@sender.example>", "references": ["<o1@sender.example>"], "date": "2026-12-06T12:15:00Z"},
+        {"id": "o1", "account": 1, "from": "alice@sender.example", "to": ["bob@recipient.example"], "subject": "Budget review", "message_id": "<o1@sender.example>", "date": "2026-12-06T12:00:00Z"}
       ],
       "expect_groups": [["o1", "o2"]]
     },
@@ -66,8 +66,8 @@
       "title": "Nested Re:/Fwd:/RE: reply prefixes normalize to the same conversation subject",
       "thunderbird_ref": "mailnews/db/msgdb/test/unit/test_threading.js",
       "messages": [
-        {"id": "p1", "account": 1, "from": "alice@sender.example", "subject": "Release Checklist", "message_id": "<p1@sender.example>", "date": "2026-12-06T10:00:00Z"},
-        {"id": "p2", "account": 1, "from": "bob@recipient.example", "subject": "RE: Fwd: Re: Release Checklist", "message_id": "<p2@recipient.example>", "date": "2026-12-06T10:30:00Z"}
+        {"id": "p1", "account": 1, "from": "alice@sender.example", "to": ["bob@recipient.example"], "subject": "Release Checklist", "message_id": "<p1@sender.example>", "date": "2026-12-06T10:00:00Z"},
+        {"id": "p2", "account": 1, "from": "bob@recipient.example", "to": ["alice@sender.example"], "subject": "RE: Fwd: Re: Release Checklist", "message_id": "<p2@recipient.example>", "date": "2026-12-06T10:30:00Z"}
       ],
       "expect_groups": [["p1", "p2"]]
     },
@@ -76,8 +76,8 @@
       "title": "Sibling replies sharing a deleted/missing root Message-ID in References group together",
       "thunderbird_ref": "mailnews/db/msgdb/test/unit/test_threading.js",
       "messages": [
-        {"id": "s1", "account": 1, "from": "alice@sender.example", "subject": "Re: Missing root", "message_id": "<s1@sender.example>", "in_reply_to": "<gone-root@origin.example>", "references": ["<gone-root@origin.example>"], "date": "2026-12-07T09:00:00Z"},
-        {"id": "s2", "account": 1, "from": "bob@recipient.example", "subject": "Re: Missing root", "message_id": "<s2@recipient.example>", "in_reply_to": "<gone-root@origin.example>", "references": ["<gone-root@origin.example>"], "date": "2026-12-07T09:10:00Z"}
+        {"id": "s1", "account": 1, "from": "alice@sender.example", "to": ["bob@recipient.example"], "subject": "Re: Missing root", "message_id": "<s1@sender.example>", "in_reply_to": "<gone-root@origin.example>", "references": ["<gone-root@origin.example>"], "date": "2026-12-07T09:00:00Z"},
+        {"id": "s2", "account": 1, "from": "bob@recipient.example", "to": ["alice@sender.example"], "subject": "Re: Missing root", "message_id": "<s2@recipient.example>", "in_reply_to": "<gone-root@origin.example>", "references": ["<gone-root@origin.example>"], "date": "2026-12-07T09:10:00Z"}
       ],
       "expect_groups": [["s1", "s2"]]
     }
