@@ -4,7 +4,7 @@ We track high-value email-client scenarios from Thunderbird's public test suites
 
 ## Covered today
 
-| Area | Thunderbird reference | `mail-conformance` IDs |
+| Area | Thunderbird reference | `graphein-tests` IDs |
 | --- | --- | --- |
 | Row context menu (full width, multi-select, switch while open) | `mail/base/test/browser/browser_mailContext.js` | `UI-001`, `UI-002`, `UI-003` |
 | Thread-tree selection & virtualized scrolling | `mail/base/test/browser/browser_threadTree.js` | `UI-005`, `UI-007` |

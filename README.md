@@ -1,4 +1,4 @@
-# mail-conformance
+# graphein-tests
 
 Public, client-agnostic test cases, synthetic email fixtures, and interaction invariants for desktop email clients — maintained by [Tirion](https://tirion.tools) and executed continuously against [Graphein](https://tirion.tools/graphein).
 

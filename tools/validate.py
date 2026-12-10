@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Zero-dependency validator for tirion-tools/mail-conformance.
+"""Zero-dependency validator for tirion-tools/graphein-tests.
 
 Checks:
   1. Every JSON corpus/spec file parses cleanly and matches required keys.
@@ -128,7 +128,7 @@ def main():
 
     for p in problems:
         print("FAIL:", p)
-    print(f"mail-conformance validate: {total_cases} case(s), {len(problems)} problem(s)")
+    print(f"graphein-tests validate: {total_cases} case(s), {len(problems)} problem(s)")
     return 1 if problems else 0
 
 
