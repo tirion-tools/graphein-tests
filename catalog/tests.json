@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2358,
-  "catalog_sha256": "b44150c9dad46a2eb95b4f4b82d34b1ad98dff213b8ebd9a4419190b710b31fd",
+  "total_tests": 2360,
+  "catalog_sha256": "519ee48d77b419687ebecdcfbf7e207d2c3ced59d475af8fb405bb78a10bf664",
   "counts_by_layer": {
     "conformance": 161,
-    "cpp-e2e": 42,
+    "cpp-e2e": 43,
     "cpp-integration": 140,
-    "cpp-unit": 1167,
+    "cpp-unit": 1168,
     "csharp-unit": 595,
     "fuzz": 42,
     "gui-xvfb": 53,
@@ -4263,6 +4263,12 @@
       "name": "FindWheelScrollZoomAndA11yJson"
     },
     {
+      "id": "cpp:LiteDocument.RendersMultiPagePdfWithPrintImages",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "RendersMultiPagePdfWithPrintImages"
+    },
+    {
       "id": "cpp:LiteDocument.RendersNestedTablesAndDisplayBlockTd",
       "layer": "cpp-unit",
       "suite": "LiteDocument",
@@ -4279,6 +4285,12 @@
       "layer": "cpp-unit",
       "suite": "LiteDocument",
       "name": "SuppliesAndRevokesPngResourcesAndBlocksExternalUrls"
+    },
+    {
+      "id": "cpp:LiteRendererE2E.SandboxedPrintToPdf",
+      "layer": "cpp-e2e",
+      "suite": "LiteRendererE2E",
+      "name": "SandboxedPrintToPdf"
     },
     {
       "id": "cpp:LiteRendererE2E.SandboxedRoundTripRenderLinkFindSelectA11y",
