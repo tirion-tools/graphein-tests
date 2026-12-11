@@ -4,18 +4,18 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2349`
-- **Catalog SHA-256 (`catalog_sha256`):** `79996b8a5eee13723f7688081cc65c0e0732ab80b2035c15ad7927b5360ae697`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `2b8828343fcf519c033315634fb4f3408c04088950f7f68150b21342ed1f59db`
+- **Total tests:** `2358`
+- **Catalog SHA-256 (`catalog_sha256`):** `b44150c9dad46a2eb95b4f4b82d34b1ad98dff213b8ebd9a4419190b710b31fd`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `b50749da58f61e2d0e6bac2f901fa31e3e2b653ab13549863314ac93f67b1d13`
 
 ## Breakdown by layer
 
 | Layer | Test Count |
 | --- | ---: |
 | `conformance` | 161 |
-| `cpp-e2e` | 41 |
+| `cpp-e2e` | 42 |
 | `cpp-integration` | 140 |
-| `cpp-unit` | 1159 |
+| `cpp-unit` | 1167 |
 | `csharp-unit` | 595 |
 | `fuzz` | 42 |
 | `gui-xvfb` | 53 |
@@ -42,6 +42,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-e2e` | `DenialMatrix` | 1 |
 | `cpp-e2e` | `DevSendE2E` | 1 |
 | `cpp-e2e` | `IndexerDenialMatrix` | 1 |
+| `cpp-e2e` | `LiteRendererE2E` | 1 |
 | `cpp-e2e` | `MailEngineE2E` | 4 |
 | `cpp-e2e` | `SearchPipeline` | 4 |
 | `cpp-e2e` | `SetupCertE2E` | 1 |
@@ -187,6 +188,8 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ListModel` | 3 |
 | `cpp-unit` | `ListSources` | 3 |
 | `cpp-unit` | `ListView` | 1 |
+| `cpp-unit` | `LiteContainer` | 1 |
+| `cpp-unit` | `LiteDocument` | 4 |
 | `cpp-unit` | `LogPump` | 6 |
 | `cpp-unit` | `LookupSession` | 2 |
 | `cpp-unit` | `Loopback` | 11 |
@@ -234,7 +237,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `PreviewSweep` | 1 |
 | `cpp-unit` | `PreviewValidator` | 4 |
 | `cpp-unit` | `ProcCheckReal` | 1 |
-| `cpp-unit` | `ProcTree` | 22 |
+| `cpp-unit` | `ProcTree` | 25 |
 | `cpp-unit` | `Profile` | 32 |
 | `cpp-unit` | `ProfileFolder` | 7 |
 | `cpp-unit` | `ProtectedAttachment` | 11 |
