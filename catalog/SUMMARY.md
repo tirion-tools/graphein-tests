@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2348`
-- **Catalog SHA-256 (`catalog_sha256`):** `4d0b656187efdf39216f20c39659118f6dbe5f569c9514980c1e23f4f67d7856`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `7a5cec1ca1052e59995db798649586a615c0950141a402593f759acf3e288e5b`
+- **Total tests:** `2349`
+- **Catalog SHA-256 (`catalog_sha256`):** `79996b8a5eee13723f7688081cc65c0e0732ab80b2035c15ad7927b5360ae697`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `2b8828343fcf519c033315634fb4f3408c04088950f7f68150b21342ed1f59db`
 
 ## Breakdown by layer
 
@@ -16,7 +16,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-e2e` | 41 |
 | `cpp-integration` | 140 |
 | `cpp-unit` | 1159 |
-| `csharp-unit` | 594 |
+| `csharp-unit` | 595 |
 | `fuzz` | 42 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
@@ -377,7 +377,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `csharp-unit` | `OpenBodyTestEnvTests` | 2 |
 | `csharp-unit` | `OpenDraftTests` | 4 |
 | `csharp-unit` | `OutboxTests` | 20 |
-| `csharp-unit` | `PartBlobTests` | 5 |
+| `csharp-unit` | `PartBlobTests` | 6 |
 | `csharp-unit` | `PerfInvariantTests` | 4 |
 | `csharp-unit` | `PermanentDeleteTestEnvTests` | 2 |
 | `csharp-unit` | `PhishCountsTests` | 9 |

@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "total_tests": 2348,
-  "catalog_sha256": "4d0b656187efdf39216f20c39659118f6dbe5f569c9514980c1e23f4f67d7856",
+  "total_tests": 2349,
+  "catalog_sha256": "79996b8a5eee13723f7688081cc65c0e0732ab80b2035c15ad7927b5360ae697",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 41,
     "cpp-integration": 140,
     "cpp-unit": 1159,
-    "csharp-unit": 594,
+    "csharp-unit": 595,
     "fuzz": 42,
     "gui-xvfb": 53,
     "integration-e2e": 1,
@@ -10507,6 +10507,12 @@
       "layer": "csharp-unit",
       "suite": "OutboxTests",
       "name": "Wire_RejectsControlCharsInRecipientAddress"
+    },
+    {
+      "id": "csharp:PartBlobTests.BackfillPartBlobsAsync_ParsesOffWriterThreadAndCancelsWithoutLeavingParseGuardSlots",
+      "layer": "csharp-unit",
+      "suite": "PartBlobTests",
+      "name": "BackfillPartBlobsAsync_ParsesOffWriterThreadAndCancelsWithoutLeavingParseGuardSlots"
     },
     {
       "id": "csharp:PartBlobTests.Backfill_AddsBlobsToATreeStoredWithout_AndSkipsDone",
