@@ -4,20 +4,20 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2400`
-- **Catalog SHA-256 (`catalog_sha256`):** `025e22da9f029940be90d17028f4729286d074d915662a6f52e20798528d50b6`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `f9d4e568a09b3582614d7d048bc4a6e9236d71162c6fa89dd8aff9f016558759`
+- **Total tests:** `2367`
+- **Catalog SHA-256 (`catalog_sha256`):** `9c722adcbed5e77c5457a290038a3cd96a6165ad388041831604d2c0d1bbd279`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `1f890119a9c19e1980a85fb13ce77cc2d1b683865b841e6a152ba587145749a7`
 
 ## Breakdown by layer
 
 | Layer | Test Count |
 | --- | ---: |
 | `conformance` | 161 |
-| `cpp-e2e` | 44 |
-| `cpp-integration` | 140 |
-| `cpp-unit` | 1187 |
-| `csharp-unit` | 615 |
-| `fuzz` | 42 |
+| `cpp-e2e` | 45 |
+| `cpp-integration` | 120 |
+| `cpp-unit` | 1171 |
+| `csharp-unit` | 616 |
+| `fuzz` | 43 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
 | `rust-unit` | 157 |
@@ -42,18 +42,17 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-e2e` | `DenialMatrix` | 1 |
 | `cpp-e2e` | `DevSendE2E` | 1 |
 | `cpp-e2e` | `IndexerDenialMatrix` | 1 |
-| `cpp-e2e` | `LiteRendererE2E` | 3 |
+| `cpp-e2e` | `LiteRendererE2E` | 4 |
 | `cpp-e2e` | `MailEngineE2E` | 4 |
 | `cpp-e2e` | `SearchPipeline` | 4 |
 | `cpp-e2e` | `SetupCertE2E` | 1 |
 | `cpp-e2e` | `SyncAcceptance` | 3 |
-| `cpp-e2e` | `WinCefE2E` | 3 |
 | `cpp-e2e` | `WinEngineE2E` | 5 |
 | `cpp-e2e` | `WinHelpersE2E` | 7 |
 | `cpp-e2e` | `WinIndexerE2E` | 1 |
+| `cpp-e2e` | `WinRendererE2E` | 3 |
 | `cpp-integration` | `Address` | 7 |
 | `cpp-integration` | `Attach` | 6 |
-| `cpp-integration` | `ComposerChannel` | 6 |
 | `cpp-integration` | `ComposerLayout` | 5 |
 | `cpp-integration` | `Cups` | 2 |
 | `cpp-integration` | `DraftSaver` | 5 |
@@ -65,7 +64,6 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-integration` | `PrintSavePdf` | 1 |
 | `cpp-integration` | `Profile` | 9 |
 | `cpp-integration` | `RasterPdf` | 6 |
-| `cpp-integration` | `RealTree` | 14 |
 | `cpp-integration` | `Reply` | 15 |
 | `cpp-integration` | `SendChecks` | 15 |
 | `cpp-integration` | `SendTiming` | 1 |
@@ -96,8 +94,6 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `Check` | 1 |
 | `cpp-unit` | `ChecksProfile` | 4 |
 | `cpp-unit` | `ChecksSummary` | 7 |
-| `cpp-unit` | `ChromiumFeatures` | 2 |
-| `cpp-unit` | `ChromiumSwitches` | 1 |
 | `cpp-unit` | `Codec` | 3 |
 | `cpp-unit` | `Command` | 7 |
 | `cpp-unit` | `Compile` | 13 |
@@ -110,7 +106,6 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ContactsPhoto` | 1 |
 | `cpp-unit` | `ContactsVcard` | 4 |
 | `cpp-unit` | `ContentMemfd` | 1 |
-| `cpp-unit` | `ContentPolicy` | 1 |
 | `cpp-unit` | `Controller` | 6 |
 | `cpp-unit` | `Conversation` | 1 |
 | `cpp-unit` | `CopyButtonVisual` | 2 |
@@ -124,7 +119,6 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `DecorationRule` | 1 |
 | `cpp-unit` | `Desc` | 1 |
 | `cpp-unit` | `DevAccount` | 4 |
-| `cpp-unit` | `DevTools` | 1 |
 | `cpp-unit` | `Diagnostics` | 1 |
 | `cpp-unit` | `Discovery` | 15 |
 | `cpp-unit` | `DiscoveryDns` | 2 |
@@ -151,7 +145,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `FeedSweepTest` | 9 |
 | `cpp-unit` | `FetchCause` | 1 |
 | `cpp-unit` | `FetchMatrix` | 26 |
-| `cpp-unit` | `FetchPolicy` | 4 |
+| `cpp-unit` | `FetchPolicy` | 5 |
 | `cpp-unit` | `FetchReplyValidator` | 4 |
 | `cpp-unit` | `FetchSession` | 5 |
 | `cpp-unit` | `FetchSplit` | 2 |
@@ -182,7 +176,6 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `Keymap` | 5 |
 | `cpp-unit` | `Keyring` | 1 |
 | `cpp-unit` | `KeyringWorker` | 1 |
-| `cpp-unit` | `LaunchPolicy` | 2 |
 | `cpp-unit` | `Layout` | 22 |
 | `cpp-unit` | `LayoutPreset` | 1 |
 | `cpp-unit` | `LinkDialog` | 6 |
@@ -191,7 +184,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ListView` | 1 |
 | `cpp-unit` | `LiteComposerTest` | 10 |
 | `cpp-unit` | `LiteContainer` | 1 |
-| `cpp-unit` | `LiteDocument` | 12 |
+| `cpp-unit` | `LiteDocument` | 17 |
 | `cpp-unit` | `LogPump` | 6 |
 | `cpp-unit` | `LookupSession` | 2 |
 | `cpp-unit` | `Loopback` | 11 |
@@ -239,7 +232,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `PreviewSweep` | 1 |
 | `cpp-unit` | `PreviewValidator` | 4 |
 | `cpp-unit` | `ProcCheckReal` | 1 |
-| `cpp-unit` | `ProcTree` | 26 |
+| `cpp-unit` | `ProcTree` | 12 |
 | `cpp-unit` | `Profile` | 32 |
 | `cpp-unit` | `ProfileFolder` | 7 |
 | `cpp-unit` | `ProtectedAttachment` | 11 |
@@ -259,10 +252,10 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `RecoveryNoticeTest` | 3 |
 | `cpp-unit` | `RedirectRequest` | 4 |
 | `cpp-unit` | `RemoteImagesStatus` | 3 |
-| `cpp-unit` | `RemoteImagesView` | 6 |
+| `cpp-unit` | `RemoteImagesView` | 7 |
 | `cpp-unit` | `RendererEnvelope` | 6 |
 | `cpp-unit` | `RendererMalformed` | 1 |
-| `cpp-unit` | `RendererService` | 22 |
+| `cpp-unit` | `RendererService` | 20 |
 | `cpp-unit` | `ReportPhishing` | 1 |
 | `cpp-unit` | `ResNqueryResolver` | 6 |
 | `cpp-unit` | `ResolveSystem` | 1 |
@@ -372,7 +365,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `csharp-unit` | `JmapTests` | 2 |
 | `csharp-unit` | `LargeBodyTestEnvTests` | 1 |
 | `csharp-unit` | `ListKeysTests` | 4 |
-| `csharp-unit` | `ListSink` | 19 |
+| `csharp-unit` | `ListSink` | 20 |
 | `csharp-unit` | `ListSortTests` | 6 |
 | `csharp-unit` | `ListsTests` | 5 |
 | `csharp-unit` | `MailFrameTests` | 11 |
@@ -432,7 +425,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `csharp-unit` | `warns` | 4 |
 | `csharp-unit` | `with` | 13 |
 | `fuzz` | `fuzz-c` | 1 |
-| `fuzz` | `fuzz-cc` | 30 |
+| `fuzz` | `fuzz-cc` | 31 |
 | `fuzz` | `fuzz-rs` | 11 |
 | `gui-xvfb` | `composer-gui` | 4 |
 | `gui-xvfb` | `desktop-gui` | 46 |

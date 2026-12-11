@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "total_tests": 2400,
-  "catalog_sha256": "025e22da9f029940be90d17028f4729286d074d915662a6f52e20798528d50b6",
+  "total_tests": 2367,
+  "catalog_sha256": "9c722adcbed5e77c5457a290038a3cd96a6165ad388041831604d2c0d1bbd279",
   "counts_by_layer": {
     "conformance": 161,
-    "cpp-e2e": 44,
-    "cpp-integration": 140,
-    "cpp-unit": 1187,
-    "csharp-unit": 615,
-    "fuzz": 42,
+    "cpp-e2e": 45,
+    "cpp-integration": 120,
+    "cpp-unit": 1171,
+    "csharp-unit": 616,
+    "fuzz": 43,
     "gui-xvfb": 53,
     "integration-e2e": 1,
     "rust-unit": 157
@@ -1725,24 +1725,6 @@
       "name": "StructureLinesNameThePlace"
     },
     {
-      "id": "cpp:ChromiumFeatures.BaseSwitchesNameRealFeatures",
-      "layer": "cpp-unit",
-      "suite": "ChromiumFeatures",
-      "name": "BaseSwitchesNameRealFeatures"
-    },
-    {
-      "id": "cpp:ChromiumFeatures.TableFromLibcef",
-      "layer": "cpp-unit",
-      "suite": "ChromiumFeatures",
-      "name": "TableFromLibcef"
-    },
-    {
-      "id": "cpp:ChromiumSwitches.EverySwitchTheHostsPassIsInLibcef",
-      "layer": "cpp-unit",
-      "suite": "ChromiumSwitches",
-      "name": "EverySwitchTheHostsPassIsInLibcef"
-    },
-    {
       "id": "cpp:Codec.Base64UrlVectors",
       "layer": "cpp-unit",
       "suite": "Codec",
@@ -1879,42 +1861,6 @@
       "layer": "cpp-unit",
       "suite": "Compile",
       "name": "TrashAndJunkExclusion"
-    },
-    {
-      "id": "cpp:ComposerChannel.DecodesAllowlistedEvents",
-      "layer": "cpp-integration",
-      "suite": "ComposerChannel",
-      "name": "DecodesAllowlistedEvents"
-    },
-    {
-      "id": "cpp:ComposerChannel.MapsEditorCommandsWithValidatedArguments",
-      "layer": "cpp-integration",
-      "suite": "ComposerChannel",
-      "name": "MapsEditorCommandsWithValidatedArguments"
-    },
-    {
-      "id": "cpp:ComposerChannel.PageCommandEscapesStrings",
-      "layer": "cpp-integration",
-      "suite": "ComposerChannel",
-      "name": "PageCommandEscapesStrings"
-    },
-    {
-      "id": "cpp:ComposerChannel.PdfPageCount",
-      "layer": "cpp-integration",
-      "suite": "ComposerChannel",
-      "name": "PdfPageCount"
-    },
-    {
-      "id": "cpp:ComposerChannel.RejectsUnknownMalformedAndOversized",
-      "layer": "cpp-integration",
-      "suite": "ComposerChannel",
-      "name": "RejectsUnknownMalformedAndOversized"
-    },
-    {
-      "id": "cpp:ComposerChannel.SplitsAndJoinsTransportChunks",
-      "layer": "cpp-integration",
-      "suite": "ComposerChannel",
-      "name": "SplitsAndJoinsTransportChunks"
     },
     {
       "id": "cpp:ComposerLayout.FormatBarFitsOneRowAtDefault820PxWidth",
@@ -2055,12 +2001,6 @@
       "name": "AllHelperMemfdsEnforceNoExecSeal"
     },
     {
-      "id": "cpp:ContentPolicy.FontsAndMediaOffInEveryCsp",
-      "layer": "cpp-unit",
-      "suite": "ContentPolicy",
-      "name": "FontsAndMediaOffInEveryCsp"
-    },
-    {
       "id": "cpp:Controller.AnEmptyReplyIsEmpty",
       "layer": "cpp-unit",
       "suite": "Controller",
@@ -2103,16 +2043,16 @@
       "name": "ExpansionFocusAndEarlierFold"
     },
     {
-      "id": "cpp:CopyButtonVisual.HeaderCopyMenuKeepsCopyIconsVisible",
+      "id": "cpp:CopyButtonVisual.AlwaysVisibleAffordanceAndFeedbackStates",
       "layer": "cpp-unit",
       "suite": "CopyButtonVisual",
-      "name": "HeaderCopyMenuKeepsCopyIconsVisible"
+      "name": "AlwaysVisibleAffordanceAndFeedbackStates"
     },
     {
-      "id": "cpp:CopyButtonVisual.SenderAndRecipientHideConsistentlyAfterPointerClick",
+      "id": "cpp:CopyButtonVisual.SubjectHitWidthNeverOverlapsCopySubjectButton",
       "layer": "cpp-unit",
       "suite": "CopyButtonVisual",
-      "name": "SenderAndRecipientHideConsistentlyAfterPointerClick"
+      "name": "SubjectHitWidthNeverOverlapsCopySubjectButton"
     },
     {
       "id": "cpp:CorpusSweep.HtmlOnlyNoticeWithMultiLineLinkTextOpensFormatted",
@@ -2503,12 +2443,6 @@
       "layer": "cpp-e2e",
       "suite": "DevSendE2E",
       "name": "QueuesThroughTheBrokerAndHoldsOnTheUntrustedCertificate"
-    },
-    {
-      "id": "cpp:DevTools.AllowlistIsExactlySixMethods",
-      "layer": "cpp-unit",
-      "suite": "DevTools",
-      "name": "AllowlistIsExactlySixMethods"
     },
     {
       "id": "cpp:Diagnostics.FormatIsContentFreeAndComplete",
@@ -3411,6 +3345,12 @@
       "name": "ApprovedTarget"
     },
     {
+      "id": "cpp:FetchPolicy.ClassifyRemoteImageRefusalBlocksAmazonOpenPixelsAndAllowsProductPhotos",
+      "layer": "cpp-unit",
+      "suite": "FetchPolicy",
+      "name": "ClassifyRemoteImageRefusalBlocksAmazonOpenPixelsAndAllowsProductPhotos"
+    },
+    {
       "id": "cpp:FetchPolicy.PngRevalidation",
       "layer": "cpp-unit",
       "suite": "FetchPolicy",
@@ -4029,18 +3969,6 @@
       "name": "RunsOffTheCallerAndAnswersThroughPost"
     },
     {
-      "id": "cpp:LaunchPolicy.EndOfSupportRefusesFromDay14",
-      "layer": "cpp-unit",
-      "suite": "LaunchPolicy",
-      "name": "EndOfSupportRefusesFromDay14"
-    },
-    {
-      "id": "cpp:LaunchPolicy.MitigationFeaturesAreValidated",
-      "layer": "cpp-unit",
-      "suite": "LaunchPolicy",
-      "name": "MitigationFeaturesAreValidated"
-    },
-    {
       "id": "cpp:Layout.ATooSmallAreaNeverGivesANegativeReader",
       "layer": "cpp-unit",
       "suite": "Layout",
@@ -4323,10 +4251,34 @@
       "name": "ParseResourceIdAllowlist"
     },
     {
+      "id": "cpp:LiteDocument.A11yCoalescesWordsAndPropagatesLang",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "A11yCoalescesWordsAndPropagatesLang"
+    },
+    {
+      "id": "cpp:LiteDocument.CssAcidRtlAlignmentEllipsisTransformAndTextShadow",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "CssAcidRtlAlignmentEllipsisTransformAndTextShadow"
+    },
+    {
+      "id": "cpp:LiteDocument.DeferredRemoteImageInInlineBlockRecomputesIntrinsicSize",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "DeferredRemoteImageInInlineBlockRecomputesIntrinsicSize"
+    },
+    {
       "id": "cpp:LiteDocument.FindWheelScrollZoomAndA11yJson",
       "layer": "cpp-unit",
       "suite": "LiteDocument",
       "name": "FindWheelScrollZoomAndA11yJson"
+    },
+    {
+      "id": "cpp:LiteDocument.PerfDeepNestedFlexboxAndLongParagraphDoNotBlowUp",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "PerfDeepNestedFlexboxAndLongParagraphDoNotBlowUp"
     },
     {
       "id": "cpp:LiteDocument.RendersMultiPagePdfWithPrintImages",
@@ -4383,6 +4335,12 @@
       "name": "SecuritySanitizeLinkUrlRejectsInvalidUtf8BeforeValidation"
     },
     {
+      "id": "cpp:LiteDocument.SecurityTableNegativeAndHugeColspanRowspanAndRootBolderFont",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "SecurityTableNegativeAndHugeColspanRowspanAndRootBolderFont"
+    },
+    {
       "id": "cpp:LiteDocument.SelectAllClickAndLinkFocusTraversal",
       "layer": "cpp-unit",
       "suite": "LiteDocument",
@@ -4393,6 +4351,12 @@
       "layer": "cpp-unit",
       "suite": "LiteDocument",
       "name": "SuppliesAndRevokesPngResourcesAndBlocksExternalUrls"
+    },
+    {
+      "id": "cpp:LiteRendererE2E.SandboxedBurstResourceSupplyAndViewportResizeNeverStalls",
+      "layer": "cpp-e2e",
+      "suite": "LiteRendererE2E",
+      "name": "SandboxedBurstResourceSupplyAndViewportResizeNeverStalls"
     },
     {
       "id": "cpp:LiteRendererE2E.SandboxedComposerRoundTrip",
@@ -5571,36 +5535,6 @@
       "name": "BeforeDocumentPassesExpectedTree"
     },
     {
-      "id": "cpp:ProcTree.BeforeDocumentRequiresRenderer",
-      "layer": "cpp-unit",
-      "suite": "ProcTree",
-      "name": "BeforeDocumentRequiresRenderer"
-    },
-    {
-      "id": "cpp:ProcTree.BeforeDocumentRequiresZygote",
-      "layer": "cpp-unit",
-      "suite": "ProcTree",
-      "name": "BeforeDocumentRequiresZygote"
-    },
-    {
-      "id": "cpp:ProcTree.BrokerWithUnexpectedParent",
-      "layer": "cpp-unit",
-      "suite": "ProcTree",
-      "name": "BrokerWithUnexpectedParent"
-    },
-    {
-      "id": "cpp:ProcTree.ChildWithoutTypeFails",
-      "layer": "cpp-unit",
-      "suite": "ProcTree",
-      "name": "ChildWithoutTypeFails"
-    },
-    {
-      "id": "cpp:ProcTree.GpuWithoutFilterOrBroker",
-      "layer": "cpp-unit",
-      "suite": "ProcTree",
-      "name": "GpuWithoutFilterOrBroker"
-    },
-    {
       "id": "cpp:ProcTree.HostNetworkNamespaceRejected",
       "layer": "cpp-unit",
       "suite": "ProcTree",
@@ -5611,18 +5545,6 @@
       "layer": "cpp-unit",
       "suite": "ProcTree",
       "name": "InitWithoutStage0Filter"
-    },
-    {
-      "id": "cpp:ProcTree.JoinedRendererMissingChromiumFilter",
-      "layer": "cpp-unit",
-      "suite": "ProcTree",
-      "name": "JoinedRendererMissingChromiumFilter"
-    },
-    {
-      "id": "cpp:ProcTree.JoinedStorageMissingChromiumFilter",
-      "layer": "cpp-unit",
-      "suite": "ProcTree",
-      "name": "JoinedStorageMissingChromiumFilter"
     },
     {
       "id": "cpp:ProcTree.LiteProfilePassesThreeProcessStage0Tree",
@@ -5655,24 +5577,6 @@
       "name": "MissingRoot"
     },
     {
-      "id": "cpp:ProcTree.NetworkBrokerDoesNotCountForGpu",
-      "layer": "cpp-unit",
-      "suite": "ProcTree",
-      "name": "NetworkBrokerDoesNotCountForGpu"
-    },
-    {
-      "id": "cpp:ProcTree.NetworkBrokerUnsandboxed",
-      "layer": "cpp-unit",
-      "suite": "ProcTree",
-      "name": "NetworkBrokerUnsandboxed"
-    },
-    {
-      "id": "cpp:ProcTree.NetworkServiceSandboxRequired",
-      "layer": "cpp-unit",
-      "suite": "ProcTree",
-      "name": "NetworkServiceSandboxRequired"
-    },
-    {
       "id": "cpp:ProcTree.NoNewPrivsRequired",
       "layer": "cpp-unit",
       "suite": "ProcTree",
@@ -5685,40 +5589,16 @@
       "name": "PassesExpectedTree"
     },
     {
-      "id": "cpp:ProcTree.PassesNulSeparatedArgv",
-      "layer": "cpp-unit",
-      "suite": "ProcTree",
-      "name": "PassesNulSeparatedArgv"
-    },
-    {
       "id": "cpp:ProcTree.RelayInHostNetns",
       "layer": "cpp-unit",
       "suite": "ProcTree",
       "name": "RelayInHostNetns"
     },
     {
-      "id": "cpp:ProcTree.RendererSharingBrowserNamespaces",
-      "layer": "cpp-unit",
-      "suite": "ProcTree",
-      "name": "RendererSharingBrowserNamespaces"
-    },
-    {
-      "id": "cpp:ProcTree.UnknownTypeFails",
-      "layer": "cpp-unit",
-      "suite": "ProcTree",
-      "name": "UnknownTypeFails"
-    },
-    {
       "id": "cpp:ProcTree.WalksTaskChildrenFastPath",
       "layer": "cpp-unit",
       "suite": "ProcTree",
       "name": "WalksTaskChildrenFastPath"
-    },
-    {
-      "id": "cpp:ProcTree.ZygoteMissingStage0FilterFails",
-      "layer": "cpp-unit",
-      "suite": "ProcTree",
-      "name": "ZygoteMissingStage0FilterFails"
     },
     {
       "id": "cpp:Profile.BlockListAddsAndRemovesRules",
@@ -6411,90 +6291,6 @@
       "name": "OtherFailuresAndAnIdleRecordRefuseNothing"
     },
     {
-      "id": "cpp:RealTree.ComposerDisableGpuSandboxRefused",
-      "layer": "cpp-integration",
-      "suite": "RealTree",
-      "name": "ComposerDisableGpuSandboxRefused"
-    },
-    {
-      "id": "cpp:RealTree.ComposerDisableSeccompFilterSandboxRefused",
-      "layer": "cpp-integration",
-      "suite": "RealTree",
-      "name": "ComposerDisableSeccompFilterSandboxRefused"
-    },
-    {
-      "id": "cpp:RealTree.ComposerEndOfSupportRefuses",
-      "layer": "cpp-integration",
-      "suite": "RealTree",
-      "name": "ComposerEndOfSupportRefuses"
-    },
-    {
-      "id": "cpp:RealTree.ComposerMitigationFeatureApplied",
-      "layer": "cpp-integration",
-      "suite": "RealTree",
-      "name": "ComposerMitigationFeatureApplied"
-    },
-    {
-      "id": "cpp:RealTree.ComposerShippedSwitchesPass",
-      "layer": "cpp-integration",
-      "suite": "RealTree",
-      "name": "ComposerShippedSwitchesPass"
-    },
-    {
-      "id": "cpp:RealTree.ComposerUnknownMitigationFeatureRefused",
-      "layer": "cpp-integration",
-      "suite": "RealTree",
-      "name": "ComposerUnknownMitigationFeatureRefused"
-    },
-    {
-      "id": "cpp:RealTree.DayBeforeEndOfSupportRefusalStarts",
-      "layer": "cpp-integration",
-      "suite": "RealTree",
-      "name": "DayBeforeEndOfSupportRefusalStarts"
-    },
-    {
-      "id": "cpp:RealTree.DisableGpuSandboxRefused",
-      "layer": "cpp-integration",
-      "suite": "RealTree",
-      "name": "DisableGpuSandboxRefused"
-    },
-    {
-      "id": "cpp:RealTree.DisableSeccompFilterSandboxRefused",
-      "layer": "cpp-integration",
-      "suite": "RealTree",
-      "name": "DisableSeccompFilterSandboxRefused"
-    },
-    {
-      "id": "cpp:RealTree.EndOfSupportRefuses",
-      "layer": "cpp-integration",
-      "suite": "RealTree",
-      "name": "EndOfSupportRefuses"
-    },
-    {
-      "id": "cpp:RealTree.MitigationFeatureApplied",
-      "layer": "cpp-integration",
-      "suite": "RealTree",
-      "name": "MitigationFeatureApplied"
-    },
-    {
-      "id": "cpp:RealTree.SandboxFeatureMitigationRefused",
-      "layer": "cpp-integration",
-      "suite": "RealTree",
-      "name": "SandboxFeatureMitigationRefused"
-    },
-    {
-      "id": "cpp:RealTree.ShippedSwitchesPass",
-      "layer": "cpp-integration",
-      "suite": "RealTree",
-      "name": "ShippedSwitchesPass"
-    },
-    {
-      "id": "cpp:RealTree.UnknownMitigationFeatureRefused",
-      "layer": "cpp-integration",
-      "suite": "RealTree",
-      "name": "UnknownMitigationFeatureRefused"
-    },
-    {
       "id": "cpp:RecordReader.JoinsAContinuedFrameAndThenStartsAfresh",
       "layer": "cpp-unit",
       "suite": "RecordReader",
@@ -6579,6 +6375,12 @@
       "name": "SeveralReasonsEachWithItsCountMostFrequentFirst"
     },
     {
+      "id": "cpp:RemoteImagesView.AlwaysForSenderSavesAndAutoLoadsAfterPhishArrives",
+      "layer": "cpp-unit",
+      "suite": "RemoteImagesView",
+      "name": "AlwaysForSenderSavesAndAutoLoadsAfterPhishArrives"
+    },
+    {
       "id": "cpp:RemoteImagesView.BarStaysWhenOnePictureMightLoad",
       "layer": "cpp-unit",
       "suite": "RemoteImagesView",
@@ -6661,12 +6463,6 @@
       "layer": "cpp-unit",
       "suite": "RendererService",
       "name": "ClickInAnEarlierDocumentDoesNotCount"
-    },
-    {
-      "id": "cpp:RendererService.EndOfSupportRefusalDisablesRenderer",
-      "layer": "cpp-unit",
-      "suite": "RendererService",
-      "name": "EndOfSupportRefusalDisablesRenderer"
     },
     {
       "id": "cpp:RendererService.IdleShutdownAfterClose",
@@ -6757,12 +6553,6 @@
       "layer": "cpp-unit",
       "suite": "RendererService",
       "name": "SandboxRefusalDisablesRenderer"
-    },
-    {
-      "id": "cpp:RendererService.SandboxRefusalIsNotEndOfSupport",
-      "layer": "cpp-unit",
-      "suite": "RendererService",
-      "name": "SandboxRefusalIsNotEndOfSupport"
     },
     {
       "id": "cpp:RendererService.SequenceRepeatClosesSession",
@@ -8961,24 +8751,6 @@
       "name": "FirstRunTransitionsThroughWelcomeAndLook"
     },
     {
-      "id": "cpp:WinCefE2E.ComposerOpensAndExportsHtml",
-      "layer": "cpp-e2e",
-      "suite": "WinCefE2E",
-      "name": "ComposerOpensAndExportsHtml"
-    },
-    {
-      "id": "cpp:WinCefE2E.PrintClientProducesSealedPdf",
-      "layer": "cpp-e2e",
-      "suite": "WinCefE2E",
-      "name": "PrintClientProducesSealedPdf"
-    },
-    {
-      "id": "cpp:WinCefE2E.ReaderRendersSanitizedHtmlAndPassesSandboxCheck",
-      "layer": "cpp-e2e",
-      "suite": "WinCefE2E",
-      "name": "ReaderRendersSanitizedHtmlAndPassesSandboxCheck"
-    },
-    {
       "id": "cpp:WinEngineE2E.HappyEyeballsByteProxyRoundTripsTcpEcho",
       "layer": "cpp-e2e",
       "suite": "WinEngineE2E",
@@ -9097,6 +8869,24 @@
       "layer": "cpp-unit",
       "suite": "WinKeyring",
       "name": "UserActionCallsRunOnTheKeyringWorkerWithoutUi"
+    },
+    {
+      "id": "cpp:WinRendererE2E.ComposerOpensAndExportsHtml",
+      "layer": "cpp-e2e",
+      "suite": "WinRendererE2E",
+      "name": "ComposerOpensAndExportsHtml"
+    },
+    {
+      "id": "cpp:WinRendererE2E.PrintClientProducesSealedPdf",
+      "layer": "cpp-e2e",
+      "suite": "WinRendererE2E",
+      "name": "PrintClientProducesSealedPdf"
+    },
+    {
+      "id": "cpp:WinRendererE2E.ReaderRendersSanitizedHtmlAndPassesSandboxCheck",
+      "layer": "cpp-e2e",
+      "suite": "WinRendererE2E",
+      "name": "ReaderRendersSanitizedHtmlAndPassesSandboxCheck"
     },
     {
       "id": "cpp:WinSandbox.LaunchesHelperUnderLpacWithSealedAndOutputBuffers",
@@ -10183,6 +9973,12 @@
       "layer": "csharp-unit",
       "suite": "ListSink",
       "name": "Import_SameBytesUnderNewUuid_IsOneMessage_AndSurvivesARestart"
+    },
+    {
+      "id": "csharp:ListSink.MaybeTrimMemory_ShrinksSqliteAndTrimsNativeHeap",
+      "layer": "csharp-unit",
+      "suite": "ListSink",
+      "name": "MaybeTrimMemory_ShrinksSqliteAndTrimsNativeHeap"
     },
     {
       "id": "csharp:ListSink.Preview_IsCollapsedTextUpTo256Chars",
@@ -12933,12 +12729,6 @@
       "name": "fuzz_composer_address"
     },
     {
-      "id": "fuzz:cc/fuzz_composer_channel",
-      "layer": "fuzz",
-      "suite": "fuzz-cc",
-      "name": "fuzz_composer_channel"
-    },
-    {
       "id": "fuzz:cc/fuzz_composer_draft",
       "layer": "fuzz",
       "suite": "fuzz-cc",
@@ -12991,6 +12781,18 @@
       "layer": "fuzz",
       "suite": "fuzz-cc",
       "name": "fuzz_helper_manifest"
+    },
+    {
+      "id": "fuzz:cc/fuzz_lite_composer",
+      "layer": "fuzz",
+      "suite": "fuzz-cc",
+      "name": "fuzz_lite_composer"
+    },
+    {
+      "id": "fuzz:cc/fuzz_lite_document",
+      "layer": "fuzz",
+      "suite": "fuzz-cc",
+      "name": "fuzz_lite_document"
     },
     {
       "id": "fuzz:cc/fuzz_mailto",
