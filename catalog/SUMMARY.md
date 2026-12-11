@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2360`
-- **Catalog SHA-256 (`catalog_sha256`):** `519ee48d77b419687ebecdcfbf7e207d2c3ced59d475af8fb405bb78a10bf664`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `70f044291ddd54e1fad27d2e6b82a50b324547daa6c8e535e6581355d100f195`
+- **Total tests:** `2381`
+- **Catalog SHA-256 (`catalog_sha256`):** `2aaa5f09f43803e4aa2bf5e2ea6b27abf423e6cbadcff38d7dae23106f0ff80e`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `860e6b6c78b2713898f9563198b9e049514a55702756181f1a9f4fe0d28dd463`
 
 ## Breakdown by layer
 
@@ -15,8 +15,8 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 43 |
 | `cpp-integration` | 140 |
-| `cpp-unit` | 1168 |
-| `csharp-unit` | 595 |
+| `cpp-unit` | 1169 |
+| `csharp-unit` | 615 |
 | `fuzz` | 42 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
@@ -109,6 +109,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ContactsOffer` | 1 |
 | `cpp-unit` | `ContactsPhoto` | 1 |
 | `cpp-unit` | `ContactsVcard` | 4 |
+| `cpp-unit` | `ContentMemfd` | 1 |
 | `cpp-unit` | `ContentPolicy` | 1 |
 | `cpp-unit` | `Controller` | 6 |
 | `cpp-unit` | `Conversation` | 1 |
@@ -374,6 +375,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `csharp-unit` | `ListSortTests` | 6 |
 | `csharp-unit` | `ListsTests` | 5 |
 | `csharp-unit` | `MailFrameTests` | 11 |
+| `csharp-unit` | `MailSecurityAuditTests` | 20 |
 | `csharp-unit` | `MailTestEnv` | 10 |
 | `csharp-unit` | `MboxTests` | 8 |
 | `csharp-unit` | `MigrationTests` | 13 |

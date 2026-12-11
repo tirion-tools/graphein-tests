@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "total_tests": 2360,
-  "catalog_sha256": "519ee48d77b419687ebecdcfbf7e207d2c3ced59d475af8fb405bb78a10bf664",
+  "total_tests": 2381,
+  "catalog_sha256": "2aaa5f09f43803e4aa2bf5e2ea6b27abf423e6cbadcff38d7dae23106f0ff80e",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 43,
     "cpp-integration": 140,
-    "cpp-unit": 1168,
-    "csharp-unit": 595,
+    "cpp-unit": 1169,
+    "csharp-unit": 615,
     "fuzz": 42,
     "gui-xvfb": 53,
     "integration-e2e": 1,
@@ -2047,6 +2047,12 @@
       "layer": "cpp-unit",
       "suite": "ContactsVcard",
       "name": "Summary"
+    },
+    {
+      "id": "cpp:ContentMemfd.AllHelperMemfdsEnforceNoExecSeal",
+      "layer": "cpp-unit",
+      "suite": "ContentMemfd",
+      "name": "AllHelperMemfdsEnforceNoExecSeal"
     },
     {
       "id": "cpp:ContentPolicy.FontsAndMediaOffInEveryCsp",
@@ -10233,6 +10239,126 @@
       "name": "WrongVersion_IsRejected"
     },
     {
+      "id": "csharp:MailSecurityAuditTests.ML_H1_SealedBuffer_RefusesExecutableMemfdMissingFSealExec",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_H1_SealedBuffer_RefusesExecutableMemfdMissingFSealExec"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_H2_ImapLink_NeverNegotiatesCompressDeflate",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_H2_ImapLink_NeverNegotiatesCompressDeflate"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_H3_FlagFetchBudget_CappedAtDefaultBudget",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_H3_FlagFetchBudget_CappedAtDefaultBudget"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_H4_DuplexPipeStream_EnforcesReadAndWriteTimeoutsViaCancelIo",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_H4_DuplexPipeStream_EnforcesReadAndWriteTimeoutsViaCancelIo"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_H5_BrokeredHttpsClient_BindsSecretsStrictlyPerValidatedConnection",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_H5_BrokeredHttpsClient_BindsSecretsStrictlyPerValidatedConnection"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_H6_FromHeaderDifferential_FlagsInvalidFromAndFeedsDisplayedSenderToSignals",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_H6_FromHeaderDifferential_FlagsInvalidFromAndFeedsDisplayedSenderToSignals"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_H7_ProtectedSubject_IgnoresUnsignedOuterMultipartSignedAndUnauthenticatedCbc",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_H7_ProtectedSubject_IgnoresUnsignedOuterMultipartSignedAndUnauthenticatedCbc"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_L1_TlsTrustApply_PinsTls12AndTls13",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_L1_TlsTrustApply_PinsTls12AndTls13"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_L2_CommandValidator_RejectsUnsafeCharactersInAccountDraftAliases",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_L2_CommandValidator_RejectsUnsafeCharactersInAccountDraftAliases"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_L3_MimeParse_EnforcesMaxHeadersAndMaxPartsIncrementally",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_L3_MimeParse_EnforcesMaxHeadersAndMaxPartsIncrementally"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_L4_JmapSyncEngine_CapsMailboxesAndChecksFreeDiskSpace",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_L4_JmapSyncEngine_CapsMailboxesAndChecksFreeDiskSpace"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_L5_WinSelfCheck_RequiresExactExpectedCapabilitySet",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_L5_WinSelfCheck_RequiresExactExpectedCapabilitySet"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_M1_BlobStore_ReconcileAsync_NeverScrubsPinnedOffWriterBlobs",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_M1_BlobStore_ReconcileAsync_NeverScrubsPinnedOffWriterBlobs"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_M2_BrokeredHttps_ReadBoundedAndCopyBounded_AbortOnSlowlorisIdleTimeout",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_M2_BrokeredHttps_ReadBoundedAndCopyBounded_AbortOnSlowlorisIdleTimeout"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_M3_And_L2_FutureReleaseSmtp_StripsTlsRequired_ValidatesEnvelope_DotStuffsBareCr",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_M3_And_L2_FutureReleaseSmtp_StripsTlsRequired_ValidatesEnvelope_DotStuffsBareCr"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_M4_AccountTests_ScrubsLongOAuth2JwtBeforeClippingAndTruncatedEchoes",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_M4_AccountTests_ScrubsLongOAuth2JwtBeforeClippingAndTruncatedEchoes"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_M5_IsolatedRevocationWatcher_DoesNotOverwriteImapWatcherAndDisposesCleanly",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_M5_IsolatedRevocationWatcher_DoesNotOverwriteImapWatcherAndDisposesCleanly"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_M6_ProfileBackup_ClearsUntrustedSecurityTablesOnRestoreAndRejectsForeignSchemaFirst",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_M6_ProfileBackup_ClearsUntrustedSecurityTablesOnRestoreAndRejectsForeignSchemaFirst"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_M7_SmimeVerifier_EnforcesLeafKeyUsageAndIntermediateCaEku",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_M7_SmimeVerifier_EnforcesLeafKeyUsageAndIntermediateCaEku"
+    },
+    {
+      "id": "csharp:MailSecurityAuditTests.ML_M8_VcardRead_FiltersUnknownPropertiesAndCapsPerCardCount",
+      "layer": "csharp-unit",
+      "suite": "MailSecurityAuditTests",
+      "name": "ML_M8_VcardRead_FiltersUnknownPropertiesAndCapsPerCardCount"
+    },
+    {
       "id": "csharp:MailTestEnv.CertificateMismatch_ReleasesNoSecret",
       "layer": "csharp-unit",
       "suite": "MailTestEnv",
@@ -12021,10 +12147,10 @@
       "name": "WithoutTheFreeDisk_AttachAndQueueSendAreRefused_NamingTheSpaceNeeded"
     },
     {
-      "id": "csharp:StructureTests.AFromLineMimeKitCannotRead_IsNoTrick",
+      "id": "csharp:StructureTests.AFromLineMimeKitCannotRead_FlagsInvalidFromAndPopulatesDisplayedSender",
       "layer": "csharp-unit",
       "suite": "StructureTests",
-      "name": "AFromLineMimeKitCannotRead_IsNoTrick"
+      "name": "AFromLineMimeKitCannotRead_FlagsInvalidFromAndPopulatesDisplayedSender"
     },
     {
       "id": "csharp:StructureTests.Backfill_AddsTheStructureFactsToVersion2Records",
