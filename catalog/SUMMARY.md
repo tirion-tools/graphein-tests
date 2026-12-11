@@ -4,19 +4,19 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `1990`
-- **Catalog SHA-256 (`catalog_sha256`):** `c41c71e38bc6c6c8b752b664de4619806c67de820f439561533b19a74b7fd084`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `a6fed6668f0c97921799e66dc6a678dae77b738b4819a8b4d9ef510472939787`
+- **Total tests:** `2347`
+- **Catalog SHA-256 (`catalog_sha256`):** `e0d5746f1744d9c45b3147bcc4e48e04d0e21f0076d061677668d391f60a0e34`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `1f356fafb32f5a93d5d76662adfbd9a512bdb300f30769bd0ee9c2ebba121459`
 
 ## Breakdown by layer
 
 | Layer | Test Count |
 | --- | ---: |
 | `conformance` | 161 |
-| `cpp-e2e` | 16 |
+| `cpp-e2e` | 41 |
 | `cpp-integration` | 140 |
-| `cpp-unit` | 827 |
-| `csharp-unit` | 593 |
+| `cpp-unit` | 1158 |
+| `csharp-unit` | 594 |
 | `fuzz` | 42 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
@@ -37,6 +37,8 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | `threading` | 8 |
 | `conformance` | `ui-invariants` | 22 |
 | `cpp-e2e` | `CertExceptionE2E` | 1 |
+| `cpp-e2e` | `CryptoDenialMatrix` | 1 |
+| `cpp-e2e` | `CryptoE2E` | 8 |
 | `cpp-e2e` | `DenialMatrix` | 1 |
 | `cpp-e2e` | `DevSendE2E` | 1 |
 | `cpp-e2e` | `IndexerDenialMatrix` | 1 |
@@ -44,6 +46,10 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-e2e` | `SearchPipeline` | 4 |
 | `cpp-e2e` | `SetupCertE2E` | 1 |
 | `cpp-e2e` | `SyncAcceptance` | 3 |
+| `cpp-e2e` | `WinCefE2E` | 3 |
+| `cpp-e2e` | `WinEngineE2E` | 5 |
+| `cpp-e2e` | `WinHelpersE2E` | 7 |
+| `cpp-e2e` | `WinIndexerE2E` | 1 |
 | `cpp-integration` | `Address` | 7 |
 | `cpp-integration` | `Attach` | 6 |
 | `cpp-integration` | `ComposerChannel` | 6 |
@@ -67,7 +73,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-integration` | `TextPdf` | 3 |
 | `cpp-unit` | `AccountRecord` | 4 |
 | `cpp-unit` | `AccountRecordStore` | 2 |
-| `cpp-unit` | `AccountSetup` | 27 |
+| `cpp-unit` | `AccountSetup` | 28 |
 | `cpp-unit` | `Accounts` | 4 |
 | `cpp-unit` | `AttachmentGate` | 3 |
 | `cpp-unit` | `AttachmentLabel` | 1 |
@@ -78,6 +84,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `BatchedQueries` | 2 |
 | `cpp-unit` | `BodyDownloads` | 1 |
 | `cpp-unit` | `BodyText` | 6 |
+| `cpp-unit` | `CaBundle` | 3 |
 | `cpp-unit` | `Calendar` | 4 |
 | `cpp-unit` | `CertDecisionController` | 5 |
 | `cpp-unit` | `CertDecisionEndpoint` | 1 |
@@ -92,6 +99,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ChromiumSwitches` | 1 |
 | `cpp-unit` | `Codec` | 3 |
 | `cpp-unit` | `Command` | 7 |
+| `cpp-unit` | `Compile` | 13 |
 | `cpp-unit` | `ConformanceCorpus` | 1 |
 | `cpp-unit` | `Connection` | 7 |
 | `cpp-unit` | `ContactsCheck` | 1 |
@@ -105,6 +113,8 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `Conversation` | 1 |
 | `cpp-unit` | `CopyButtonVisual` | 2 |
 | `cpp-unit` | `CorpusSweep` | 2 |
+| `cpp-unit` | `CryptoBroker` | 29 |
+| `cpp-unit` | `CustodyIndex` | 2 |
 | `cpp-unit` | `Dates` | 2 |
 | `cpp-unit` | `DbAccountSource` | 4 |
 | `cpp-unit` | `DbPath` | 1 |
@@ -120,37 +130,53 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `DiscoveryWire` | 4 |
 | `cpp-unit` | `DisplayText` | 3 |
 | `cpp-unit` | `Dnsbl` | 6 |
+| `cpp-unit` | `DocscanE2E` | 3 |
+| `cpp-unit` | `DocscanUnit` | 2 |
 | `cpp-unit` | `DocumentLinks` | 4 |
 | `cpp-unit` | `DocumentScan` | 2 |
 | `cpp-unit` | `EarlyText` | 1 |
+| `cpp-unit` | `EngineRequests` | 3 |
 | `cpp-unit` | `Families` | 1 |
 | `cpp-unit` | `FamilySafety` | 1 |
 | `cpp-unit` | `FamilySafetyApp` | 4 |
 | `cpp-unit` | `Features` | 24 |
 | `cpp-unit` | `FeedMatcher` | 5 |
 | `cpp-unit` | `FeedSchedule` | 4 |
+| `cpp-unit` | `FeedSession` | 4 |
 | `cpp-unit` | `FeedSnapshot` | 4 |
 | `cpp-unit` | `FeedSources` | 2 |
 | `cpp-unit` | `FeedStoreTest` | 6 |
 | `cpp-unit` | `FeedSweepTest` | 9 |
+| `cpp-unit` | `FetchCause` | 1 |
+| `cpp-unit` | `FetchMatrix` | 26 |
+| `cpp-unit` | `FetchPolicy` | 4 |
+| `cpp-unit` | `FetchReplyValidator` | 4 |
+| `cpp-unit` | `FetchSession` | 5 |
+| `cpp-unit` | `FetchSplit` | 2 |
+| `cpp-unit` | `FetcherEnvelope` | 3 |
 | `cpp-unit` | `FramePool` | 2 |
 | `cpp-unit` | `FrameReader` | 2 |
+| `cpp-unit` | `FrameValidator` | 6 |
 | `cpp-unit` | `Gravatar` | 7 |
 | `cpp-unit` | `GtkMaps` | 3 |
 | `cpp-unit` | `HappyEyeballs` | 6 |
+| `cpp-unit` | `HelperResponses` | 2 |
 | `cpp-unit` | `HostOverride` | 1 |
 | `cpp-unit` | `HttpClient` | 3 |
 | `cpp-unit` | `HttpResponse` | 2 |
 | `cpp-unit` | `I18n` | 1 |
 | `cpp-unit` | `IdToken` | 1 |
+| `cpp-unit` | `IndexerSupervisor` | 6 |
 | `cpp-unit` | `InputPurpose` | 1 |
 | `cpp-unit` | `InstallCheck` | 5 |
 | `cpp-unit` | `Io` | 2 |
 | `cpp-unit` | `IpLiteral` | 1 |
+| `cpp-unit` | `Ispdb` | 4 |
 | `cpp-unit` | `JunkFolderTest` | 3 |
 | `cpp-unit` | `JunkOperations` | 1 |
 | `cpp-unit` | `KeyGenerate` | 6 |
 | `cpp-unit` | `KeyImport` | 5 |
+| `cpp-unit` | `KeyMatch` | 1 |
 | `cpp-unit` | `Keymap` | 5 |
 | `cpp-unit` | `Keyring` | 1 |
 | `cpp-unit` | `KeyringWorker` | 1 |
@@ -161,6 +187,8 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ListModel` | 3 |
 | `cpp-unit` | `ListSources` | 3 |
 | `cpp-unit` | `ListView` | 1 |
+| `cpp-unit` | `LogPump` | 6 |
+| `cpp-unit` | `LookupSession` | 2 |
 | `cpp-unit` | `Loopback` | 11 |
 | `cpp-unit` | `MailAddressPolicy` | 2 |
 | `cpp-unit` | `MailBroker` | 24 |
@@ -180,6 +208,9 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `NoSecretService` | 1 |
 | `cpp-unit` | `NoticeSnooze` | 2 |
 | `cpp-unit` | `OutboxProfile` | 5 |
+| `cpp-unit` | `PartAssembler` | 3 |
+| `cpp-unit` | `PdfE2E` | 11 |
+| `cpp-unit` | `PdfFuzz` | 1 |
 | `cpp-unit` | `PhishAccount` | 1 |
 | `cpp-unit` | `PhishCatalogue` | 1 |
 | `cpp-unit` | `PhishFalsePositives` | 1 |
@@ -197,9 +228,16 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `PortalOpen` | 1 |
 | `cpp-unit` | `Prefs` | 9 |
 | `cpp-unit` | `PrefsRoundTrip` | 1 |
+| `cpp-unit` | `PreviewE2E` | 10 |
+| `cpp-unit` | `PreviewHelperChoice` | 1 |
+| `cpp-unit` | `PreviewSession` | 6 |
 | `cpp-unit` | `PreviewSweep` | 1 |
+| `cpp-unit` | `PreviewValidator` | 4 |
+| `cpp-unit` | `ProcCheckReal` | 1 |
+| `cpp-unit` | `ProcTree` | 22 |
 | `cpp-unit` | `Profile` | 32 |
 | `cpp-unit` | `ProfileFolder` | 7 |
+| `cpp-unit` | `ProtectedAttachment` | 11 |
 | `cpp-unit` | `ProtectedReader` | 10 |
 | `cpp-unit` | `ProtectionChip` | 1 |
 | `cpp-unit` | `Provider` | 3 |
@@ -210,21 +248,39 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `Quota` | 1 |
 | `cpp-unit` | `ReadRegularFile` | 3 |
 | `cpp-unit` | `ReaderBody` | 6 |
+| `cpp-unit` | `ReaderGuardPath` | 1 |
+| `cpp-unit` | `ReaderGuardTest` | 4 |
 | `cpp-unit` | `RecordReader` | 4 |
 | `cpp-unit` | `RecoveryNoticeTest` | 3 |
 | `cpp-unit` | `RedirectRequest` | 4 |
 | `cpp-unit` | `RemoteImagesStatus` | 3 |
 | `cpp-unit` | `RemoteImagesView` | 6 |
+| `cpp-unit` | `RendererEnvelope` | 6 |
+| `cpp-unit` | `RendererMalformed` | 1 |
+| `cpp-unit` | `RendererService` | 22 |
 | `cpp-unit` | `ReportPhishing` | 1 |
 | `cpp-unit` | `ResNqueryResolver` | 6 |
 | `cpp-unit` | `ResolveSystem` | 1 |
 | `cpp-unit` | `ResolveWith` | 2 |
 | `cpp-unit` | `Resources` | 2 |
+| `cpp-unit` | `RevocationPolicy` | 2 |
+| `cpp-unit` | `RevocationSession` | 3 |
+| `cpp-unit` | `RoundAssembler` | 3 |
+| `cpp-unit` | `RoundRules` | 1 |
 | `cpp-unit` | `RuleWatchDecode` | 5 |
 | `cpp-unit` | `RuleWatchEnvelope` | 1 |
 | `cpp-unit` | `RuleWatchItems` | 5 |
 | `cpp-unit` | `RuleWatchView` | 4 |
 | `cpp-unit` | `Rules` | 3 |
+| `cpp-unit` | `SanitizerCorpus` | 1 |
+| `cpp-unit` | `SanitizerDenialMatrix` | 1 |
+| `cpp-unit` | `SanitizerEnvelope` | 1 |
+| `cpp-unit` | `SanitizerManifest` | 3 |
+| `cpp-unit` | `SanitizerPool` | 7 |
+| `cpp-unit` | `SanitizerReply` | 3 |
+| `cpp-unit` | `SanitizerText` | 1 |
+| `cpp-unit` | `SanitizerTheme` | 1 |
+| `cpp-unit` | `SecretBuffer` | 6 |
 | `cpp-unit` | `SecretPolicy` | 9 |
 | `cpp-unit` | `SecretService` | 8 |
 | `cpp-unit` | `SecurityMitigations` | 7 |
@@ -235,15 +291,20 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ServerTrustEnvelope` | 1 |
 | `cpp-unit` | `ServerTrustRow` | 7 |
 | `cpp-unit` | `ServerTrustView` | 4 |
+| `cpp-unit` | `Session` | 19 |
 | `cpp-unit` | `SetupOAuth` | 3 |
 | `cpp-unit` | `SidebarPerson` | 4 |
 | `cpp-unit` | `SignInController` | 3 |
 | `cpp-unit` | `SignInFlow` | 11 |
 | `cpp-unit` | `SignInPage` | 1 |
 | `cpp-unit` | `SignedInReader` | 2 |
+| `cpp-unit` | `SignerId` | 1 |
+| `cpp-unit` | `SmimeIds` | 1 |
 | `cpp-unit` | `SocketPolicy` | 7 |
+| `cpp-unit` | `StemLanguages` | 1 |
 | `cpp-unit` | `StructureFacts` | 4 |
 | `cpp-unit` | `Summarise` | 4 |
+| `cpp-unit` | `Supervisor` | 8 |
 | `cpp-unit` | `SyncDb` | 1 |
 | `cpp-unit` | `TargetSize` | 2 |
 | `cpp-unit` | `Testenv` | 1 |
@@ -259,18 +320,25 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `TokenResponse` | 6 |
 | `cpp-unit` | `ToolsFixture` | 14 |
 | `cpp-unit` | `TooltipState` | 4 |
+| `cpp-unit` | `TrackerHosts` | 3 |
+| `cpp-unit` | `Transport` | 8 |
 | `cpp-unit` | `TrustedAccountSource` | 1 |
 | `cpp-unit` | `TxtBroker` | 12 |
 | `cpp-unit` | `TxtNamePolicy` | 3 |
 | `cpp-unit` | `TxtWire` | 4 |
 | `cpp-unit` | `Unsubscribe` | 5 |
+| `cpp-unit` | `UnsubscribePolicy` | 1 |
+| `cpp-unit` | `UnsubscribeSession` | 2 |
 | `cpp-unit` | `Validate` | 18 |
 | `cpp-unit` | `Vercmp` | 1 |
 | `cpp-unit` | `ViewState` | 3 |
 | `cpp-unit` | `WelcomeWizard` | 1 |
 | `cpp-unit` | `WinKeyring` | 7 |
+| `cpp-unit` | `WinSandbox` | 2 |
+| `cpp-unit` | `WinServices` | 9 |
+| `cpp-unit` | `WinTransport` | 7 |
 | `csharp-unit` | `AccountCommandTests` | 8 |
-| `csharp-unit` | `AccountSetupTests` | 8 |
+| `csharp-unit` | `AccountSetupTests` | 9 |
 | `csharp-unit` | `ApacheDkimCorpusTests` | 1 |
 | `csharp-unit` | `AuthEnvelopedTests` | 3 |
 | `csharp-unit` | `AuthRetryTestEnvTests` | 1 |

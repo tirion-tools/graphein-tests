@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "total_tests": 1990,
-  "catalog_sha256": "c41c71e38bc6c6c8b752b664de4619806c67de820f439561533b19a74b7fd084",
+  "total_tests": 2347,
+  "catalog_sha256": "e0d5746f1744d9c45b3147bcc4e48e04d0e21f0076d061677668d391f60a0e34",
   "counts_by_layer": {
     "conformance": 161,
-    "cpp-e2e": 16,
+    "cpp-e2e": 41,
     "cpp-integration": 140,
-    "cpp-unit": 827,
-    "csharp-unit": 593,
+    "cpp-unit": 1158,
+    "csharp-unit": 594,
     "fuzz": 42,
     "gui-xvfb": 53,
     "integration-e2e": 1,
@@ -1155,6 +1155,12 @@
       "name": "MixedProviderNeverOffersGoogleSignIn"
     },
     {
+      "id": "cpp:AccountSetup.OAuthEngineRestartShowsRetryableFailureInsteadOfBouncingToAddress",
+      "layer": "cpp-unit",
+      "suite": "AccountSetup",
+      "name": "OAuthEngineRestartShowsRetryableFailureInsteadOfBouncingToAddress"
+    },
+    {
       "id": "cpp:AccountSetup.OneCompanyOrAVettedPairSharesThePassword",
       "layer": "cpp-unit",
       "suite": "AccountSetup",
@@ -1515,6 +1521,24 @@
       "name": "TruncatesAtTheCapOnACharacterBoundary"
     },
     {
+      "id": "cpp:CaBundle.FirstExistingCandidate",
+      "layer": "cpp-unit",
+      "suite": "CaBundle",
+      "name": "FirstExistingCandidate"
+    },
+    {
+      "id": "cpp:CaBundle.MissingBundleStartsNoFetcher",
+      "layer": "cpp-unit",
+      "suite": "CaBundle",
+      "name": "MissingBundleStartsNoFetcher"
+    },
+    {
+      "id": "cpp:CaBundle.SystemListIsOrdered",
+      "layer": "cpp-unit",
+      "suite": "CaBundle",
+      "name": "SystemListIsOrdered"
+    },
+    {
       "id": "cpp:Calendar.DateHelpersAndValidation",
       "layer": "cpp-unit",
       "suite": "Calendar",
@@ -1779,6 +1803,84 @@
       "name": "ValidViewportAndSequence"
     },
     {
+      "id": "cpp:Compile.BooleanStructure",
+      "layer": "cpp-unit",
+      "suite": "Compile",
+      "name": "BooleanStructure"
+    },
+    {
+      "id": "cpp:Compile.ChipRemovalRewritesTheBoxWithTheSameMeaning",
+      "layer": "cpp-unit",
+      "suite": "Compile",
+      "name": "ChipRemovalRewritesTheBoxWithTheSameMeaning"
+    },
+    {
+      "id": "cpp:Compile.DateRanges",
+      "layer": "cpp-unit",
+      "suite": "Compile",
+      "name": "DateRanges"
+    },
+    {
+      "id": "cpp:Compile.FiltersAreParameterized",
+      "layer": "cpp-unit",
+      "suite": "Compile",
+      "name": "FiltersAreParameterized"
+    },
+    {
+      "id": "cpp:Compile.HeaderOnlyFallback",
+      "layer": "cpp-unit",
+      "suite": "Compile",
+      "name": "HeaderOnlyFallback"
+    },
+    {
+      "id": "cpp:Compile.KeywordFieldMapping",
+      "layer": "cpp-unit",
+      "suite": "Compile",
+      "name": "KeywordFieldMapping"
+    },
+    {
+      "id": "cpp:Compile.MixedAlternativesUseHeaders",
+      "layer": "cpp-unit",
+      "suite": "Compile",
+      "name": "MixedAlternativesUseHeaders"
+    },
+    {
+      "id": "cpp:Compile.Modes",
+      "layer": "cpp-unit",
+      "suite": "Compile",
+      "name": "Modes"
+    },
+    {
+      "id": "cpp:Compile.PartialLastWordWhileTyping",
+      "layer": "cpp-unit",
+      "suite": "Compile",
+      "name": "PartialLastWordWhileTyping"
+    },
+    {
+      "id": "cpp:Compile.ReaderQuery",
+      "layer": "cpp-unit",
+      "suite": "Compile",
+      "name": "ReaderQuery"
+    },
+    {
+      "id": "cpp:Compile.Scope",
+      "layer": "cpp-unit",
+      "suite": "Compile",
+      "name": "Scope"
+    },
+    {
+      "id": "cpp:Compile.StructuredFilters",
+      "layer": "cpp-unit",
+      "suite": "Compile",
+      "name": "StructuredFilters"
+    },
+    {
+      "id": "cpp:Compile.TrashAndJunkExclusion",
+      "layer": "cpp-unit",
+      "suite": "Compile",
+      "name": "TrashAndJunkExclusion"
+    },
+    {
       "id": "cpp:ComposerChannel.DecodesAllowlistedEvents",
       "layer": "cpp-integration",
       "suite": "ComposerChannel",
@@ -2019,6 +2121,234 @@
       "name": "PicturesOnlyHtmlCountsAsTheNoTextNotice"
     },
     {
+      "id": "cpp:CryptoBroker.CustodyKeysAndDecryptedOutputLiveInPagesLeftOutOfCoreDumps",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "CustodyKeysAndDecryptedOutputLiveInPagesLeftOutOfCoreDumps"
+    },
+    {
+      "id": "cpp:CryptoBroker.DecryptWithoutAnOpenIsRefusedBeforeAnyKeyIsRead",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "DecryptWithoutAnOpenIsRefusedBeforeAnyKeyIsRead"
+    },
+    {
+      "id": "cpp:CryptoBroker.EncryptIsKeylessAndNeedsNoCustody",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "EncryptIsKeylessAndNeedsNoCustody"
+    },
+    {
+      "id": "cpp:CryptoBroker.EngineRequestsCarryingKeysAreRefusedBeforeAnyHelper",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "EngineRequestsCarryingKeysAreRefusedBeforeAnyHelper"
+    },
+    {
+      "id": "cpp:CryptoBroker.GrantsDieWithTheEngineAndWithTime",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "GrantsDieWithTheEngineAndWithTime"
+    },
+    {
+      "id": "cpp:CryptoBroker.HelperFailuresAndNonsenseAreHelperFailed",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "HelperFailuresAndNonsenseAreHelperFailed"
+    },
+    {
+      "id": "cpp:CryptoBroker.KeyedOpsRefuseATimeMoreThanADayFromTheDesktopClock",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "KeyedOpsRefuseATimeMoreThanADayFromTheDesktopClock"
+    },
+    {
+      "id": "cpp:CryptoBroker.KeyedOpsRunOnlyWithACustodyKeyNamedByOneFingerprint",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "KeyedOpsRunOnlyWithACustodyKeyNamedByOneFingerprint"
+    },
+    {
+      "id": "cpp:CryptoBroker.KeyedRefusalsMapToNoKeyOrPassThrough",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "KeyedRefusalsMapToNoKeyOrPassThrough"
+    },
+    {
+      "id": "cpp:CryptoBroker.KeylessOpsNeedNoGrant",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "KeylessOpsNeedNoGrant"
+    },
+    {
+      "id": "cpp:CryptoBroker.LockedKeyringIsLocked",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "LockedKeyringIsLocked"
+    },
+    {
+      "id": "cpp:CryptoBroker.LockedKeyringLocksKeyedSendOps",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "LockedKeyringLocksKeyedSendOps"
+    },
+    {
+      "id": "cpp:CryptoBroker.NoMatchingKeyIsNoKeyWithoutAHelper",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "NoMatchingKeyIsNoKeyWithoutAHelper"
+    },
+    {
+      "id": "cpp:CryptoBroker.OpenGrantCoversItsMessageAndBudgetOnly",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "OpenGrantCoversItsMessageAndBudgetOnly"
+    },
+    {
+      "id": "cpp:CryptoBroker.OpsWithAMessageIdTheyCannotHaveAreDeniedBeforeAnyHelper",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "OpsWithAMessageIdTheyCannotHaveAreDeniedBeforeAnyHelper"
+    },
+    {
+      "id": "cpp:CryptoBroker.OversizedRoundsAndResponsesAreHelperFailed",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "OversizedRoundsAndResponsesAreHelperFailed"
+    },
+    {
+      "id": "cpp:CryptoBroker.ProtectedOpenedReachesTheReader",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "ProtectedOpenedReachesTheReader"
+    },
+    {
+      "id": "cpp:CryptoBroker.QueueCapRejectsOverflowAndWipesQueuedRoundsOnRestart",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "QueueCapRejectsOverflowAndWipesQueuedRoundsOnRestart"
+    },
+    {
+      "id": "cpp:CryptoBroker.RenewalOnlyWhenDueOncePerDayWithTheDesktopsLifetime",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "RenewalOnlyWhenDueOncePerDayWithTheDesktopsLifetime"
+    },
+    {
+      "id": "cpp:CryptoBroker.RenewalReplacesTheCustodyKeyAndTheEngineGetsOnlyThePublicHalf",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "RenewalReplacesTheCustodyKeyAndTheEngineGetsOnlyThePublicHalf"
+    },
+    {
+      "id": "cpp:CryptoBroker.RenewalThatChangesTheFingerprintKeepsCustody",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "RenewalThatChangesTheFingerprintKeepsCustody"
+    },
+    {
+      "id": "cpp:CryptoBroker.RepliesOnTheWireWithOneDescriptorOnlyForOk",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "RepliesOnTheWireWithOneDescriptorOnlyForOk"
+    },
+    {
+      "id": "cpp:CryptoBroker.SendGrantBudgetIsOnePlusBccAndZeroWhenUnsigned",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "SendGrantBudgetIsOnePlusBccAndZeroWhenUnsigned"
+    },
+    {
+      "id": "cpp:CryptoBroker.SignMessageIdZeroRunsTheKeyedHelperWithOnlyTheSignersKey",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "SignMessageIdZeroRunsTheKeyedHelperWithOnlyTheSignersKey"
+    },
+    {
+      "id": "cpp:CryptoBroker.SignWithoutAUserSendIsRefused",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "SignWithoutAUserSendIsRefused"
+    },
+    {
+      "id": "cpp:CryptoBroker.SmimeDecryptWithoutAnOpenIsRefused",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "SmimeDecryptWithoutAnOpenIsRefused"
+    },
+    {
+      "id": "cpp:CryptoBroker.SmimeSignFillsKeyCertificateAndChainFromCustody",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "SmimeSignFillsKeyCertificateAndChainFromCustody"
+    },
+    {
+      "id": "cpp:CryptoBroker.SplitDecryptHandsOnlyTheSessionKeyToTheKeylessHelper",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "SplitDecryptHandsOnlyTheSessionKeyToTheKeylessHelper"
+    },
+    {
+      "id": "cpp:CryptoBroker.UnknownOpsAndKindsAreDeniedBeforeAnyHelper",
+      "layer": "cpp-unit",
+      "suite": "CryptoBroker",
+      "name": "UnknownOpsAndKindsAreDeniedBeforeAnyHelper"
+    },
+    {
+      "id": "cpp:CryptoDenialMatrix.EveryProbeDiesBySigsysInBothKinds",
+      "layer": "cpp-e2e",
+      "suite": "CryptoDenialMatrix",
+      "name": "EveryProbeDiesBySigsysInBothKinds"
+    },
+    {
+      "id": "cpp:CryptoE2E.GeneratedKeyGoesIntoCustodyAndSignsThroughTheBroker",
+      "layer": "cpp-e2e",
+      "suite": "CryptoE2E",
+      "name": "GeneratedKeyGoesIntoCustodyAndSignsThroughTheBroker"
+    },
+    {
+      "id": "cpp:CryptoE2E.ImportThenSplitDecryptAndVerifyThroughTheLauncher",
+      "layer": "cpp-e2e",
+      "suite": "CryptoE2E",
+      "name": "ImportThenSplitDecryptAndVerifyThroughTheLauncher"
+    },
+    {
+      "id": "cpp:CryptoE2E.LauncherRefusesBadMemfdContracts",
+      "layer": "cpp-e2e",
+      "suite": "CryptoE2E",
+      "name": "LauncherRefusesBadMemfdContracts"
+    },
+    {
+      "id": "cpp:CryptoE2E.PassphraseProtectedKeyAsksThenImports",
+      "layer": "cpp-e2e",
+      "suite": "CryptoE2E",
+      "name": "PassphraseProtectedKeyAsksThenImports"
+    },
+    {
+      "id": "cpp:CryptoE2E.Pkcs12ImportThenSmimeDecryptThroughTheLauncher",
+      "layer": "cpp-e2e",
+      "suite": "CryptoE2E",
+      "name": "Pkcs12ImportThenSmimeDecryptThroughTheLauncher"
+    },
+    {
+      "id": "cpp:CryptoE2E.PublicKeyNeedsConfirmation",
+      "layer": "cpp-e2e",
+      "suite": "CryptoE2E",
+      "name": "PublicKeyNeedsConfirmation"
+    },
+    {
+      "id": "cpp:CryptoE2E.SignRenewEncryptThroughTheLauncher",
+      "layer": "cpp-e2e",
+      "suite": "CryptoE2E",
+      "name": "SignRenewEncryptThroughTheLauncher"
+    },
+    {
+      "id": "cpp:CryptoE2E.SmimeSignThroughTheBrokerWithTheCustodyKey",
+      "layer": "cpp-e2e",
+      "suite": "CryptoE2E",
+      "name": "SmimeSignThroughTheBrokerWithTheCustodyKey"
+    },
+    {
       "id": "cpp:Cups.LoadsAndListsWithoutAServer",
       "layer": "cpp-integration",
       "suite": "Cups",
@@ -2029,6 +2359,18 @@
       "layer": "cpp-integration",
       "suite": "Cups",
       "name": "MediaKeywords"
+    },
+    {
+      "id": "cpp:CustodyIndex.Index2CarriesTheRenewalExpiryAndIndex1StillReads",
+      "layer": "cpp-unit",
+      "suite": "CustodyIndex",
+      "name": "Index2CarriesTheRenewalExpiryAndIndex1StillReads"
+    },
+    {
+      "id": "cpp:CustodyIndex.RoundTripsAndRejectsJunk",
+      "layer": "cpp-unit",
+      "suite": "CustodyIndex",
+      "name": "RoundTripsAndRejectsJunk"
     },
     {
       "id": "cpp:Dates.GroupBoundariesAreNewestFirst",
@@ -2355,6 +2697,36 @@
       "name": "ShippedDescriptorsAndUnavailableLists"
     },
     {
+      "id": "cpp:DocscanE2E.DenialMatrix",
+      "layer": "cpp-unit",
+      "suite": "DocscanE2E",
+      "name": "DenialMatrix"
+    },
+    {
+      "id": "cpp:DocscanE2E.FailuresLeaveAttachmentsUnscanned",
+      "layer": "cpp-unit",
+      "suite": "DocscanE2E",
+      "name": "FailuresLeaveAttachmentsUnscanned"
+    },
+    {
+      "id": "cpp:DocscanE2E.OneProcessForAMessagesAttachments",
+      "layer": "cpp-unit",
+      "suite": "DocscanE2E",
+      "name": "OneProcessForAMessagesAttachments"
+    },
+    {
+      "id": "cpp:DocscanUnit.ReplyValidation",
+      "layer": "cpp-unit",
+      "suite": "DocscanUnit",
+      "name": "ReplyValidation"
+    },
+    {
+      "id": "cpp:DocscanUnit.ScansDocumentsByFirstBytesOnly",
+      "layer": "cpp-unit",
+      "suite": "DocscanUnit",
+      "name": "ScansDocumentsByFirstBytesOnly"
+    },
+    {
       "id": "cpp:DocumentLinks.AttachmentGateKeysDocumentWarningsByPartId",
       "layer": "cpp-unit",
       "suite": "DocumentLinks",
@@ -2449,6 +2821,24 @@
       "layer": "cpp-unit",
       "suite": "EarlyText",
       "name": "OnlyKeysQueuedWhileTextInputWasOffGetTheirText"
+    },
+    {
+      "id": "cpp:EngineRequests.EachOpWithTheMessageItMayName",
+      "layer": "cpp-unit",
+      "suite": "EngineRequests",
+      "name": "EachOpWithTheMessageItMayName"
+    },
+    {
+      "id": "cpp:EngineRequests.KeylessOnlyAndNoKeyMaterial",
+      "layer": "cpp-unit",
+      "suite": "EngineRequests",
+      "name": "KeylessOnlyAndNoKeyMaterial"
+    },
+    {
+      "id": "cpp:EngineRequests.SendSideOpsWithoutKeyMaterial",
+      "layer": "cpp-unit",
+      "suite": "EngineRequests",
+      "name": "SendSideOpsWithoutKeyMaterial"
     },
     {
       "id": "cpp:Families.DirectionRangesApplyToEveryFamily",
@@ -2685,6 +3075,30 @@
       "name": "TheIntervalRunsFromTheLastSuccessfulCheck"
     },
     {
+      "id": "cpp:FeedSession.HonestFlows",
+      "layer": "cpp-unit",
+      "suite": "FeedSession",
+      "name": "HonestFlows"
+    },
+    {
+      "id": "cpp:FeedSession.OtherModesRefuseFeedReplies",
+      "layer": "cpp-unit",
+      "suite": "FeedSession",
+      "name": "OtherModesRefuseFeedReplies"
+    },
+    {
+      "id": "cpp:FeedSession.RefusedBeforeDns",
+      "layer": "cpp-unit",
+      "suite": "FeedSession",
+      "name": "RefusedBeforeDns"
+    },
+    {
+      "id": "cpp:FeedSession.Violations",
+      "layer": "cpp-unit",
+      "suite": "FeedSession",
+      "name": "Violations"
+    },
+    {
       "id": "cpp:FeedSnapshot.AcceptsAWellFormedDomainList",
       "layer": "cpp-unit",
       "suite": "FeedSnapshot",
@@ -2811,6 +3225,276 @@
       "name": "TrippedBreakerTakesBackItsMarks"
     },
     {
+      "id": "cpp:FetchCause.RejectedStageAndReason",
+      "layer": "cpp-unit",
+      "suite": "FetchCause",
+      "name": "RejectedStageAndReason"
+    },
+    {
+      "id": "cpp:FetchMatrix.Autoconfig",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "Autoconfig"
+    },
+    {
+      "id": "cpp:FetchMatrix.CancelDropsEverythingAfterIt",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "CancelDropsEverythingAfterIt"
+    },
+    {
+      "id": "cpp:FetchMatrix.DenialMatrixInSandbox",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "DenialMatrixInSandbox"
+    },
+    {
+      "id": "cpp:FetchMatrix.DiscoveryAutoconfigOutsideTheDomainNeedsConfirmation",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "DiscoveryAutoconfigOutsideTheDomainNeedsConfirmation"
+    },
+    {
+      "id": "cpp:FetchMatrix.DiscoveryBuiltInProviderListByMx",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "DiscoveryBuiltInProviderListByMx"
+    },
+    {
+      "id": "cpp:FetchMatrix.DiscoveryHttpsAutoconfigWhenThereIsNoSrv",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "DiscoveryHttpsAutoconfigWhenThereIsNoSrv"
+    },
+    {
+      "id": "cpp:FetchMatrix.DiscoverySrvFirstThenPortDecidesTheTlsMode",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "DiscoverySrvFirstThenPortDecidesTheTlsMode"
+    },
+    {
+      "id": "cpp:FetchMatrix.FeedConditionalGet",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "FeedConditionalGet"
+    },
+    {
+      "id": "cpp:FetchMatrix.FeedDenialMatrixInSandbox",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "FeedDenialMatrixInSandbox"
+    },
+    {
+      "id": "cpp:FetchMatrix.FeedLimitsRedirectsAndRefusals",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "FeedLimitsRedirectsAndRefusals"
+    },
+    {
+      "id": "cpp:FetchMatrix.Formats",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "Formats"
+    },
+    {
+      "id": "cpp:FetchMatrix.Limits",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "Limits"
+    },
+    {
+      "id": "cpp:FetchMatrix.NonPublicTargetsRefused",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "NonPublicTargetsRefused"
+    },
+    {
+      "id": "cpp:FetchMatrix.Redirects",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "Redirects"
+    },
+    {
+      "id": "cpp:FetchMatrix.RevocationCapsAreEnforcedWhileReading",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "RevocationCapsAreEnforcedWhileReading"
+    },
+    {
+      "id": "cpp:FetchMatrix.RevocationCrlOfARevokedLeafEndToEnd",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "RevocationCrlOfARevokedLeafEndToEnd"
+    },
+    {
+      "id": "cpp:FetchMatrix.RevocationExplicitPort80AndAnAddressRefusal",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "RevocationExplicitPort80AndAnAddressRefusal"
+    },
+    {
+      "id": "cpp:FetchMatrix.RevocationOcspPostAndNoRedirect",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "RevocationOcspPostAndNoRedirect"
+    },
+    {
+      "id": "cpp:FetchMatrix.RevocationRefusedByTheDesktop",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "RevocationRefusedByTheDesktop"
+    },
+    {
+      "id": "cpp:FetchMatrix.RevocationRefusedByTheFetchersCertificateCheck",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "RevocationRefusedByTheFetchersCertificateCheck"
+    },
+    {
+      "id": "cpp:FetchMatrix.SameSiteRedirectsSetting",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "SameSiteRedirectsSetting"
+    },
+    {
+      "id": "cpp:FetchMatrix.TlsFailures",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "TlsFailures"
+    },
+    {
+      "id": "cpp:FetchMatrix.TrackerRefusedOnEveryHop",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "TrackerRefusedOnEveryHop"
+    },
+    {
+      "id": "cpp:FetchMatrix.UnsubscribeCancelledBeforeConnect",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "UnsubscribeCancelledBeforeConnect"
+    },
+    {
+      "id": "cpp:FetchMatrix.UnsubscribeOneClick",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "UnsubscribeOneClick"
+    },
+    {
+      "id": "cpp:FetchMatrix.WkdLookup",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "WkdLookup"
+    },
+    {
+      "id": "cpp:FetchPolicy.AddressAndHostTable",
+      "layer": "cpp-unit",
+      "suite": "FetchPolicy",
+      "name": "AddressAndHostTable"
+    },
+    {
+      "id": "cpp:FetchPolicy.ApprovedTarget",
+      "layer": "cpp-unit",
+      "suite": "FetchPolicy",
+      "name": "ApprovedTarget"
+    },
+    {
+      "id": "cpp:FetchPolicy.PngRevalidation",
+      "layer": "cpp-unit",
+      "suite": "FetchPolicy",
+      "name": "PngRevalidation"
+    },
+    {
+      "id": "cpp:FetchPolicy.ScopedIpv6IsNeverPublic",
+      "layer": "cpp-unit",
+      "suite": "FetchPolicy",
+      "name": "ScopedIpv6IsNeverPublic"
+    },
+    {
+      "id": "cpp:FetchReplyValidator.Bounds",
+      "layer": "cpp-unit",
+      "suite": "FetchReplyValidator",
+      "name": "Bounds"
+    },
+    {
+      "id": "cpp:FetchReplyValidator.FeedReplies",
+      "layer": "cpp-unit",
+      "suite": "FetchReplyValidator",
+      "name": "FeedReplies"
+    },
+    {
+      "id": "cpp:FetchReplyValidator.RevocationBodyBounds",
+      "layer": "cpp-unit",
+      "suite": "FetchReplyValidator",
+      "name": "RevocationBodyBounds"
+    },
+    {
+      "id": "cpp:FetchReplyValidator.UnsubscribedStatus",
+      "layer": "cpp-unit",
+      "suite": "FetchReplyValidator",
+      "name": "UnsubscribedStatus"
+    },
+    {
+      "id": "cpp:FetchSession.DowngradeAndBadHostRefused",
+      "layer": "cpp-unit",
+      "suite": "FetchSession",
+      "name": "DowngradeAndBadHostRefused"
+    },
+    {
+      "id": "cpp:FetchSession.HonestFlowWithRedirect",
+      "layer": "cpp-unit",
+      "suite": "FetchSession",
+      "name": "HonestFlowWithRedirect"
+    },
+    {
+      "id": "cpp:FetchSession.Hop0MustMatchApprovedUrl",
+      "layer": "cpp-unit",
+      "suite": "FetchSession",
+      "name": "Hop0MustMatchApprovedUrl"
+    },
+    {
+      "id": "cpp:FetchSession.OneRefusalPerUrlBeforeDns",
+      "layer": "cpp-unit",
+      "suite": "FetchSession",
+      "name": "OneRefusalPerUrlBeforeDns"
+    },
+    {
+      "id": "cpp:FetchSession.Violations",
+      "layer": "cpp-unit",
+      "suite": "FetchSession",
+      "name": "Violations"
+    },
+    {
+      "id": "cpp:FetchSplit.SixtyFourLongAvatarUrlsForOneFetcherGoAsRequestsThatEachFit",
+      "layer": "cpp-unit",
+      "suite": "FetchSplit",
+      "name": "SixtyFourLongAvatarUrlsForOneFetcherGoAsRequestsThatEachFit"
+    },
+    {
+      "id": "cpp:FetchSplit.SixtyFourLongUrlsForOneFetcherGoAsRequestsThatEachFit",
+      "layer": "cpp-unit",
+      "suite": "FetchSplit",
+      "name": "SixtyFourLongUrlsForOneFetcherGoAsRequestsThatEachFit"
+    },
+    {
+      "id": "cpp:FetcherEnvelope.AutoconfigResultAccepted",
+      "layer": "cpp-unit",
+      "suite": "FetcherEnvelope",
+      "name": "AutoconfigResultAccepted"
+    },
+    {
+      "id": "cpp:FetcherEnvelope.AutoconfigResultBounds",
+      "layer": "cpp-unit",
+      "suite": "FetcherEnvelope",
+      "name": "AutoconfigResultBounds"
+    },
+    {
+      "id": "cpp:FetcherEnvelope.WkdKeyLength",
+      "layer": "cpp-unit",
+      "suite": "FetcherEnvelope",
+      "name": "WkdKeyLength"
+    },
+    {
       "id": "cpp:FramePool.RejectsBadBuffers",
       "layer": "cpp-unit",
       "suite": "FramePool",
@@ -2833,6 +3517,42 @@
       "layer": "cpp-unit",
       "suite": "FrameReader",
       "name": "SplitsFramesAcrossChunks"
+    },
+    {
+      "id": "cpp:FrameValidator.AcceptsFullThenPartialAndTracksOwnership",
+      "layer": "cpp-unit",
+      "suite": "FrameValidator",
+      "name": "AcceptsFullThenPartialAndTracksOwnership"
+    },
+    {
+      "id": "cpp:FrameValidator.FullFirstFramePerGenerationAndPool",
+      "layer": "cpp-unit",
+      "suite": "FrameValidator",
+      "name": "FullFirstFramePerGenerationAndPool"
+    },
+    {
+      "id": "cpp:FrameValidator.PoolIdentity",
+      "layer": "cpp-unit",
+      "suite": "FrameValidator",
+      "name": "PoolIdentity"
+    },
+    {
+      "id": "cpp:FrameValidator.PoolRegistrationRules",
+      "layer": "cpp-unit",
+      "suite": "FrameValidator",
+      "name": "PoolRegistrationRules"
+    },
+    {
+      "id": "cpp:FrameValidator.RealMemfdSealsAndReadOnlyMapping",
+      "layer": "cpp-unit",
+      "suite": "FrameValidator",
+      "name": "RealMemfdSealsAndReadOnlyMapping"
+    },
+    {
+      "id": "cpp:FrameValidator.ResourceEpochBounds",
+      "layer": "cpp-unit",
+      "suite": "FrameValidator",
+      "name": "ResourceEpochBounds"
     },
     {
       "id": "cpp:Gravatar.CacheFetchesOnceAndPersistsHitToDisk",
@@ -2929,6 +3649,18 @@
       "layer": "cpp-unit",
       "suite": "HappyEyeballs",
       "name": "Ipv6AndIpv4RaceWins"
+    },
+    {
+      "id": "cpp:HelperResponses.EchoBoundsAndRefusalsCarryNothing",
+      "layer": "cpp-unit",
+      "suite": "HelperResponses",
+      "name": "EchoBoundsAndRefusalsCarryNothing"
+    },
+    {
+      "id": "cpp:HelperResponses.SendSideOpsAnswerOnlyWhatTheirOpMay",
+      "layer": "cpp-unit",
+      "suite": "HelperResponses",
+      "name": "SendSideOpsAnswerOnlyWhatTheirOpMay"
     },
     {
       "id": "cpp:HostOverride.MapsHostAndConfiguredPortToTheTarget",
@@ -3033,6 +3765,42 @@
       "name": "EveryDenialHoldsInsideTheConfinedIndexer"
     },
     {
+      "id": "cpp:IndexerSupervisor.ExistingSearchTreeIsNarrowedToOwnerOnly",
+      "layer": "cpp-unit",
+      "suite": "IndexerSupervisor",
+      "name": "ExistingSearchTreeIsNarrowedToOwnerOnly"
+    },
+    {
+      "id": "cpp:IndexerSupervisor.LauncherThatCannotStartIsRetried",
+      "layer": "cpp-unit",
+      "suite": "IndexerSupervisor",
+      "name": "LauncherThatCannotStartIsRetried"
+    },
+    {
+      "id": "cpp:IndexerSupervisor.NothingBeforeTheEngineIsReady",
+      "layer": "cpp-unit",
+      "suite": "IndexerSupervisor",
+      "name": "NothingBeforeTheEngineIsReady"
+    },
+    {
+      "id": "cpp:IndexerSupervisor.ProfileParentIsLeftAlone",
+      "layer": "cpp-unit",
+      "suite": "IndexerSupervisor",
+      "name": "ProfileParentIsLeftAlone"
+    },
+    {
+      "id": "cpp:IndexerSupervisor.ReaderLeaseIsRelayed",
+      "layer": "cpp-unit",
+      "suite": "IndexerSupervisor",
+      "name": "ReaderLeaseIsRelayed"
+    },
+    {
+      "id": "cpp:IndexerSupervisor.SandboxRefusalIsFinal",
+      "layer": "cpp-unit",
+      "suite": "IndexerSupervisor",
+      "name": "SandboxRefusalIsFinal"
+    },
+    {
       "id": "cpp:InputPurpose.ReachesTheTextInputOfTheWindow",
       "layer": "cpp-unit",
       "suite": "InputPurpose",
@@ -3085,6 +3853,30 @@
       "layer": "cpp-unit",
       "suite": "IpLiteral",
       "name": "Detects"
+    },
+    {
+      "id": "cpp:Ispdb.ByMx",
+      "layer": "cpp-unit",
+      "suite": "Ispdb",
+      "name": "ByMx"
+    },
+    {
+      "id": "cpp:Ispdb.ByMxConsumerOutlook",
+      "layer": "cpp-unit",
+      "suite": "Ispdb",
+      "name": "ByMxConsumerOutlook"
+    },
+    {
+      "id": "cpp:Ispdb.ByMxMicrosoft365Tenant",
+      "layer": "cpp-unit",
+      "suite": "Ispdb",
+      "name": "ByMxMicrosoft365Tenant"
+    },
+    {
+      "id": "cpp:Ispdb.DirectLookup",
+      "layer": "cpp-unit",
+      "suite": "Ispdb",
+      "name": "DirectLookup"
     },
     {
       "id": "cpp:JunkFolderTest.EachAccountsJunkFolderByItsOwnName",
@@ -3175,6 +3967,12 @@
       "layer": "cpp-unit",
       "suite": "KeyImport",
       "name": "UnreadableFilesFailAndCancelDropsLateResults"
+    },
+    {
+      "id": "cpp:KeyMatch.OpenPgpKeyIdsFingerprintsAndHiddenRecipients",
+      "layer": "cpp-unit",
+      "suite": "KeyMatch",
+      "name": "OpenPgpKeyIdsFingerprintsAndHiddenRecipients"
     },
     {
       "id": "cpp:Keymap.ClassicReplacesOnlyItsChords",
@@ -3445,6 +4243,54 @@
       "layer": "cpp-unit",
       "suite": "ListView",
       "name": "ConfigRoundTripFitsTheTomlString"
+    },
+    {
+      "id": "cpp:LogPump.AFloodIsRateLimitedAndTheDropIsReported",
+      "layer": "cpp-unit",
+      "suite": "LogPump",
+      "name": "AFloodIsRateLimitedAndTheDropIsReported"
+    },
+    {
+      "id": "cpp:LogPump.KindIsTheLauncherKind",
+      "layer": "cpp-unit",
+      "suite": "LogPump",
+      "name": "KindIsTheLauncherKind"
+    },
+    {
+      "id": "cpp:LogPump.LinesArrivePrefixedWithTheKindAndEscaped",
+      "layer": "cpp-unit",
+      "suite": "LogPump",
+      "name": "LinesArrivePrefixedWithTheKindAndEscaped"
+    },
+    {
+      "id": "cpp:LogPump.LongLinesAreCutAtTheCap",
+      "layer": "cpp-unit",
+      "suite": "LogPump",
+      "name": "LongLinesAreCutAtTheCap"
+    },
+    {
+      "id": "cpp:LogPump.ProductLauncherWritesThroughThePipeAndRefusesALogFile",
+      "layer": "cpp-unit",
+      "suite": "LogPump",
+      "name": "ProductLauncherWritesThroughThePipeAndRefusesALogFile"
+    },
+    {
+      "id": "cpp:LogPump.TheTotalBudgetIsSharedByEveryHelper",
+      "layer": "cpp-unit",
+      "suite": "LogPump",
+      "name": "TheTotalBudgetIsSharedByEveryHelper"
+    },
+    {
+      "id": "cpp:LookupSession.RefusalsAndViolations",
+      "layer": "cpp-unit",
+      "suite": "LookupSession",
+      "name": "RefusalsAndViolations"
+    },
+    {
+      "id": "cpp:LookupSession.ThreeRedirectsThenResult",
+      "layer": "cpp-unit",
+      "suite": "LookupSession",
+      "name": "ThreeRedirectsThenResult"
     },
     {
       "id": "cpp:Loopback.BindsLoopbackEphemeralPorts",
@@ -4035,6 +4881,96 @@
       "name": "RevocationStatusShowsOnTheAccountRow"
     },
     {
+      "id": "cpp:PartAssembler.CollectsPartsUntilOpened",
+      "layer": "cpp-unit",
+      "suite": "PartAssembler",
+      "name": "CollectsPartsUntilOpened"
+    },
+    {
+      "id": "cpp:PartAssembler.DecryptedPartsLiveInPagesLeftOutOfCoreDumps",
+      "layer": "cpp-unit",
+      "suite": "PartAssembler",
+      "name": "DecryptedPartsLiveInPagesLeftOutOfCoreDumps"
+    },
+    {
+      "id": "cpp:PartAssembler.RefusesMissingOrReorderedParts",
+      "layer": "cpp-unit",
+      "suite": "PartAssembler",
+      "name": "RefusesMissingOrReorderedParts"
+    },
+    {
+      "id": "cpp:PdfE2E.DenialMatrix",
+      "layer": "cpp-unit",
+      "suite": "PdfE2E",
+      "name": "DenialMatrix"
+    },
+    {
+      "id": "cpp:PdfE2E.FailClosedCasesShowTheIcon",
+      "layer": "cpp-unit",
+      "suite": "PdfE2E",
+      "name": "FailClosedCasesShowTheIcon"
+    },
+    {
+      "id": "cpp:PdfE2E.HostileFormatsEndInAPreviewOrAFailure",
+      "layer": "cpp-unit",
+      "suite": "PdfE2E",
+      "name": "HostileFormatsEndInAPreviewOrAFailure"
+    },
+    {
+      "id": "cpp:PdfE2E.NonEmbeddedCjkFontsRender",
+      "layer": "cpp-unit",
+      "suite": "PdfE2E",
+      "name": "NonEmbeddedCjkFontsRender"
+    },
+    {
+      "id": "cpp:PdfE2E.PageCountAndOtherPagesInOneProcess",
+      "layer": "cpp-unit",
+      "suite": "PdfE2E",
+      "name": "PageCountAndOtherPagesInOneProcess"
+    },
+    {
+      "id": "cpp:PdfE2E.ProtocolViolationsAndBadBuffers",
+      "layer": "cpp-unit",
+      "suite": "PdfE2E",
+      "name": "ProtocolViolationsAndBadBuffers"
+    },
+    {
+      "id": "cpp:PdfE2E.ScanFindsQrCodeAndLinkInTheSameHelper",
+      "layer": "cpp-unit",
+      "suite": "PdfE2E",
+      "name": "ScanFindsQrCodeAndLinkInTheSameHelper"
+    },
+    {
+      "id": "cpp:PdfE2E.TextUrlsAndDocumentJavaScriptAreListed",
+      "layer": "cpp-unit",
+      "suite": "PdfE2E",
+      "name": "TextUrlsAndDocumentJavaScriptAreListed"
+    },
+    {
+      "id": "cpp:PdfE2E.ThumbnailOfPageOne",
+      "layer": "cpp-unit",
+      "suite": "PdfE2E",
+      "name": "ThumbnailOfPageOne"
+    },
+    {
+      "id": "cpp:PdfE2E.ViewerLimitsAndFailures",
+      "layer": "cpp-unit",
+      "suite": "PdfE2E",
+      "name": "ViewerLimitsAndFailures"
+    },
+    {
+      "id": "cpp:PdfE2E.ViewerPagesWithTextAndLinks",
+      "layer": "cpp-unit",
+      "suite": "PdfE2E",
+      "name": "ViewerPagesWithTextAndLinks"
+    },
+    {
+      "id": "cpp:PdfFuzz.MutatedDocumentsUnderTheKillFilter",
+      "layer": "cpp-unit",
+      "suite": "PdfFuzz",
+      "name": "MutatedDocumentsUnderTheKillFilter"
+    },
+    {
       "id": "cpp:PhishAccount.ContactsAreKnownFromContactAddresses",
       "layer": "cpp-unit",
       "suite": "PhishAccount",
@@ -4263,10 +5199,136 @@
       "name": "Track3FolderAndConversationPrefs"
     },
     {
+      "id": "cpp:PreviewE2E.AtMostMaxConcurrentHelpers",
+      "layer": "cpp-unit",
+      "suite": "PreviewE2E",
+      "name": "AtMostMaxConcurrentHelpers"
+    },
+    {
+      "id": "cpp:PreviewE2E.DenialMatrix",
+      "layer": "cpp-unit",
+      "suite": "PreviewE2E",
+      "name": "DenialMatrix"
+    },
+    {
+      "id": "cpp:PreviewE2E.FailClosedCasesShowTheIcon",
+      "layer": "cpp-unit",
+      "suite": "PreviewE2E",
+      "name": "FailClosedCasesShowTheIcon"
+    },
+    {
+      "id": "cpp:PreviewE2E.InlineImageCachePerMessage",
+      "layer": "cpp-unit",
+      "suite": "PreviewE2E",
+      "name": "InlineImageCachePerMessage"
+    },
+    {
+      "id": "cpp:PreviewE2E.QrScanInTheSameHelper",
+      "layer": "cpp-unit",
+      "suite": "PreviewE2E",
+      "name": "QrScanInTheSameHelper"
+    },
+    {
+      "id": "cpp:PreviewE2E.ThumbnailThroughTheSandbox",
+      "layer": "cpp-unit",
+      "suite": "PreviewE2E",
+      "name": "ThumbnailThroughTheSandbox"
+    },
+    {
+      "id": "cpp:PreviewE2E.TranscodeInlineImageHeavyTiming",
+      "layer": "cpp-unit",
+      "suite": "PreviewE2E",
+      "name": "TranscodeInlineImageHeavyTiming"
+    },
+    {
+      "id": "cpp:PreviewE2E.TranscodeInlineOnlyOurPng",
+      "layer": "cpp-unit",
+      "suite": "PreviewE2E",
+      "name": "TranscodeInlineOnlyOurPng"
+    },
+    {
+      "id": "cpp:PreviewE2E.TranscodeInlineScansQrWhenAsked",
+      "layer": "cpp-unit",
+      "suite": "PreviewE2E",
+      "name": "TranscodeInlineScansQrWhenAsked"
+    },
+    {
+      "id": "cpp:PreviewE2E.ViewerShowsAPictureAtAnySize",
+      "layer": "cpp-unit",
+      "suite": "PreviewE2E",
+      "name": "ViewerShowsAPictureAtAnySize"
+    },
+    {
+      "id": "cpp:PreviewHelperChoice.FirstBytesOnly",
+      "layer": "cpp-unit",
+      "suite": "PreviewHelperChoice",
+      "name": "FirstBytesOnly"
+    },
+    {
+      "id": "cpp:PreviewSession.PdfScanReplyCarriesWhatWasAsked",
+      "layer": "cpp-unit",
+      "suite": "PreviewSession",
+      "name": "PdfScanReplyCarriesWhatWasAsked"
+    },
+    {
+      "id": "cpp:PreviewSession.ResultMustFitTheRequest",
+      "layer": "cpp-unit",
+      "suite": "PreviewSession",
+      "name": "ResultMustFitTheRequest"
+    },
+    {
+      "id": "cpp:PreviewSession.ScanReplyCarriesOnlyQr",
+      "layer": "cpp-unit",
+      "suite": "PreviewSession",
+      "name": "ScanReplyCarriesOnlyQr"
+    },
+    {
+      "id": "cpp:PreviewSession.TranscodeReplyIsAPngInTheBox",
+      "layer": "cpp-unit",
+      "suite": "PreviewSession",
+      "name": "TranscodeReplyIsAPngInTheBox"
+    },
+    {
+      "id": "cpp:PreviewSession.TranscodeReplyWithAQrScan",
+      "layer": "cpp-unit",
+      "suite": "PreviewSession",
+      "name": "TranscodeReplyWithAQrScan"
+    },
+    {
+      "id": "cpp:PreviewSession.ViewerPageCarriesWhatWasAsked",
+      "layer": "cpp-unit",
+      "suite": "PreviewSession",
+      "name": "ViewerPageCarriesWhatWasAsked"
+    },
+    {
       "id": "cpp:PreviewSweep.ViewerPathOverReceiptsPicturesAndRefusals",
       "layer": "cpp-unit",
       "suite": "PreviewSweep",
       "name": "ViewerPathOverReceiptsPicturesAndRefusals"
+    },
+    {
+      "id": "cpp:PreviewValidator.FailedCodeMustBeKnown",
+      "layer": "cpp-unit",
+      "suite": "PreviewValidator",
+      "name": "FailedCodeMustBeKnown"
+    },
+    {
+      "id": "cpp:PreviewValidator.PageTextAndSizes",
+      "layer": "cpp-unit",
+      "suite": "PreviewValidator",
+      "name": "PageTextAndSizes"
+    },
+    {
+      "id": "cpp:PreviewValidator.QrAndLinks",
+      "layer": "cpp-unit",
+      "suite": "PreviewValidator",
+      "name": "QrAndLinks"
+    },
+    {
+      "id": "cpp:PreviewValidator.ResultBounds",
+      "layer": "cpp-unit",
+      "suite": "PreviewValidator",
+      "name": "ResultBounds"
     },
     {
       "id": "cpp:PrintDocument.DocumentImagesStayInThePrintDocumentBounds",
@@ -4327,6 +5389,144 @@
       "layer": "cpp-integration",
       "suite": "PrintSavePdf",
       "name": "ComposePrintSaveAndExtractText"
+    },
+    {
+      "id": "cpp:ProcCheckReal.UnsandboxedChildFails",
+      "layer": "cpp-unit",
+      "suite": "ProcCheckReal",
+      "name": "UnsandboxedChildFails"
+    },
+    {
+      "id": "cpp:ProcTree.BeforeDocumentPassesExpectedTree",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "BeforeDocumentPassesExpectedTree"
+    },
+    {
+      "id": "cpp:ProcTree.BeforeDocumentRequiresRenderer",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "BeforeDocumentRequiresRenderer"
+    },
+    {
+      "id": "cpp:ProcTree.BeforeDocumentRequiresZygote",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "BeforeDocumentRequiresZygote"
+    },
+    {
+      "id": "cpp:ProcTree.BrokerWithUnexpectedParent",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "BrokerWithUnexpectedParent"
+    },
+    {
+      "id": "cpp:ProcTree.ChildWithoutTypeFails",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "ChildWithoutTypeFails"
+    },
+    {
+      "id": "cpp:ProcTree.GpuWithoutFilterOrBroker",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "GpuWithoutFilterOrBroker"
+    },
+    {
+      "id": "cpp:ProcTree.HostNetworkNamespaceRejected",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "HostNetworkNamespaceRejected"
+    },
+    {
+      "id": "cpp:ProcTree.InitWithoutStage0Filter",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "InitWithoutStage0Filter"
+    },
+    {
+      "id": "cpp:ProcTree.JoinedRendererMissingChromiumFilter",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "JoinedRendererMissingChromiumFilter"
+    },
+    {
+      "id": "cpp:ProcTree.JoinedStorageMissingChromiumFilter",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "JoinedStorageMissingChromiumFilter"
+    },
+    {
+      "id": "cpp:ProcTree.MissingRoot",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "MissingRoot"
+    },
+    {
+      "id": "cpp:ProcTree.NetworkBrokerDoesNotCountForGpu",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "NetworkBrokerDoesNotCountForGpu"
+    },
+    {
+      "id": "cpp:ProcTree.NetworkBrokerUnsandboxed",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "NetworkBrokerUnsandboxed"
+    },
+    {
+      "id": "cpp:ProcTree.NetworkServiceSandboxRequired",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "NetworkServiceSandboxRequired"
+    },
+    {
+      "id": "cpp:ProcTree.NoNewPrivsRequired",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "NoNewPrivsRequired"
+    },
+    {
+      "id": "cpp:ProcTree.PassesExpectedTree",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "PassesExpectedTree"
+    },
+    {
+      "id": "cpp:ProcTree.PassesNulSeparatedArgv",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "PassesNulSeparatedArgv"
+    },
+    {
+      "id": "cpp:ProcTree.RelayInHostNetns",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "RelayInHostNetns"
+    },
+    {
+      "id": "cpp:ProcTree.RendererSharingBrowserNamespaces",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "RendererSharingBrowserNamespaces"
+    },
+    {
+      "id": "cpp:ProcTree.UnknownTypeFails",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "UnknownTypeFails"
+    },
+    {
+      "id": "cpp:ProcTree.WalksTaskChildrenFastPath",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "WalksTaskChildrenFastPath"
+    },
+    {
+      "id": "cpp:ProcTree.ZygoteMissingStage0FilterFails",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "ZygoteMissingStage0FilterFails"
     },
     {
       "id": "cpp:Profile.BlockListAddsAndRemovesRules",
@@ -4615,6 +5815,72 @@
       "layer": "cpp-unit",
       "suite": "ProfileFolder",
       "name": "UsersFolderIsRefusedAndLeftAlone"
+    },
+    {
+      "id": "cpp:ProtectedAttachment.AnAppThatOpenedTheCopyKeepsReadingAfterRelease",
+      "layer": "cpp-unit",
+      "suite": "ProtectedAttachment",
+      "name": "AnAppThatOpenedTheCopyKeepsReadingAfterRelease"
+    },
+    {
+      "id": "cpp:ProtectedAttachment.DecryptedOpenRefusesADirectoryOnDisk",
+      "layer": "cpp-unit",
+      "suite": "ProtectedAttachment",
+      "name": "DecryptedOpenRefusesADirectoryOnDisk"
+    },
+    {
+      "id": "cpp:ProtectedAttachment.DecryptedOpenWritesARandomNamedReadOnlyCopyInRam",
+      "layer": "cpp-unit",
+      "suite": "ProtectedAttachment",
+      "name": "DecryptedOpenWritesARandomNamedReadOnlyCopyInRam"
+    },
+    {
+      "id": "cpp:ProtectedAttachment.FailedCopyLaunchLeavesNothing",
+      "layer": "cpp-unit",
+      "suite": "ProtectedAttachment",
+      "name": "FailedCopyLaunchLeavesNothing"
+    },
+    {
+      "id": "cpp:ProtectedAttachment.FailedLaunchLeavesNothing",
+      "layer": "cpp-unit",
+      "suite": "ProtectedAttachment",
+      "name": "FailedLaunchLeavesNothing"
+    },
+    {
+      "id": "cpp:ProtectedAttachment.HoldsAtMostSixteen",
+      "layer": "cpp-unit",
+      "suite": "ProtectedAttachment",
+      "name": "HoldsAtMostSixteen"
+    },
+    {
+      "id": "cpp:ProtectedAttachment.NoRuntimeDirNoOpen",
+      "layer": "cpp-unit",
+      "suite": "ProtectedAttachment",
+      "name": "NoRuntimeDirNoOpen"
+    },
+    {
+      "id": "cpp:ProtectedAttachment.OpenCopyIsAReadOnlyFile",
+      "layer": "cpp-unit",
+      "suite": "ProtectedAttachment",
+      "name": "OpenCopyIsAReadOnlyFile"
+    },
+    {
+      "id": "cpp:ProtectedAttachment.QuitRemovesTheCopiesAndStartSweepsOnlyDeadInstances",
+      "layer": "cpp-unit",
+      "suite": "ProtectedAttachment",
+      "name": "QuitRemovesTheCopiesAndStartSweepsOnlyDeadInstances"
+    },
+    {
+      "id": "cpp:ProtectedAttachment.SafeNamesAndExtensions",
+      "layer": "cpp-unit",
+      "suite": "ProtectedAttachment",
+      "name": "SafeNamesAndExtensions"
+    },
+    {
+      "id": "cpp:ProtectedAttachment.SaveWritesExactlyTheBytesOnlyWhereAsked",
+      "layer": "cpp-unit",
+      "suite": "ProtectedAttachment",
+      "name": "SaveWritesExactlyTheBytesOnlyWhereAsked"
     },
     {
       "id": "cpp:ProtectedReader.DecryptedAttachmentsOpenAndSaveThroughTheHooks",
@@ -4923,6 +6189,36 @@
       "name": "RefusedHtmlFallsBackToThePlainTextPartWithTheBannerFlag"
     },
     {
+      "id": "cpp:ReaderGuardPath.FollowsXdgRuntimeDirAndTheSearchRoot",
+      "layer": "cpp-unit",
+      "suite": "ReaderGuardPath",
+      "name": "FollowsXdgRuntimeDirAndTheSearchRoot"
+    },
+    {
+      "id": "cpp:ReaderGuardTest.AChecksumFailureRefusesTheDirectory",
+      "layer": "cpp-unit",
+      "suite": "ReaderGuardTest",
+      "name": "AChecksumFailureRefusesTheDirectory"
+    },
+    {
+      "id": "cpp:ReaderGuardTest.ADeathInsideTheReaderRefusesThatDirectoryUntilCurrentMoves",
+      "layer": "cpp-unit",
+      "suite": "ReaderGuardTest",
+      "name": "ADeathInsideTheReaderRefusesThatDirectoryUntilCurrentMoves"
+    },
+    {
+      "id": "cpp:ReaderGuardTest.CallsRunInsideTheMarkerAndNothingIsLeftWhenAllIsWell",
+      "layer": "cpp-unit",
+      "suite": "ReaderGuardTest",
+      "name": "CallsRunInsideTheMarkerAndNothingIsLeftWhenAllIsWell"
+    },
+    {
+      "id": "cpp:ReaderGuardTest.OtherFailuresAndAnIdleRecordRefuseNothing",
+      "layer": "cpp-unit",
+      "suite": "ReaderGuardTest",
+      "name": "OtherFailuresAndAnIdleRecordRefuseNothing"
+    },
+    {
       "id": "cpp:RealTree.ComposerDisableGpuSandboxRefused",
       "layer": "cpp-integration",
       "suite": "RealTree",
@@ -5127,6 +6423,180 @@
       "name": "OnlyTheFirstImagesThatFitBesideTheInlineOnesAreFetched"
     },
     {
+      "id": "cpp:RendererEnvelope.A11yCarriesOnlyCefJson",
+      "layer": "cpp-unit",
+      "suite": "RendererEnvelope",
+      "name": "A11yCarriesOnlyCefJson"
+    },
+    {
+      "id": "cpp:RendererEnvelope.ForwardBodyRejectedAsReply",
+      "layer": "cpp-unit",
+      "suite": "RendererEnvelope",
+      "name": "ForwardBodyRejectedAsReply"
+    },
+    {
+      "id": "cpp:RendererEnvelope.FrameBounds",
+      "layer": "cpp-unit",
+      "suite": "RendererEnvelope",
+      "name": "FrameBounds"
+    },
+    {
+      "id": "cpp:RendererEnvelope.LinkFocusedBox",
+      "layer": "cpp-unit",
+      "suite": "RendererEnvelope",
+      "name": "LinkFocusedBox"
+    },
+    {
+      "id": "cpp:RendererEnvelope.SetZoomPresetsOnly",
+      "layer": "cpp-unit",
+      "suite": "RendererEnvelope",
+      "name": "SetZoomPresetsOnly"
+    },
+    {
+      "id": "cpp:RendererEnvelope.TextBodies",
+      "layer": "cpp-unit",
+      "suite": "RendererEnvelope",
+      "name": "TextBodies"
+    },
+    {
+      "id": "cpp:RendererMalformed.All34CasesRejected",
+      "layer": "cpp-unit",
+      "suite": "RendererMalformed",
+      "name": "All34CasesRejected"
+    },
+    {
+      "id": "cpp:RendererService.ClickInAnEarlierDocumentDoesNotCount",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "ClickInAnEarlierDocumentDoesNotCount"
+    },
+    {
+      "id": "cpp:RendererService.EndOfSupportRefusalDisablesRenderer",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "EndOfSupportRefusalDisablesRenderer"
+    },
+    {
+      "id": "cpp:RendererService.IdleShutdownAfterClose",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "IdleShutdownAfterClose"
+    },
+    {
+      "id": "cpp:RendererService.KeyboardActivateIsOneGesture",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "KeyboardActivateIsOneGesture"
+    },
+    {
+      "id": "cpp:RendererService.KillDuringScrollFallsBackWithoutStaleFrames",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "KillDuringScrollFallsBackWithoutStaleFrames"
+    },
+    {
+      "id": "cpp:RendererService.LazyStartOpenFrameAndInput",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "LazyStartOpenFrameAndInput"
+    },
+    {
+      "id": "cpp:RendererService.LinkFocusRoundTrip",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "LinkFocusRoundTrip"
+    },
+    {
+      "id": "cpp:RendererService.LinkWithoutAForwardedClickIsNoGesture",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "LinkWithoutAForwardedClickIsNoGesture"
+    },
+    {
+      "id": "cpp:RendererService.OneClickOpensAtMostOneLink",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "OneClickOpensAtMostOneLink"
+    },
+    {
+      "id": "cpp:RendererService.PartialFirstFrameClosesSession",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "PartialFirstFrameClosesSession"
+    },
+    {
+      "id": "cpp:RendererService.PrestartSpawnsWithoutDocument",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "PrestartSpawnsWithoutDocument"
+    },
+    {
+      "id": "cpp:RendererService.RendererSaysNoGestureStaysNo",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "RendererSaysNoGestureStaysNo"
+    },
+    {
+      "id": "cpp:RendererService.ReopenBeforeIdleKeepsProcess",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "ReopenBeforeIdleKeepsProcess"
+    },
+    {
+      "id": "cpp:RendererService.ResizeRegistersNewPoolAndFullFrame",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "ResizeRegistersNewPoolAndFullFrame"
+    },
+    {
+      "id": "cpp:RendererService.ResourceSupplyRules",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "ResourceSupplyRules"
+    },
+    {
+      "id": "cpp:RendererService.RightClickOrReleaseOutsideTheBodyIsNoGesture",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "RightClickOrReleaseOutsideTheBodyIsNoGesture"
+    },
+    {
+      "id": "cpp:RendererService.SandboxRefusalDisablesRenderer",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "SandboxRefusalDisablesRenderer"
+    },
+    {
+      "id": "cpp:RendererService.SandboxRefusalIsNotEndOfSupport",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "SandboxRefusalIsNotEndOfSupport"
+    },
+    {
+      "id": "cpp:RendererService.SequenceRepeatClosesSession",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "SequenceRepeatClosesSession"
+    },
+    {
+      "id": "cpp:RendererService.SetZoomFollowsDocuments",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "SetZoomFollowsDocuments"
+    },
+    {
+      "id": "cpp:RendererService.StaleClickIsNoGesture",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "StaleClickIsNoGesture"
+    },
+    {
+      "id": "cpp:RendererService.UnsealedPoolClosesSession",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "UnsealedPoolClosesSession"
+    },
+    {
       "id": "cpp:Reply.ChooseIdentityMatchesDeliveredToForBccAndFastmailAliases",
       "layer": "cpp-integration",
       "suite": "Reply",
@@ -5289,6 +6759,60 @@
       "name": "OnlyStillPngs"
     },
     {
+      "id": "cpp:RevocationPolicy.HostsAreTheNetworkPolicyOnly",
+      "layer": "cpp-unit",
+      "suite": "RevocationPolicy",
+      "name": "HostsAreTheNetworkPolicyOnly"
+    },
+    {
+      "id": "cpp:RevocationPolicy.TargetIsHttpOnPort80Only",
+      "layer": "cpp-unit",
+      "suite": "RevocationPolicy",
+      "name": "TargetIsHttpOnPort80Only"
+    },
+    {
+      "id": "cpp:RevocationSession.HonestFlows",
+      "layer": "cpp-unit",
+      "suite": "RevocationSession",
+      "name": "HonestFlows"
+    },
+    {
+      "id": "cpp:RevocationSession.RefusedBeforeDns",
+      "layer": "cpp-unit",
+      "suite": "RevocationSession",
+      "name": "RefusedBeforeDns"
+    },
+    {
+      "id": "cpp:RevocationSession.Violations",
+      "layer": "cpp-unit",
+      "suite": "RevocationSession",
+      "name": "Violations"
+    },
+    {
+      "id": "cpp:RoundAssembler.MessageIdZeroIsASendRoundNegativeIsNot",
+      "layer": "cpp-unit",
+      "suite": "RoundAssembler",
+      "name": "MessageIdZeroIsASendRoundNegativeIsNot"
+    },
+    {
+      "id": "cpp:RoundAssembler.ReassemblesInOrderAndExactSize",
+      "layer": "cpp-unit",
+      "suite": "RoundAssembler",
+      "name": "ReassemblesInOrderAndExactSize"
+    },
+    {
+      "id": "cpp:RoundAssembler.RefusesViolationsAndNamesTheRound",
+      "layer": "cpp-unit",
+      "suite": "RoundAssembler",
+      "name": "RefusesViolationsAndNamesTheRound"
+    },
+    {
+      "id": "cpp:RoundRules.EnvelopeValidatorAndBrokerAcceptTheSameRounds",
+      "layer": "cpp-unit",
+      "suite": "RoundRules",
+      "name": "EnvelopeValidatorAndBrokerAcceptTheSameRounds"
+    },
+    {
       "id": "cpp:RuleWatchDecode.BoundsAndMore",
       "layer": "cpp-unit",
       "suite": "RuleWatchDecode",
@@ -5397,6 +6921,114 @@
       "name": "StoredDefinitionRoundTripAndRefusal"
     },
     {
+      "id": "cpp:SanitizerCorpus.ConfinedOutputIsByteIdenticalToTheUnconfinedReference",
+      "layer": "cpp-unit",
+      "suite": "SanitizerCorpus",
+      "name": "ConfinedOutputIsByteIdenticalToTheUnconfinedReference"
+    },
+    {
+      "id": "cpp:SanitizerDenialMatrix.EveryDenialHoldsInsideTheBox",
+      "layer": "cpp-unit",
+      "suite": "SanitizerDenialMatrix",
+      "name": "EveryDenialHoldsInsideTheBox"
+    },
+    {
+      "id": "cpp:SanitizerEnvelope.ValidatesBothDirections",
+      "layer": "cpp-unit",
+      "suite": "SanitizerEnvelope",
+      "name": "ValidatesBothDirections"
+    },
+    {
+      "id": "cpp:SanitizerManifest.AcceptsTheBoundedShape",
+      "layer": "cpp-unit",
+      "suite": "SanitizerManifest",
+      "name": "AcceptsTheBoundedShape"
+    },
+    {
+      "id": "cpp:SanitizerManifest.CidIdMatchesTheHelper",
+      "layer": "cpp-unit",
+      "suite": "SanitizerManifest",
+      "name": "CidIdMatchesTheHelper"
+    },
+    {
+      "id": "cpp:SanitizerManifest.RejectsEveryOutOfBoundsField",
+      "layer": "cpp-unit",
+      "suite": "SanitizerManifest",
+      "name": "RejectsEveryOutOfBoundsField"
+    },
+    {
+      "id": "cpp:SanitizerPool.FailsClosed",
+      "layer": "cpp-unit",
+      "suite": "SanitizerPool",
+      "name": "FailsClosed"
+    },
+    {
+      "id": "cpp:SanitizerPool.HighContrastForcesTheFixedPalette",
+      "layer": "cpp-unit",
+      "suite": "SanitizerPool",
+      "name": "HighContrastForcesTheFixedPalette"
+    },
+    {
+      "id": "cpp:SanitizerPool.ImagesOffListsNoImage",
+      "layer": "cpp-unit",
+      "suite": "SanitizerPool",
+      "name": "ImagesOffListsNoImage"
+    },
+    {
+      "id": "cpp:SanitizerPool.InlineImagesTravelInTheManifest",
+      "layer": "cpp-unit",
+      "suite": "SanitizerPool",
+      "name": "InlineImagesTravelInTheManifest"
+    },
+    {
+      "id": "cpp:SanitizerPool.SanitizeMapsCidPartsAndRemoteImages",
+      "layer": "cpp-unit",
+      "suite": "SanitizerPool",
+      "name": "SanitizeMapsCidPartsAndRemoteImages"
+    },
+    {
+      "id": "cpp:SanitizerPool.TextFallbackOfAnHtmlOnlyMessage",
+      "layer": "cpp-unit",
+      "suite": "SanitizerPool",
+      "name": "TextFallbackOfAnHtmlOnlyMessage"
+    },
+    {
+      "id": "cpp:SanitizerPool.Timing",
+      "layer": "cpp-unit",
+      "suite": "SanitizerPool",
+      "name": "Timing"
+    },
+    {
+      "id": "cpp:SanitizerReply.AcceptsAWellFormedTextResult",
+      "layer": "cpp-unit",
+      "suite": "SanitizerReply",
+      "name": "AcceptsAWellFormedTextResult"
+    },
+    {
+      "id": "cpp:SanitizerReply.FailClosedCasesYieldNothing",
+      "layer": "cpp-unit",
+      "suite": "SanitizerReply",
+      "name": "FailClosedCasesYieldNothing"
+    },
+    {
+      "id": "cpp:SanitizerReply.SanitizedDocumentIsResealedExactly",
+      "layer": "cpp-unit",
+      "suite": "SanitizerReply",
+      "name": "SanitizedDocumentIsResealedExactly"
+    },
+    {
+      "id": "cpp:SanitizerText.FallbackValidatorRejectsTheHelperClasses",
+      "layer": "cpp-unit",
+      "suite": "SanitizerText",
+      "name": "FallbackValidatorRejectsTheHelperClasses"
+    },
+    {
+      "id": "cpp:SanitizerTheme.EachThemeHasItsOwnWireValue",
+      "layer": "cpp-unit",
+      "suite": "SanitizerTheme",
+      "name": "EachThemeHasItsOwnWireValue"
+    },
+    {
       "id": "cpp:SearchPipeline.CorruptIndexIsRefusedAndRebuiltWithoutACrashLoop",
       "layer": "cpp-e2e",
       "suite": "SearchPipeline",
@@ -5419,6 +7051,42 @@
       "layer": "cpp-e2e",
       "suite": "SearchPipeline",
       "name": "RemovedAccountLeavesTheIndex"
+    },
+    {
+      "id": "cpp:SecretBuffer.GrowthMovesToANewDontDumpMappingAndKeepsTheBytes",
+      "layer": "cpp-unit",
+      "suite": "SecretBuffer",
+      "name": "GrowthMovesToANewDontDumpMappingAndKeepsTheBytes"
+    },
+    {
+      "id": "cpp:SecretBuffer.HoldsTheBytesInItsOwnDontDumpPages",
+      "layer": "cpp-unit",
+      "suite": "SecretBuffer",
+      "name": "HoldsTheBytesInItsOwnDontDumpPages"
+    },
+    {
+      "id": "cpp:SecretBuffer.MoveAndClearLeaveNothingMapped",
+      "layer": "cpp-unit",
+      "suite": "SecretBuffer",
+      "name": "MoveAndClearLeaveNothingMapped"
+    },
+    {
+      "id": "cpp:SecretBuffer.ResizeZeroesNewBytesAndWipesTheCutTail",
+      "layer": "cpp-unit",
+      "suite": "SecretBuffer",
+      "name": "ResizeZeroesNewBytesAndWipesTheCutTail"
+    },
+    {
+      "id": "cpp:SecretBuffer.SmallBuffersAreLockedLargeOnesAreNot",
+      "layer": "cpp-unit",
+      "suite": "SecretBuffer",
+      "name": "SmallBuffersAreLockedLargeOnesAreNot"
+    },
+    {
+      "id": "cpp:SecretBuffer.TakeWipesTheSourceString",
+      "layer": "cpp-unit",
+      "suite": "SecretBuffer",
+      "name": "TakeWipesTheSourceString"
     },
     {
       "id": "cpp:SecretPolicy.AcceptedFingerprintMustMatch",
@@ -5829,6 +7497,120 @@
       "name": "WithoutEngineNothingIsSent"
     },
     {
+      "id": "cpp:Session.ANewEditCancelsTheRunningQuery",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "ANewEditCancelsTheRunningQuery"
+    },
+    {
+      "id": "cpp:Session.ChangeSetRebuildsTheExcludedSet",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "ChangeSetRebuildsTheExcludedSet"
+    },
+    {
+      "id": "cpp:Session.CompiledSqlRunsWithBoundParameters",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "CompiledSqlRunsWithBoundParameters"
+    },
+    {
+      "id": "cpp:Session.CountAndPaging",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "CountAndPaging"
+    },
+    {
+      "id": "cpp:Session.CoverageCountsTheScope",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "CoverageCountsTheScope"
+    },
+    {
+      "id": "cpp:Session.DeletedMessagesNeverShow",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "DeletedMessagesNeverShow"
+    },
+    {
+      "id": "cpp:Session.EnterAndSortToggle",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "EnterAndSortToggle"
+    },
+    {
+      "id": "cpp:Session.HeaderOnlyFallbackWhileTheIndexIsRefused",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "HeaderOnlyFallbackWhileTheIndexIsRefused"
+    },
+    {
+      "id": "cpp:Session.InTrashLiftsTheExclusionAndTopHitsStillSkipTrash",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "InTrashLiftsTheExclusionAndTopHitsStillSkipTrash"
+    },
+    {
+      "id": "cpp:Session.IndexCommittedReloadsAndRefreshes",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "IndexCommittedReloadsAndRefreshes"
+    },
+    {
+      "id": "cpp:Session.NoReaderMeansHeadersOnly",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "NoReaderMeansHeadersOnly"
+    },
+    {
+      "id": "cpp:Session.OneLetterFeedsOnlyPeople",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "OneLetterFeedsOnlyPeople"
+    },
+    {
+      "id": "cpp:Session.OpensTheIndexAndReportsTheLease",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "OpensTheIndexAndReportsTheLease"
+    },
+    {
+      "id": "cpp:Session.PrefetchAtOpenAfterAReloadAndAtTheFirstEditOfATypingSession",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "PrefetchAtOpenAfterAReloadAndAtTheFirstEditOfATypingSession"
+    },
+    {
+      "id": "cpp:Session.SnippetsFromSearchText",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "SnippetsFromSearchText"
+    },
+    {
+      "id": "cpp:Session.StemLanguagesFollowTheAccountDomainsAndTheUiLocale",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "StemLanguagesFollowTheAccountDomainsAndTheUiLocale"
+    },
+    {
+      "id": "cpp:Session.StructuredFiltersJoinInSql",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "StructuredFiltersJoinInSql"
+    },
+    {
+      "id": "cpp:Session.TypingTwoPassThenFullQueryAfterThePause",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "TypingTwoPassThenFullQueryAfterThePause"
+    },
+    {
+      "id": "cpp:Session.UnchangedChangeSetSkipsRedundantExcludedPush",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "UnchangedChangeSetSkipsRedundantExcludedPush"
+    },
+    {
       "id": "cpp:SetupCertE2E.PasswordIsReleasedOnlyAfterTheCertificateCheckForTheAcceptedLeaf",
       "layer": "cpp-e2e",
       "suite": "SetupCertE2E",
@@ -5979,6 +7761,18 @@
       "name": "ShownMessageDownloadsByItselfAfterTheDwell"
     },
     {
+      "id": "cpp:SignerId.OneRecipientOfTheKeysShape",
+      "layer": "cpp-unit",
+      "suite": "SignerId",
+      "name": "OneRecipientOfTheKeysShape"
+    },
+    {
+      "id": "cpp:SmimeIds.IssuerSerialAndSkiFromARealCertificate",
+      "layer": "cpp-unit",
+      "suite": "SmimeIds",
+      "name": "IssuerSerialAndSkiFromARealCertificate"
+    },
+    {
       "id": "cpp:SocketPolicy.AcceptsConfiguredHostAndPortCaseInsensitively",
       "layer": "cpp-unit",
       "suite": "SocketPolicy",
@@ -6033,6 +7827,12 @@
       "name": "RefusesOtherShapesAndBounds"
     },
     {
+      "id": "cpp:StemLanguages.LocaleAndCountryCodes",
+      "layer": "cpp-unit",
+      "suite": "StemLanguages",
+      "name": "LocaleAndCountryCodes"
+    },
+    {
       "id": "cpp:StructureFacts.CautionBannerNamesTheTricksAndThePlace",
       "layer": "cpp-unit",
       "suite": "StructureFacts",
@@ -6079,6 +7879,54 @@
       "layer": "cpp-unit",
       "suite": "Summarise",
       "name": "SumsAccountsPerClassForTheTwoMonths"
+    },
+    {
+      "id": "cpp:Supervisor.DifferentReasonsOrLongLaunchesKeepRestarting",
+      "layer": "cpp-unit",
+      "suite": "Supervisor",
+      "name": "DifferentReasonsOrLongLaunchesKeepRestarting"
+    },
+    {
+      "id": "cpp:Supervisor.HelperAppArmorLabelMustCarryGrapheinHelper",
+      "layer": "cpp-unit",
+      "suite": "Supervisor",
+      "name": "HelperAppArmorLabelMustCarryGrapheinHelper"
+    },
+    {
+      "id": "cpp:Supervisor.LauncherThatCannotStartIsRetriedWithBackoff",
+      "layer": "cpp-unit",
+      "suite": "Supervisor",
+      "name": "LauncherThatCannotStartIsRetriedWithBackoff"
+    },
+    {
+      "id": "cpp:Supervisor.ProfileTreeIsNarrowedToOwnerOnly",
+      "layer": "cpp-unit",
+      "suite": "Supervisor",
+      "name": "ProfileTreeIsNarrowedToOwnerOnly"
+    },
+    {
+      "id": "cpp:Supervisor.RestartLineNamesKindAttemptEndAndReason",
+      "layer": "cpp-unit",
+      "suite": "Supervisor",
+      "name": "RestartLineNamesKindAttemptEndAndReason"
+    },
+    {
+      "id": "cpp:Supervisor.SandboxRefusalIsFinal",
+      "layer": "cpp-unit",
+      "suite": "Supervisor",
+      "name": "SandboxRefusalIsFinal"
+    },
+    {
+      "id": "cpp:Supervisor.StoppedTreeNarrowingLeavesNoMarker",
+      "layer": "cpp-unit",
+      "suite": "Supervisor",
+      "name": "StoppedTreeNarrowingLeavesNoMarker"
+    },
+    {
+      "id": "cpp:Supervisor.TheSameFailureFiveTimesGivesUpUntilRetry",
+      "layer": "cpp-unit",
+      "suite": "Supervisor",
+      "name": "TheSameFailureFiveTimesGivesUpUntilRetry"
     },
     {
       "id": "cpp:SyncAcceptance.Enron",
@@ -6549,6 +8397,72 @@
       "name": "PointerHoverStaysOpenOverTooltipAndHidesWhenLeft"
     },
     {
+      "id": "cpp:TrackerHosts.BothSourcesAreCompiledIn",
+      "layer": "cpp-unit",
+      "suite": "TrackerHosts",
+      "name": "BothSourcesAreCompiledIn"
+    },
+    {
+      "id": "cpp:TrackerHosts.FetchNetRefusesTrackersByDefault",
+      "layer": "cpp-unit",
+      "suite": "TrackerHosts",
+      "name": "FetchNetRefusesTrackersByDefault"
+    },
+    {
+      "id": "cpp:TrackerHosts.HostAndSubdomainsMatchAtLabelBoundaries",
+      "layer": "cpp-unit",
+      "suite": "TrackerHosts",
+      "name": "HostAndSubdomainsMatchAtLabelBoundaries"
+    },
+    {
+      "id": "cpp:Transport.ARecordPastTheFrameEndIsAViolation",
+      "layer": "cpp-unit",
+      "suite": "Transport",
+      "name": "ARecordPastTheFrameEndIsAViolation"
+    },
+    {
+      "id": "cpp:Transport.ContinuedRecordsJoinIntoOneFrame",
+      "layer": "cpp-unit",
+      "suite": "Transport",
+      "name": "ContinuedRecordsJoinIntoOneFrame"
+    },
+    {
+      "id": "cpp:Transport.EofWhenThePeerCloses",
+      "layer": "cpp-unit",
+      "suite": "Transport",
+      "name": "EofWhenThePeerCloses"
+    },
+    {
+      "id": "cpp:Transport.HandleWhereNoneIsExpectedIsAViolation",
+      "layer": "cpp-unit",
+      "suite": "Transport",
+      "name": "HandleWhereNoneIsExpectedIsAViolation"
+    },
+    {
+      "id": "cpp:Transport.OneRecordCarriesSeveralHandlesInOrder",
+      "layer": "cpp-unit",
+      "suite": "Transport",
+      "name": "OneRecordCarriesSeveralHandlesInOrder"
+    },
+    {
+      "id": "cpp:Transport.RecordCarriesOneFrameAndOneHandle",
+      "layer": "cpp-unit",
+      "suite": "Transport",
+      "name": "RecordCarriesOneFrameAndOneHandle"
+    },
+    {
+      "id": "cpp:Transport.RecordLimitIsTheSendBufferLess32Bytes",
+      "layer": "cpp-unit",
+      "suite": "Transport",
+      "name": "RecordLimitIsTheSendBufferLess32Bytes"
+    },
+    {
+      "id": "cpp:Transport.SealedBufferRefusesWritesAndResizes",
+      "layer": "cpp-unit",
+      "suite": "Transport",
+      "name": "SealedBufferRefusesWritesAndResizes"
+    },
+    {
       "id": "cpp:TrustedAccountSource.WithholdsRowsThatDifferAndUsesTheRecordsConsent",
       "layer": "cpp-unit",
       "suite": "TrustedAccountSource",
@@ -6699,6 +8613,24 @@
       "name": "OfferMethods"
     },
     {
+      "id": "cpp:UnsubscribePolicy.Target",
+      "layer": "cpp-unit",
+      "suite": "UnsubscribePolicy",
+      "name": "Target"
+    },
+    {
+      "id": "cpp:UnsubscribeSession.HonestFlows",
+      "layer": "cpp-unit",
+      "suite": "UnsubscribeSession",
+      "name": "HonestFlows"
+    },
+    {
+      "id": "cpp:UnsubscribeSession.RefusalsAndViolations",
+      "layer": "cpp-unit",
+      "suite": "UnsubscribeSession",
+      "name": "RefusalsAndViolations"
+    },
+    {
       "id": "cpp:Validate.BlobRefMustMatchDigest",
       "layer": "cpp-unit",
       "suite": "Validate",
@@ -6837,6 +8769,102 @@
       "name": "FirstRunTransitionsThroughWelcomeAndLook"
     },
     {
+      "id": "cpp:WinCefE2E.ComposerOpensAndExportsHtml",
+      "layer": "cpp-e2e",
+      "suite": "WinCefE2E",
+      "name": "ComposerOpensAndExportsHtml"
+    },
+    {
+      "id": "cpp:WinCefE2E.PrintClientProducesSealedPdf",
+      "layer": "cpp-e2e",
+      "suite": "WinCefE2E",
+      "name": "PrintClientProducesSealedPdf"
+    },
+    {
+      "id": "cpp:WinCefE2E.ReaderRendersSanitizedHtmlAndPassesSandboxCheck",
+      "layer": "cpp-e2e",
+      "suite": "WinCefE2E",
+      "name": "ReaderRendersSanitizedHtmlAndPassesSandboxCheck"
+    },
+    {
+      "id": "cpp:WinEngineE2E.HappyEyeballsByteProxyRoundTripsTcpEcho",
+      "layer": "cpp-e2e",
+      "suite": "WinEngineE2E",
+      "name": "HappyEyeballsByteProxyRoundTripsTcpEcho"
+    },
+    {
+      "id": "cpp:WinEngineE2E.LiveMailEngineStartsUnderLpacImportsEmlAndStopsCleanly",
+      "layer": "cpp-e2e",
+      "suite": "WinEngineE2E",
+      "name": "LiveMailEngineStartsUnderLpacImportsEmlAndStopsCleanly"
+    },
+    {
+      "id": "cpp:WinEngineE2E.LiveMailEngineTestAccountWithPinnedCertCompletesImapXoauth2AndSmtpUnderLpac",
+      "layer": "cpp-e2e",
+      "suite": "WinEngineE2E",
+      "name": "LiveMailEngineTestAccountWithPinnedCertCompletesImapXoauth2AndSmtpUnderLpac"
+    },
+    {
+      "id": "cpp:WinEngineE2E.LiveMailEngineTlsHandshakeReachesCertDecisionUnderLpac",
+      "layer": "cpp-e2e",
+      "suite": "WinEngineE2E",
+      "name": "LiveMailEngineTlsHandshakeReachesCertDecisionUnderLpac"
+    },
+    {
+      "id": "cpp:WinEngineE2E.OAuthLoopbackListenerAcceptsMatchingStateAndCode",
+      "layer": "cpp-e2e",
+      "suite": "WinEngineE2E",
+      "name": "OAuthLoopbackListenerAcceptsMatchingStateAndCode"
+    },
+    {
+      "id": "cpp:WinHelpersE2E.CryptoKeylessHelperRunsUnderLpac",
+      "layer": "cpp-e2e",
+      "suite": "WinHelpersE2E",
+      "name": "CryptoKeylessHelperRunsUnderLpac"
+    },
+    {
+      "id": "cpp:WinHelpersE2E.DocscanDetectsPdfJavascriptUnderLpac",
+      "layer": "cpp-e2e",
+      "suite": "WinHelpersE2E",
+      "name": "DocscanDetectsPdfJavascriptUnderLpac"
+    },
+    {
+      "id": "cpp:WinHelpersE2E.PdfPreviewRendersPdfUnderLpac",
+      "layer": "cpp-e2e",
+      "suite": "WinHelpersE2E",
+      "name": "PdfPreviewRendersPdfUnderLpac"
+    },
+    {
+      "id": "cpp:WinHelpersE2E.PreviewerDecodesPngUnderLpac",
+      "layer": "cpp-e2e",
+      "suite": "WinHelpersE2E",
+      "name": "PreviewerDecodesPngUnderLpac"
+    },
+    {
+      "id": "cpp:WinHelpersE2E.PreviewerScansQrCodeUnderLpac",
+      "layer": "cpp-e2e",
+      "suite": "WinHelpersE2E",
+      "name": "PreviewerScansQrCodeUnderLpac"
+    },
+    {
+      "id": "cpp:WinHelpersE2E.SanitizerSanitizesHtmlAndExtractsTextUnderLpac",
+      "layer": "cpp-e2e",
+      "suite": "WinHelpersE2E",
+      "name": "SanitizerSanitizesHtmlAndExtractsTextUnderLpac"
+    },
+    {
+      "id": "cpp:WinHelpersE2E.WindowsRootCaStoreWorks",
+      "layer": "cpp-e2e",
+      "suite": "WinHelpersE2E",
+      "name": "WindowsRootCaStoreWorks"
+    },
+    {
+      "id": "cpp:WinIndexerE2E.WriterAndReadOnlyQueryHelperRunUnderLpac",
+      "layer": "cpp-e2e",
+      "suite": "WinIndexerE2E",
+      "name": "WriterAndReadOnlyQueryHelperRunUnderLpac"
+    },
+    {
       "id": "cpp:WinKeyring.ConcurrentCallsOnOneStore",
       "layer": "cpp-unit",
       "suite": "WinKeyring",
@@ -6877,6 +8905,114 @@
       "layer": "cpp-unit",
       "suite": "WinKeyring",
       "name": "UserActionCallsRunOnTheKeyringWorkerWithoutUi"
+    },
+    {
+      "id": "cpp:WinSandbox.LaunchesHelperUnderLpacWithSealedAndOutputBuffers",
+      "layer": "cpp-unit",
+      "suite": "WinSandbox",
+      "name": "LaunchesHelperUnderLpacWithSealedAndOutputBuffers"
+    },
+    {
+      "id": "cpp:WinSandbox.MissingHelperBinaryFailsLoudly",
+      "layer": "cpp-unit",
+      "suite": "WinSandbox",
+      "name": "MissingHelperBinaryFailsLoudly"
+    },
+    {
+      "id": "cpp:WinServices.AttachmentsCarryInternetMotwAndHardenNames",
+      "layer": "cpp-unit",
+      "suite": "WinServices",
+      "name": "AttachmentsCarryInternetMotwAndHardenNames"
+    },
+    {
+      "id": "cpp:WinServices.ChooserFilenameAndClipboardSanitization",
+      "layer": "cpp-unit",
+      "suite": "WinServices",
+      "name": "ChooserFilenameAndClipboardSanitization"
+    },
+    {
+      "id": "cpp:WinServices.DragSourceStagesWithMotwAndSanitizesNames",
+      "layer": "cpp-unit",
+      "suite": "WinServices",
+      "name": "DragSourceStagesWithMotwAndSanitizesNames"
+    },
+    {
+      "id": "cpp:WinServices.LiveRegistrySettingsWatcherStartsAndStopsCleanly",
+      "layer": "cpp-unit",
+      "suite": "WinServices",
+      "name": "LiveRegistrySettingsWatcherStartsAndStopsCleanly"
+    },
+    {
+      "id": "cpp:WinServices.MboxImportAndExportRegularFiles",
+      "layer": "cpp-unit",
+      "suite": "WinServices",
+      "name": "MboxImportAndExportRegularFiles"
+    },
+    {
+      "id": "cpp:WinServices.OAuthWinHttpClientPostsFormAndEnforcesRules",
+      "layer": "cpp-unit",
+      "suite": "WinServices",
+      "name": "OAuthWinHttpClientPostsFormAndEnforcesRules"
+    },
+    {
+      "id": "cpp:WinServices.OpenFileRefusesUncAndFolders",
+      "layer": "cpp-unit",
+      "suite": "WinServices",
+      "name": "OpenFileRefusesUncAndFolders"
+    },
+    {
+      "id": "cpp:WinServices.OpenUriRefusesDangerousSchemes",
+      "layer": "cpp-unit",
+      "suite": "WinServices",
+      "name": "OpenUriRefusesDangerousSchemes"
+    },
+    {
+      "id": "cpp:WinServices.SingleInstanceHandoffOverNamedPipe",
+      "layer": "cpp-unit",
+      "suite": "WinServices",
+      "name": "SingleInstanceHandoffOverNamedPipe"
+    },
+    {
+      "id": "cpp:WinTransport.ContinuedRecordsJoinIntoOneFrame",
+      "layer": "cpp-unit",
+      "suite": "WinTransport",
+      "name": "ContinuedRecordsJoinIntoOneFrame"
+    },
+    {
+      "id": "cpp:WinTransport.EofWhenPeerCloses",
+      "layer": "cpp-unit",
+      "suite": "WinTransport",
+      "name": "EofWhenPeerCloses"
+    },
+    {
+      "id": "cpp:WinTransport.HandleWhereNoneExpectedIsViolation",
+      "layer": "cpp-unit",
+      "suite": "WinTransport",
+      "name": "HandleWhereNoneExpectedIsViolation"
+    },
+    {
+      "id": "cpp:WinTransport.OutputAndResponseBuffersSealBeforeMapping",
+      "layer": "cpp-unit",
+      "suite": "WinTransport",
+      "name": "OutputAndResponseBuffersSealBeforeMapping"
+    },
+    {
+      "id": "cpp:WinTransport.RecordCarriesFrameAndSealedBufferHandle",
+      "layer": "cpp-unit",
+      "suite": "WinTransport",
+      "name": "RecordCarriesFrameAndSealedBufferHandle"
+    },
+    {
+      "id": "cpp:WinTransport.SealedBufferRefusesWritableMapping",
+      "layer": "cpp-unit",
+      "suite": "WinTransport",
+      "name": "SealedBufferRefusesWritableMapping"
+    },
+    {
+      "id": "cpp:WinTransport.WinPollWakesOnPipeAndWakeEvent",
+      "layer": "cpp-unit",
+      "suite": "WinTransport",
+      "name": "WinPollWakesOnPipeAndWakeEvent"
     },
     {
       "id": "csharp:AccountCommandTests.Remove_DiscardsDraftsAndOutbox_AndScrubsTheirBlobs",
@@ -6961,6 +9097,12 @@
       "layer": "csharp-unit",
       "suite": "AccountSetupTests",
       "name": "TestAccount_Passes_EveryStage_AsksForSecretsOnlyAfterTheCertificate_AndWritesNothing"
+    },
+    {
+      "id": "csharp:AccountSetupTests.UnexpectedExceptionDuringSetupTest_ReturnsFailedResultInsteadOfCrashing",
+      "layer": "csharp-unit",
+      "suite": "AccountSetupTests",
+      "name": "UnexpectedExceptionDuringSetupTest_ReturnsFailedResultInsteadOfCrashing"
     },
     {
       "id": "csharp:AccountSetupTests.UnreachableHost_FailsAtConnect",
