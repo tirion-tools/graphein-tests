@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2347`
-- **Catalog SHA-256 (`catalog_sha256`):** `e0d5746f1744d9c45b3147bcc4e48e04d0e21f0076d061677668d391f60a0e34`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `1f356fafb32f5a93d5d76662adfbd9a512bdb300f30769bd0ee9c2ebba121459`
+- **Total tests:** `2348`
+- **Catalog SHA-256 (`catalog_sha256`):** `4d0b656187efdf39216f20c39659118f6dbe5f569c9514980c1e23f4f67d7856`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `7a5cec1ca1052e59995db798649586a615c0950141a402593f759acf3e288e5b`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 41 |
 | `cpp-integration` | 140 |
-| `cpp-unit` | 1158 |
+| `cpp-unit` | 1159 |
 | `csharp-unit` | 594 |
 | `fuzz` | 42 |
 | `gui-xvfb` | 53 |
@@ -140,7 +140,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `FamilySafety` | 1 |
 | `cpp-unit` | `FamilySafetyApp` | 4 |
 | `cpp-unit` | `Features` | 24 |
-| `cpp-unit` | `FeedMatcher` | 5 |
+| `cpp-unit` | `FeedMatcher` | 6 |
 | `cpp-unit` | `FeedSchedule` | 4 |
 | `cpp-unit` | `FeedSession` | 4 |
 | `cpp-unit` | `FeedSnapshot` | 4 |

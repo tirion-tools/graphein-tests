@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2347,
-  "catalog_sha256": "e0d5746f1744d9c45b3147bcc4e48e04d0e21f0076d061677668d391f60a0e34",
+  "total_tests": 2348,
+  "catalog_sha256": "4d0b656187efdf39216f20c39659118f6dbe5f569c9514980c1e23f4f67d7856",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 41,
     "cpp-integration": 140,
-    "cpp-unit": 1158,
+    "cpp-unit": 1159,
     "csharp-unit": 594,
     "fuzz": 42,
     "gui-xvfb": 53,
@@ -3019,6 +3019,12 @@
       "layer": "cpp-unit",
       "suite": "Features",
       "name": "UndoSendToast_CancelsReopensDraftAndSendsNow"
+    },
+    {
+      "id": "cpp:FeedMatcher.CompactFlatStorageBoundsHeapMemoryAndMatchesAllKinds",
+      "layer": "cpp-unit",
+      "suite": "FeedMatcher",
+      "name": "CompactFlatStorageBoundsHeapMemoryAndMatchesAllKinds"
     },
     {
       "id": "cpp:FeedMatcher.HostTreeBelowAUserContentSuffixFlagsOnlyThatCustomer",
