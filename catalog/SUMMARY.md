@@ -4,18 +4,18 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2381`
-- **Catalog SHA-256 (`catalog_sha256`):** `2aaa5f09f43803e4aa2bf5e2ea6b27abf423e6cbadcff38d7dae23106f0ff80e`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `860e6b6c78b2713898f9563198b9e049514a55702756181f1a9f4fe0d28dd463`
+- **Total tests:** `2400`
+- **Catalog SHA-256 (`catalog_sha256`):** `025e22da9f029940be90d17028f4729286d074d915662a6f52e20798528d50b6`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `f9d4e568a09b3582614d7d048bc4a6e9236d71162c6fa89dd8aff9f016558759`
 
 ## Breakdown by layer
 
 | Layer | Test Count |
 | --- | ---: |
 | `conformance` | 161 |
-| `cpp-e2e` | 43 |
+| `cpp-e2e` | 44 |
 | `cpp-integration` | 140 |
-| `cpp-unit` | 1169 |
+| `cpp-unit` | 1187 |
 | `csharp-unit` | 615 |
 | `fuzz` | 42 |
 | `gui-xvfb` | 53 |
@@ -42,7 +42,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-e2e` | `DenialMatrix` | 1 |
 | `cpp-e2e` | `DevSendE2E` | 1 |
 | `cpp-e2e` | `IndexerDenialMatrix` | 1 |
-| `cpp-e2e` | `LiteRendererE2E` | 2 |
+| `cpp-e2e` | `LiteRendererE2E` | 3 |
 | `cpp-e2e` | `MailEngineE2E` | 4 |
 | `cpp-e2e` | `SearchPipeline` | 4 |
 | `cpp-e2e` | `SetupCertE2E` | 1 |
@@ -189,8 +189,9 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ListModel` | 3 |
 | `cpp-unit` | `ListSources` | 3 |
 | `cpp-unit` | `ListView` | 1 |
+| `cpp-unit` | `LiteComposerTest` | 10 |
 | `cpp-unit` | `LiteContainer` | 1 |
-| `cpp-unit` | `LiteDocument` | 5 |
+| `cpp-unit` | `LiteDocument` | 12 |
 | `cpp-unit` | `LogPump` | 6 |
 | `cpp-unit` | `LookupSession` | 2 |
 | `cpp-unit` | `Loopback` | 11 |
@@ -238,7 +239,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `PreviewSweep` | 1 |
 | `cpp-unit` | `PreviewValidator` | 4 |
 | `cpp-unit` | `ProcCheckReal` | 1 |
-| `cpp-unit` | `ProcTree` | 25 |
+| `cpp-unit` | `ProcTree` | 26 |
 | `cpp-unit` | `Profile` | 32 |
 | `cpp-unit` | `ProfileFolder` | 7 |
 | `cpp-unit` | `ProtectedAttachment` | 11 |

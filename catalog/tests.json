@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2381,
-  "catalog_sha256": "2aaa5f09f43803e4aa2bf5e2ea6b27abf423e6cbadcff38d7dae23106f0ff80e",
+  "total_tests": 2400,
+  "catalog_sha256": "025e22da9f029940be90d17028f4729286d074d915662a6f52e20798528d50b6",
   "counts_by_layer": {
     "conformance": 161,
-    "cpp-e2e": 43,
+    "cpp-e2e": 44,
     "cpp-integration": 140,
-    "cpp-unit": 1169,
+    "cpp-unit": 1187,
     "csharp-unit": 615,
     "fuzz": 42,
     "gui-xvfb": 53,
@@ -4257,6 +4257,66 @@
       "name": "ConfigRoundTripFitsTheTomlString"
     },
     {
+      "id": "cpp:LiteComposerTest.ColorAndHighlightUndoRestoresCleanly",
+      "layer": "cpp-unit",
+      "suite": "LiteComposerTest",
+      "name": "ColorAndHighlightUndoRestoresCleanly"
+    },
+    {
+      "id": "cpp:LiteComposerTest.InlineFormattingToggleAndActiveFormats",
+      "layer": "cpp-unit",
+      "suite": "LiteComposerTest",
+      "name": "InlineFormattingToggleAndActiveFormats"
+    },
+    {
+      "id": "cpp:LiteComposerTest.InlineImageSignatureDeduplicationRenderAndA11y",
+      "layer": "cpp-unit",
+      "suite": "LiteComposerTest",
+      "name": "InlineImageSignatureDeduplicationRenderAndA11y"
+    },
+    {
+      "id": "cpp:LiteComposerTest.LinkSanitizationUnlinkAndFontAlignment",
+      "layer": "cpp-unit",
+      "suite": "LiteComposerTest",
+      "name": "LinkSanitizationUnlinkAndFontAlignment"
+    },
+    {
+      "id": "cpp:LiteComposerTest.ListsBlockquoteIndentAndPlainTextExport",
+      "layer": "cpp-unit",
+      "suite": "LiteComposerTest",
+      "name": "ListsBlockquoteIndentAndPlainTextExport"
+    },
+    {
+      "id": "cpp:LiteComposerTest.SecurityDeepNestingHtmlAndInertTagsBlocked",
+      "layer": "cpp-unit",
+      "suite": "LiteComposerTest",
+      "name": "SecurityDeepNestingHtmlAndInertTagsBlocked"
+    },
+    {
+      "id": "cpp:LiteComposerTest.SecurityLinkUrlAmplificationQuotedSigAndPrintUriBlocked",
+      "layer": "cpp-unit",
+      "suite": "LiteComposerTest",
+      "name": "SecurityLinkUrlAmplificationQuotedSigAndPrintUriBlocked"
+    },
+    {
+      "id": "cpp:LiteComposerTest.SecurityScrolledCaretClampedAndUtf8UpDownSafe",
+      "layer": "cpp-unit",
+      "suite": "LiteComposerTest",
+      "name": "SecurityScrolledCaretClampedAndUtf8UpDownSafe"
+    },
+    {
+      "id": "cpp:LiteComposerTest.ShiftHomeNeverErasesTextOnEmptyWaylandPreedit",
+      "layer": "cpp-unit",
+      "suite": "LiteComposerTest",
+      "name": "ShiftHomeNeverErasesTextOnEmptyWaylandPreedit"
+    },
+    {
+      "id": "cpp:LiteComposerTest.WordNavigationDeletionAndPowerShortcuts",
+      "layer": "cpp-unit",
+      "suite": "LiteComposerTest",
+      "name": "WordNavigationDeletionAndPowerShortcuts"
+    },
+    {
       "id": "cpp:LiteContainer.ParseResourceIdAllowlist",
       "layer": "cpp-unit",
       "suite": "LiteContainer",
@@ -4281,6 +4341,48 @@
       "name": "RendersNestedTablesAndDisplayBlockTd"
     },
     {
+      "id": "cpp:LiteDocument.SecurityA11yTruncatesMultibyteUtf8Cleanly",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "SecurityA11yTruncatesMultibyteUtf8Cleanly"
+    },
+    {
+      "id": "cpp:LiteDocument.SecurityClampHtmlDepthResistsAllFiveBypassVectors",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "SecurityClampHtmlDepthResistsAllFiveBypassVectors"
+    },
+    {
+      "id": "cpp:LiteDocument.SecurityDeepNestingHtmlDoesNotOverflowStack",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "SecurityDeepNestingHtmlDoesNotOverflowStack"
+    },
+    {
+      "id": "cpp:LiteDocument.SecurityExtremeImageGradientFontDoSIsBounded",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "SecurityExtremeImageGradientFontDoSIsBounded"
+    },
+    {
+      "id": "cpp:LiteDocument.SecurityGradientOffsetWavyEmAndShadowDoSBounded",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "SecurityGradientOffsetWavyEmAndShadowDoSBounded"
+    },
+    {
+      "id": "cpp:LiteDocument.SecurityPrint70ImagesIsolatedFromReader",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "SecurityPrint70ImagesIsolatedFromReader"
+    },
+    {
+      "id": "cpp:LiteDocument.SecuritySanitizeLinkUrlRejectsInvalidUtf8BeforeValidation",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "SecuritySanitizeLinkUrlRejectsInvalidUtf8BeforeValidation"
+    },
+    {
       "id": "cpp:LiteDocument.SelectAllClickAndLinkFocusTraversal",
       "layer": "cpp-unit",
       "suite": "LiteDocument",
@@ -4291,6 +4393,12 @@
       "layer": "cpp-unit",
       "suite": "LiteDocument",
       "name": "SuppliesAndRevokesPngResourcesAndBlocksExternalUrls"
+    },
+    {
+      "id": "cpp:LiteRendererE2E.SandboxedComposerRoundTrip",
+      "layer": "cpp-e2e",
+      "suite": "LiteRendererE2E",
+      "name": "SandboxedComposerRoundTrip"
     },
     {
       "id": "cpp:LiteRendererE2E.SandboxedPrintToPdf",
@@ -5523,10 +5631,16 @@
       "name": "LiteProfilePassesThreeProcessStage0Tree"
     },
     {
-      "id": "cpp:ProcTree.LiteProfileRejectsHostNetns",
+      "id": "cpp:ProcTree.LiteProfileRejectsHostNamespacesAndRelativeSeccomp",
       "layer": "cpp-unit",
       "suite": "ProcTree",
-      "name": "LiteProfileRejectsHostNetns"
+      "name": "LiteProfileRejectsHostNamespacesAndRelativeSeccomp"
+    },
+    {
+      "id": "cpp:ProcTree.LiteProfileRejectsMissingPostStage0SeccompAllowlist",
+      "layer": "cpp-unit",
+      "suite": "ProcTree",
+      "name": "LiteProfileRejectsMissingPostStage0SeccompAllowlist"
     },
     {
       "id": "cpp:ProcTree.LiteProfileRejectsSpawnedChildProcess",
