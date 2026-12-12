@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2372`
-- **Catalog SHA-256 (`catalog_sha256`):** `1d5f08960f93909ca5eb97d71c4f0a781864945441566c43617b2cb185bb9729`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `099c703af2160646cd8f1368ab0715d22cd3b8ec805847002910e39030f911b8`
+- **Total tests:** `2375`
+- **Catalog SHA-256 (`catalog_sha256`):** `85a21c99d1b1b55d2b8373fddce73a633e5f371f4c7a88e40aec4ab627894c53`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `c467fabe38a870cbe0ad3fad8b33731c1ca42bcb3f4844ae861060f279fd8e4f`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 45 |
 | `cpp-integration` | 120 |
-| `cpp-unit` | 1176 |
+| `cpp-unit` | 1179 |
 | `csharp-unit` | 616 |
 | `fuzz` | 43 |
 | `gui-xvfb` | 53 |
@@ -142,7 +142,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `FeedSnapshot` | 4 |
 | `cpp-unit` | `FeedSources` | 2 |
 | `cpp-unit` | `FeedStoreTest` | 7 |
-| `cpp-unit` | `FeedSweepTest` | 9 |
+| `cpp-unit` | `FeedSweepTest` | 10 |
 | `cpp-unit` | `FetchCause` | 1 |
 | `cpp-unit` | `FetchMatrix` | 26 |
 | `cpp-unit` | `FetchPolicy` | 5 |
@@ -234,7 +234,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `PreviewValidator` | 4 |
 | `cpp-unit` | `ProcCheckReal` | 1 |
 | `cpp-unit` | `ProcTree` | 12 |
-| `cpp-unit` | `Profile` | 33 |
+| `cpp-unit` | `Profile` | 34 |
 | `cpp-unit` | `ProfileFolder` | 7 |
 | `cpp-unit` | `ProtectedAttachment` | 11 |
 | `cpp-unit` | `ProtectedReader` | 10 |
@@ -256,7 +256,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `RemoteImagesView` | 7 |
 | `cpp-unit` | `RendererEnvelope` | 6 |
 | `cpp-unit` | `RendererMalformed` | 1 |
-| `cpp-unit` | `RendererService` | 20 |
+| `cpp-unit` | `RendererService` | 21 |
 | `cpp-unit` | `ReportPhishing` | 1 |
 | `cpp-unit` | `ResNqueryResolver` | 6 |
 | `cpp-unit` | `ResolveSystem` | 1 |

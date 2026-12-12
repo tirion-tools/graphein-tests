@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2372,
-  "catalog_sha256": "1d5f08960f93909ca5eb97d71c4f0a781864945441566c43617b2cb185bb9729",
+  "total_tests": 2375,
+  "catalog_sha256": "85a21c99d1b1b55d2b8373fddce73a633e5f371f4c7a88e40aec4ab627894c53",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 45,
     "cpp-integration": 120,
-    "cpp-unit": 1176,
+    "cpp-unit": 1179,
     "csharp-unit": 616,
     "fuzz": 43,
     "gui-xvfb": 53,
@@ -3177,6 +3177,12 @@
       "name": "TrippedBreakerTakesBackItsMarks"
     },
     {
+      "id": "cpp:FeedSweepTest.WithManifestMatchesSetManifestAndSingleParseFeedLookup",
+      "layer": "cpp-unit",
+      "suite": "FeedSweepTest",
+      "name": "WithManifestMatchesSetManifestAndSingleParseFeedLookup"
+    },
+    {
       "id": "cpp:FetchCause.RejectedStageAndReason",
       "layer": "cpp-unit",
       "suite": "FetchCause",
@@ -5625,6 +5631,12 @@
       "name": "BlockListAddsAndRemovesRules"
     },
     {
+      "id": "cpp:Profile.ChangeSetAsyncReloadsAndCoalescesOffUiThread",
+      "layer": "cpp-unit",
+      "suite": "Profile",
+      "name": "ChangeSetAsyncReloadsAndCoalescesOffUiThread"
+    },
+    {
       "id": "cpp:Profile.CommandsAndMultiSelection",
       "layer": "cpp-unit",
       "suite": "Profile",
@@ -6547,6 +6559,12 @@
       "layer": "cpp-unit",
       "suite": "RendererService",
       "name": "PrestartSpawnsWithoutDocument"
+    },
+    {
+      "id": "cpp:RendererService.RapidPointerAndWheelSendsAreNonBlockingAndCoalesceMoves",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "RapidPointerAndWheelSendsAreNonBlockingAndCoalesceMoves"
     },
     {
       "id": "cpp:RendererService.RendererSaysNoGestureStaysNo",
