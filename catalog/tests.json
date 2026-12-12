@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2367,
-  "catalog_sha256": "9c722adcbed5e77c5457a290038a3cd96a6165ad388041831604d2c0d1bbd279",
+  "total_tests": 2370,
+  "catalog_sha256": "579841b36426df24a11c0bc7b56f2b15a8af448f0ab1b2508105cd825f477ef5",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 45,
     "cpp-integration": 120,
-    "cpp-unit": 1171,
+    "cpp-unit": 1174,
     "csharp-unit": 616,
     "fuzz": 43,
     "gui-xvfb": 53,
@@ -3111,6 +3111,12 @@
       "name": "StoresAndReadsBackWithItsState"
     },
     {
+      "id": "cpp:FeedStoreTest.StreamingStoreAndLoadMatcherMatchNonStreamingAndHandleUnchanged",
+      "layer": "cpp-unit",
+      "suite": "FeedStoreTest",
+      "name": "StreamingStoreAndLoadMatcherMatchNonStreamingAndHandleUnchanged"
+    },
+    {
       "id": "cpp:FeedStoreTest.TurningOffDeletesTheFile",
       "layer": "cpp-unit",
       "suite": "FeedStoreTest",
@@ -5145,6 +5151,12 @@
       "name": "LinkTextMismatchFromTheSanitizerManifest"
     },
     {
+      "id": "cpp:PhishMemory.SharedPopularIsPackedAndEnginesAreDeduplicated",
+      "layer": "cpp-unit",
+      "suite": "PhishMemory",
+      "name": "SharedPopularIsPackedAndEnginesAreDeduplicated"
+    },
+    {
       "id": "cpp:PhishPsl.IsThePinnedList",
       "layer": "cpp-unit",
       "suite": "PhishPsl",
@@ -6145,6 +6157,12 @@
       "layer": "cpp-unit",
       "suite": "QueryWorker",
       "name": "DestructorCancelsRunningJob"
+    },
+    {
+      "id": "cpp:QueryWorker.IdleShrinkRunsAfterActivityAndQueriesKeepWorking",
+      "layer": "cpp-unit",
+      "suite": "QueryWorker",
+      "name": "IdleShrinkRunsAfterActivityAndQueriesKeepWorking"
     },
     {
       "id": "cpp:QueryWorker.PostsContinuation",

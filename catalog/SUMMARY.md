@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2367`
-- **Catalog SHA-256 (`catalog_sha256`):** `9c722adcbed5e77c5457a290038a3cd96a6165ad388041831604d2c0d1bbd279`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `1f890119a9c19e1980a85fb13ce77cc2d1b683865b841e6a152ba587145749a7`
+- **Total tests:** `2370`
+- **Catalog SHA-256 (`catalog_sha256`):** `579841b36426df24a11c0bc7b56f2b15a8af448f0ab1b2508105cd825f477ef5`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `323a6bb04dc3c252c359b915558178310353c8390f3f2472dc94940e05318a59`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 45 |
 | `cpp-integration` | 120 |
-| `cpp-unit` | 1171 |
+| `cpp-unit` | 1174 |
 | `csharp-unit` | 616 |
 | `fuzz` | 43 |
 | `gui-xvfb` | 53 |
@@ -141,7 +141,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `FeedSession` | 4 |
 | `cpp-unit` | `FeedSnapshot` | 4 |
 | `cpp-unit` | `FeedSources` | 2 |
-| `cpp-unit` | `FeedStoreTest` | 6 |
+| `cpp-unit` | `FeedStoreTest` | 7 |
 | `cpp-unit` | `FeedSweepTest` | 9 |
 | `cpp-unit` | `FetchCause` | 1 |
 | `cpp-unit` | `FetchMatrix` | 26 |
@@ -215,6 +215,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `PhishFixtures` | 2 |
 | `cpp-unit` | `PhishHistoryTest` | 1 |
 | `cpp-unit` | `PhishManifest` | 1 |
+| `cpp-unit` | `PhishMemory` | 1 |
 | `cpp-unit` | `PhishPsl` | 1 |
 | `cpp-unit` | `PhishQr` | 1 |
 | `cpp-unit` | `PhishScore` | 4 |
@@ -242,7 +243,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `QrLines` | 2 |
 | `cpp-unit` | `Queries` | 11 |
 | `cpp-unit` | `QueryWithDeadline` | 2 |
-| `cpp-unit` | `QueryWorker` | 6 |
+| `cpp-unit` | `QueryWorker` | 7 |
 | `cpp-unit` | `Quota` | 1 |
 | `cpp-unit` | `ReadRegularFile` | 3 |
 | `cpp-unit` | `ReaderBody` | 6 |
