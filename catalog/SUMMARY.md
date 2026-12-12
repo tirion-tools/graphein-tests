@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2380`
-- **Catalog SHA-256 (`catalog_sha256`):** `b1ed7930c23acd7be967a07dc3341ff8bed38dffc60065650f40988f9e172b5d`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `ca0052d4e9fe4e4cd961eb52da93d33c3d8cfb484cbcbe3b2f9bbda81682fb38`
+- **Total tests:** `2386`
+- **Catalog SHA-256 (`catalog_sha256`):** `749f301ac29d2c3cdf359472167cd989ceab57fb8109c30d932ff15486ad6705`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `ae8c3439b88ca3a3e4a30573dacb73170b881431e56eab461b85a113e6e8e13a`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 45 |
 | `cpp-integration` | 120 |
-| `cpp-unit` | 1184 |
+| `cpp-unit` | 1190 |
 | `csharp-unit` | 616 |
 | `fuzz` | 43 |
 | `gui-xvfb` | 53 |
@@ -222,10 +222,10 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `PhishWire` | 1 |
 | `cpp-unit` | `Pkce` | 2 |
 | `cpp-unit` | `PlatformSanitize` | 2 |
-| `cpp-unit` | `Pointer` | 2 |
+| `cpp-unit` | `Pointer` | 4 |
 | `cpp-unit` | `PopularDomains` | 3 |
 | `cpp-unit` | `PortalOpen` | 1 |
-| `cpp-unit` | `Prefs` | 9 |
+| `cpp-unit` | `Prefs` | 10 |
 | `cpp-unit` | `PrefsRoundTrip` | 1 |
 | `cpp-unit` | `PreviewE2E` | 10 |
 | `cpp-unit` | `PreviewHelperChoice` | 1 |
@@ -244,6 +244,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `Queries` | 11 |
 | `cpp-unit` | `QueryWithDeadline` | 2 |
 | `cpp-unit` | `QueryWorker` | 7 |
+| `cpp-unit` | `QueryWorkerTrace` | 1 |
 | `cpp-unit` | `Quota` | 1 |
 | `cpp-unit` | `ReadRegularFile` | 3 |
 | `cpp-unit` | `ReaderBody` | 6 |
@@ -325,6 +326,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `TxtBroker` | 12 |
 | `cpp-unit` | `TxtNamePolicy` | 3 |
 | `cpp-unit` | `TxtWire` | 4 |
+| `cpp-unit` | `UiTrace` | 2 |
 | `cpp-unit` | `Unsubscribe` | 5 |
 | `cpp-unit` | `UnsubscribePolicy` | 1 |
 | `cpp-unit` | `UnsubscribeSession` | 2 |

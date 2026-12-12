@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2380,
-  "catalog_sha256": "b1ed7930c23acd7be967a07dc3341ff8bed38dffc60065650f40988f9e172b5d",
+  "total_tests": 2386,
+  "catalog_sha256": "749f301ac29d2c3cdf359472167cd989ceab57fb8109c30d932ff15486ad6705",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 45,
     "cpp-integration": 120,
-    "cpp-unit": 1184,
+    "cpp-unit": 1190,
     "csharp-unit": 616,
     "fuzz": 43,
     "gui-xvfb": 53,
@@ -5241,10 +5241,22 @@
       "name": "ActivatesOnReleaseInsideOnly"
     },
     {
+      "id": "cpp:Pointer.FastScrollInterleavedTrickleDrainsRightClickToCompletion",
+      "layer": "cpp-unit",
+      "suite": "Pointer",
+      "name": "FastScrollInterleavedTrickleDrainsRightClickToCompletion"
+    },
+    {
       "id": "cpp:Pointer.PopupDoesNotHoverUnderlyingWindow",
       "layer": "cpp-unit",
       "suite": "Pointer",
       "name": "PopupDoesNotHoverUnderlyingWindow"
+    },
+    {
+      "id": "cpp:Pointer.RightClickReleasedInsideRequiresBalancedPressAndRelease",
+      "layer": "cpp-unit",
+      "suite": "Pointer",
+      "name": "RightClickReleasedInsideRequiresBalancedPressAndRelease"
     },
     {
       "id": "cpp:PopularDomains.MissingOrAlteredFileFailsClosed",
@@ -5299,6 +5311,12 @@
       "layer": "cpp-unit",
       "suite": "Prefs",
       "name": "AutoSelectFirstMessageRoundTrip"
+    },
+    {
+      "id": "cpp:Prefs.DebugProfilingRoundTrip",
+      "layer": "cpp-unit",
+      "suite": "Prefs",
+      "name": "DebugProfilingRoundTrip"
     },
     {
       "id": "cpp:Prefs.FocusedInboxOffByDefault",
@@ -6223,6 +6241,12 @@
       "layer": "cpp-unit",
       "suite": "QueryWorker",
       "name": "StartFailsOnMissingProfile"
+    },
+    {
+      "id": "cpp:QueryWorkerTrace.ReportsLaneAndDuration",
+      "layer": "cpp-unit",
+      "suite": "QueryWorkerTrace",
+      "name": "ReportsLaneAndDuration"
     },
     {
       "id": "cpp:Quota.LevelsTextAndDismissals",
@@ -8641,6 +8665,18 @@
       "layer": "cpp-unit",
       "suite": "TxtWire",
       "name": "ParsesRecordsAndJoinsStrings"
+    },
+    {
+      "id": "cpp:UiTrace.DisabledIsNoOpAndEnabledRecordsContentFreeStats",
+      "layer": "cpp-unit",
+      "suite": "UiTrace",
+      "name": "DisabledIsNoOpAndEnabledRecordsContentFreeStats"
+    },
+    {
+      "id": "cpp:UiTrace.RingBufferCapsAndRotatesLogFile",
+      "layer": "cpp-unit",
+      "suite": "UiTrace",
+      "name": "RingBufferCapsAndRotatesLogFile"
     },
     {
       "id": "cpp:Unsubscribe.BodyLinkFallbackHeuristics",
