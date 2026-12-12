@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2378,
-  "catalog_sha256": "364c19936ac8f5d53557fef8e4a1883b103e355d57030fa78b1019f0db1dcf11",
+  "total_tests": 2380,
+  "catalog_sha256": "b1ed7930c23acd7be967a07dc3341ff8bed38dffc60065650f40988f9e172b5d",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 45,
     "cpp-integration": 120,
-    "cpp-unit": 1182,
+    "cpp-unit": 1184,
     "csharp-unit": 616,
     "fuzz": 43,
     "gui-xvfb": 53,
@@ -5829,6 +5829,12 @@
       "name": "SearchResultsSelectionAndDelete"
     },
     {
+      "id": "cpp:Profile.SelectAllAsyncAndSettingsCachesOffloadFromUiThread",
+      "layer": "cpp-unit",
+      "suite": "Profile",
+      "name": "SelectAllAsyncAndSettingsCachesOffloadFromUiThread"
+    },
+    {
       "id": "cpp:Profile.SelectAllCoversUnpagedFolderAndUnifiedRows",
       "layer": "cpp-unit",
       "suite": "Profile",
@@ -8413,6 +8419,12 @@
       "layer": "cpp-unit",
       "suite": "ToolsFixture",
       "name": "UnsubscribeOffersAndMethods"
+    },
+    {
+      "id": "cpp:ToolsFixture.WorkerOffloadsExportFolderEmlAndTrashSubscription",
+      "layer": "cpp-unit",
+      "suite": "ToolsFixture",
+      "name": "WorkerOffloadsExportFolderEmlAndTrashSubscription"
     },
     {
       "id": "cpp:ToolsFixture.WorkerOffloadsOfferRulesAccountsFoldersAndSubscriptions",
