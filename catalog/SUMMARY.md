@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2386`
-- **Catalog SHA-256 (`catalog_sha256`):** `749f301ac29d2c3cdf359472167cd989ceab57fb8109c30d932ff15486ad6705`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `ae8c3439b88ca3a3e4a30573dacb73170b881431e56eab461b85a113e6e8e13a`
+- **Total tests:** `2388`
+- **Catalog SHA-256 (`catalog_sha256`):** `4be0afc7dd177debe67d6b6c743db900b74f31693d7016d88fc7f26c6f6f0a05`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `0573135bf5fa9cb3adb04d8880e6b923efb487c99ca5d14f7b83b914c942e98d`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 45 |
 | `cpp-integration` | 120 |
-| `cpp-unit` | 1190 |
+| `cpp-unit` | 1192 |
 | `csharp-unit` | 616 |
 | `fuzz` | 43 |
 | `gui-xvfb` | 53 |
@@ -184,7 +184,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ListView` | 1 |
 | `cpp-unit` | `LiteComposerTest` | 10 |
 | `cpp-unit` | `LiteContainer` | 1 |
-| `cpp-unit` | `LiteDocument` | 17 |
+| `cpp-unit` | `LiteDocument` | 19 |
 | `cpp-unit` | `LogPump` | 6 |
 | `cpp-unit` | `LookupSession` | 2 |
 | `cpp-unit` | `Loopback` | 11 |

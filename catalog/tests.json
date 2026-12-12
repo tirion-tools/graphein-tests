@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2386,
-  "catalog_sha256": "749f301ac29d2c3cdf359472167cd989ceab57fb8109c30d932ff15486ad6705",
+  "total_tests": 2388,
+  "catalog_sha256": "4be0afc7dd177debe67d6b6c743db900b74f31693d7016d88fc7f26c6f6f0a05",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 45,
     "cpp-integration": 120,
-    "cpp-unit": 1190,
+    "cpp-unit": 1192,
     "csharp-unit": 616,
     "fuzz": 43,
     "gui-xvfb": 53,
@@ -4287,6 +4287,12 @@
       "name": "DeferredRemoteImageInInlineBlockRecomputesIntrinsicSize"
     },
     {
+      "id": "cpp:LiteDocument.EmailLongUrlWrapsInsideFixedTableWithoutHorizontalOverflow",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "EmailLongUrlWrapsInsideFixedTableWithoutHorizontalOverflow"
+    },
+    {
       "id": "cpp:LiteDocument.FindWheelScrollZoomAndA11yJson",
       "layer": "cpp-unit",
       "suite": "LiteDocument",
@@ -4369,6 +4375,12 @@
       "layer": "cpp-unit",
       "suite": "LiteDocument",
       "name": "SuppliesAndRevokesPngResourcesAndBlocksExternalUrls"
+    },
+    {
+      "id": "cpp:LiteDocument.WordBreakAnywhereShrinksAutoWidthEmailTableAndReflowsWider",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "WordBreakAnywhereShrinksAutoWidthEmailTableAndReflowsWider"
     },
     {
       "id": "cpp:LiteRendererE2E.SandboxedBurstResourceSupplyAndViewportResizeNeverStalls",
