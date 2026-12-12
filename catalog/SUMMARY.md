@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2375`
-- **Catalog SHA-256 (`catalog_sha256`):** `85a21c99d1b1b55d2b8373fddce73a633e5f371f4c7a88e40aec4ab627894c53`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `c467fabe38a870cbe0ad3fad8b33731c1ca42bcb3f4844ae861060f279fd8e4f`
+- **Total tests:** `2377`
+- **Catalog SHA-256 (`catalog_sha256`):** `c1e77ab8a9236c9c95f8407a291abe0ec3aa6a9be7c8fe893abdfdf0c9c70dd6`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `2bc6887f9d03bee63617ab2ec7b81a1c8e902cc21f10a323b59d4eaa16477b11`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 45 |
 | `cpp-integration` | 120 |
-| `cpp-unit` | 1179 |
+| `cpp-unit` | 1181 |
 | `csharp-unit` | 616 |
 | `fuzz` | 43 |
 | `gui-xvfb` | 53 |
@@ -234,7 +234,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `PreviewValidator` | 4 |
 | `cpp-unit` | `ProcCheckReal` | 1 |
 | `cpp-unit` | `ProcTree` | 12 |
-| `cpp-unit` | `Profile` | 34 |
+| `cpp-unit` | `Profile` | 35 |
 | `cpp-unit` | `ProfileFolder` | 7 |
 | `cpp-unit` | `ProtectedAttachment` | 11 |
 | `cpp-unit` | `ProtectedReader` | 10 |
@@ -317,7 +317,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `TokenEndpoint` | 1 |
 | `cpp-unit` | `TokenManager` | 8 |
 | `cpp-unit` | `TokenResponse` | 6 |
-| `cpp-unit` | `ToolsFixture` | 14 |
+| `cpp-unit` | `ToolsFixture` | 15 |
 | `cpp-unit` | `TooltipState` | 4 |
 | `cpp-unit` | `TrackerHosts` | 3 |
 | `cpp-unit` | `Transport` | 8 |

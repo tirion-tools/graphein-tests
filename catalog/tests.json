@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2375,
-  "catalog_sha256": "85a21c99d1b1b55d2b8373fddce73a633e5f371f4c7a88e40aec4ab627894c53",
+  "total_tests": 2377,
+  "catalog_sha256": "c1e77ab8a9236c9c95f8407a291abe0ec3aa6a9be7c8fe893abdfdf0c9c70dd6",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 45,
     "cpp-integration": 120,
-    "cpp-unit": 1179,
+    "cpp-unit": 1181,
     "csharp-unit": 616,
     "fuzz": 43,
     "gui-xvfb": 53,
@@ -5835,6 +5835,12 @@
       "name": "ServerLimits"
     },
     {
+      "id": "cpp:Profile.SharedQueryWorkerOffloadsContactsFamilyCalendarAndNewMail",
+      "layer": "cpp-unit",
+      "suite": "Profile",
+      "name": "SharedQueryWorkerOffloadsContactsFamilyCalendarAndNewMail"
+    },
+    {
       "id": "cpp:Profile.SortGroupsFilterAndApplyToFolders",
       "layer": "cpp-unit",
       "suite": "Profile",
@@ -8401,6 +8407,12 @@
       "layer": "cpp-unit",
       "suite": "ToolsFixture",
       "name": "UnsubscribeOffersAndMethods"
+    },
+    {
+      "id": "cpp:ToolsFixture.WorkerOffloadsOfferRulesAccountsFoldersAndSubscriptions",
+      "layer": "cpp-unit",
+      "suite": "ToolsFixture",
+      "name": "WorkerOffloadsOfferRulesAccountsFoldersAndSubscriptions"
     },
     {
       "id": "cpp:TooltipState.HoverWinsOverKeyboardFocusAndCoverHidesTooltips",
