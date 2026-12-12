@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2370`
-- **Catalog SHA-256 (`catalog_sha256`):** `579841b36426df24a11c0bc7b56f2b15a8af448f0ab1b2508105cd825f477ef5`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `323a6bb04dc3c252c359b915558178310353c8390f3f2472dc94940e05318a59`
+- **Total tests:** `2372`
+- **Catalog SHA-256 (`catalog_sha256`):** `1d5f08960f93909ca5eb97d71c4f0a781864945441566c43617b2cb185bb9729`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `099c703af2160646cd8f1368ab0715d22cd3b8ec805847002910e39030f911b8`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 45 |
 | `cpp-integration` | 120 |
-| `cpp-unit` | 1174 |
+| `cpp-unit` | 1176 |
 | `csharp-unit` | 616 |
 | `fuzz` | 43 |
 | `gui-xvfb` | 53 |
@@ -165,7 +165,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `IndexerSupervisor` | 6 |
 | `cpp-unit` | `InputPurpose` | 1 |
 | `cpp-unit` | `InstallCheck` | 5 |
-| `cpp-unit` | `Io` | 2 |
+| `cpp-unit` | `Io` | 3 |
 | `cpp-unit` | `IpLiteral` | 1 |
 | `cpp-unit` | `Ispdb` | 4 |
 | `cpp-unit` | `JunkFolderTest` | 3 |
@@ -234,7 +234,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `PreviewValidator` | 4 |
 | `cpp-unit` | `ProcCheckReal` | 1 |
 | `cpp-unit` | `ProcTree` | 12 |
-| `cpp-unit` | `Profile` | 32 |
+| `cpp-unit` | `Profile` | 33 |
 | `cpp-unit` | `ProfileFolder` | 7 |
 | `cpp-unit` | `ProtectedAttachment` | 11 |
 | `cpp-unit` | `ProtectedReader` | 10 |
