@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2388,
-  "catalog_sha256": "4be0afc7dd177debe67d6b6c743db900b74f31693d7016d88fc7f26c6f6f0a05",
+  "total_tests": 2390,
+  "catalog_sha256": "f565b2f7b9e8763b6b4987cae657a8219079c6777ddf7923979ecafca36275c6",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 45,
     "cpp-integration": 120,
-    "cpp-unit": 1192,
+    "cpp-unit": 1194,
     "csharp-unit": 616,
     "fuzz": 43,
     "gui-xvfb": 53,
@@ -3051,6 +3051,12 @@
       "name": "AcceptsAWellFormedDomainList"
     },
     {
+      "id": "cpp:FeedSnapshot.MappedMatcherMatchesHeapAndUsesMinimalHeap",
+      "layer": "cpp-unit",
+      "suite": "FeedSnapshot",
+      "name": "MappedMatcherMatchesHeapAndUsesMinimalHeap"
+    },
+    {
       "id": "cpp:FeedSnapshot.RejectsEachCraftedViolation",
       "layer": "cpp-unit",
       "suite": "FeedSnapshot",
@@ -3097,6 +3103,12 @@
       "layer": "cpp-unit",
       "suite": "FeedStoreTest",
       "name": "ARejectedDownloadKeepsThePreviousFileByteIdentical"
+    },
+    {
+      "id": "cpp:FeedStoreTest.MappedMatcherUsesMinimalHeapAndSurvivesAtomicReplaceTouchAndRemove",
+      "layer": "cpp-unit",
+      "suite": "FeedStoreTest",
+      "name": "MappedMatcherUsesMinimalHeapAndSurvivesAtomicReplaceTouchAndRemove"
     },
     {
       "id": "cpp:FeedStoreTest.ReplacementIsAtomicAndTheSameBytesMoveOnlyTheRecord",

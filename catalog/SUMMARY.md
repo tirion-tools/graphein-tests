@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2388`
-- **Catalog SHA-256 (`catalog_sha256`):** `4be0afc7dd177debe67d6b6c743db900b74f31693d7016d88fc7f26c6f6f0a05`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `0573135bf5fa9cb3adb04d8880e6b923efb487c99ca5d14f7b83b914c942e98d`
+- **Total tests:** `2390`
+- **Catalog SHA-256 (`catalog_sha256`):** `f565b2f7b9e8763b6b4987cae657a8219079c6777ddf7923979ecafca36275c6`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `93d2e8617bd023ec4b0fe9c1de02c912002ef0bbec17b389e19e0830f9cf885b`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 45 |
 | `cpp-integration` | 120 |
-| `cpp-unit` | 1192 |
+| `cpp-unit` | 1194 |
 | `csharp-unit` | 616 |
 | `fuzz` | 43 |
 | `gui-xvfb` | 53 |
@@ -139,9 +139,9 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `FeedMatcher` | 6 |
 | `cpp-unit` | `FeedSchedule` | 4 |
 | `cpp-unit` | `FeedSession` | 4 |
-| `cpp-unit` | `FeedSnapshot` | 4 |
+| `cpp-unit` | `FeedSnapshot` | 5 |
 | `cpp-unit` | `FeedSources` | 2 |
-| `cpp-unit` | `FeedStoreTest` | 7 |
+| `cpp-unit` | `FeedStoreTest` | 8 |
 | `cpp-unit` | `FeedSweepTest` | 10 |
 | `cpp-unit` | `FetchCause` | 1 |
 | `cpp-unit` | `FetchMatrix` | 26 |
