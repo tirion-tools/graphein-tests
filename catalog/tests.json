@@ -1,17 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2390,
-  "catalog_sha256": "f565b2f7b9e8763b6b4987cae657a8219079c6777ddf7923979ecafca36275c6",
+  "total_tests": 1916,
+  "catalog_sha256": "1bf0b6ab2673fc1c52ba6457b2d1996e429597768d02a28b2c6b1474b4cd0612",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 45,
     "cpp-integration": 120,
     "cpp-unit": 1194,
-    "csharp-unit": 616,
-    "fuzz": 43,
+    "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
-    "rust-unit": 157
+    "rust-unit": 289
   },
   "tests": [
     {
@@ -9135,3702 +9134,6 @@
       "name": "WinPollWakesOnPipeAndWakeEvent"
     },
     {
-      "id": "csharp:AccountCommandTests.Remove_DiscardsDraftsAndOutbox_AndScrubsTheirBlobs",
-      "layer": "csharp-unit",
-      "suite": "AccountCommandTests",
-      "name": "Remove_DiscardsDraftsAndOutbox_AndScrubsTheirBlobs"
-    },
-    {
-      "id": "csharp:AccountCommandTests.Remove_SyncedAccount_LeavesNoTrace_AndQueuesIndexDeletes",
-      "layer": "csharp-unit",
-      "suite": "AccountCommandTests",
-      "name": "Remove_SyncedAccount_LeavesNoTrace_AndQueuesIndexDeletes"
-    },
-    {
-      "id": "csharp:AccountCommandTests.Remove_WhileARowIsSubmitting_IsRefused_AndChangesNothing",
-      "layer": "csharp-unit",
-      "suite": "AccountCommandTests",
-      "name": "Remove_WhileARowIsSubmitting_IsRefused_AndChangesNothing"
-    },
-    {
-      "id": "csharp:AccountCommandTests.SaveAndDeleteIdentity_RoundTripAndSoleIdentityProtection",
-      "layer": "csharp-unit",
-      "suite": "AccountCommandTests",
-      "name": "SaveAndDeleteIdentity_RoundTripAndSoleIdentityProtection"
-    },
-    {
-      "id": "csharp:AccountCommandTests.SmimeOp_MultiKeyPkcs12_ListsAliasesAndImportsChosen",
-      "layer": "csharp-unit",
-      "suite": "AccountCommandTests",
-      "name": "SmimeOp_MultiKeyPkcs12_ListsAliasesAndImportsChosen"
-    },
-    {
-      "id": "csharp:AccountCommandTests.Update_IdleSession_AnswersPromptly_AndTheSessionSyncsAgain",
-      "layer": "csharp-unit",
-      "suite": "AccountCommandTests",
-      "name": "Update_IdleSession_AnswersPromptly_AndTheSessionSyncsAgain"
-    },
-    {
-      "id": "csharp:AccountCommandTests.Update_RenamesAndReplacesServerSettings_IdempotentByUuid",
-      "layer": "csharp-unit",
-      "suite": "AccountCommandTests",
-      "name": "Update_RenamesAndReplacesServerSettings_IdempotentByUuid"
-    },
-    {
-      "id": "csharp:AccountCommandTests.Validator_RefusesBadAccountCommands",
-      "layer": "csharp-unit",
-      "suite": "AccountCommandTests",
-      "name": "Validator_RefusesBadAccountCommands"
-    },
-    {
-      "id": "csharp:AccountSetupTests.Cancel_WhileWaitingForSignIn_EndsTheTestCancelled",
-      "layer": "csharp-unit",
-      "suite": "AccountSetupTests",
-      "name": "Cancel_WhileWaitingForSignIn_EndsTheTestCancelled"
-    },
-    {
-      "id": "csharp:AccountSetupTests.CertificateMismatch_StopsBeforeSignIn_AndPassesWithTheUsersException",
-      "layer": "csharp-unit",
-      "suite": "AccountSetupTests",
-      "name": "CertificateMismatch_StopsBeforeSignIn_AndPassesWithTheUsersException"
-    },
-    {
-      "id": "csharp:AccountSetupTests.CreateAccount_SyncFromDays_SyncsOnlyMailDeliveredInThePeriod",
-      "layer": "csharp-unit",
-      "suite": "AccountSetupTests",
-      "name": "CreateAccount_SyncFromDays_SyncsOnlyMailDeliveredInThePeriod"
-    },
-    {
-      "id": "csharp:AccountSetupTests.ImapPasses_SmtpUnreachable_FailsAtCheckSending",
-      "layer": "csharp-unit",
-      "suite": "AccountSetupTests",
-      "name": "ImapPasses_SmtpUnreachable_FailsAtCheckSending"
-    },
-    {
-      "id": "csharp:AccountSetupTests.ServerEchoingThePassword_NeverGetsItIntoTheResult",
-      "layer": "csharp-unit",
-      "suite": "AccountSetupTests",
-      "name": "ServerEchoingThePassword_NeverGetsItIntoTheResult"
-    },
-    {
-      "id": "csharp:AccountSetupTests.TestAccount_Passes_EveryStage_AsksForSecretsOnlyAfterTheCertificate_AndWritesNothing",
-      "layer": "csharp-unit",
-      "suite": "AccountSetupTests",
-      "name": "TestAccount_Passes_EveryStage_AsksForSecretsOnlyAfterTheCertificate_AndWritesNothing"
-    },
-    {
-      "id": "csharp:AccountSetupTests.UnexpectedExceptionDuringSetupTest_ReturnsFailedResultInsteadOfCrashing",
-      "layer": "csharp-unit",
-      "suite": "AccountSetupTests",
-      "name": "UnexpectedExceptionDuringSetupTest_ReturnsFailedResultInsteadOfCrashing"
-    },
-    {
-      "id": "csharp:AccountSetupTests.UnreachableHost_FailsAtConnect",
-      "layer": "csharp-unit",
-      "suite": "AccountSetupTests",
-      "name": "UnreachableHost_FailsAtConnect"
-    },
-    {
-      "id": "csharp:AccountSetupTests.WrongPassword_FailsAtSignIn_WithTheServerText_AndNeverTheSecret",
-      "layer": "csharp-unit",
-      "suite": "AccountSetupTests",
-      "name": "WrongPassword_FailsAtSignIn_WithTheServerText_AndNeverTheSecret"
-    },
-    {
-      "id": "csharp:ApacheDkimCorpusTests.ApacheCorpus_LocalDkimBreakdown",
-      "layer": "csharp-unit",
-      "suite": "ApacheDkimCorpusTests",
-      "name": "ApacheCorpus_LocalDkimBreakdown"
-    },
-    {
-      "id": "csharp:AuthEnvelopedTests.IcvLength_FollowsRfc5084",
-      "layer": "csharp-unit",
-      "suite": "AuthEnvelopedTests",
-      "name": "IcvLength_FollowsRfc5084"
-    },
-    {
-      "id": "csharp:AuthEnvelopedTests.KnownAnswer_Decrypts",
-      "layer": "csharp-unit",
-      "suite": "AuthEnvelopedTests",
-      "name": "KnownAnswer_Decrypts"
-    },
-    {
-      "id": "csharp:AuthEnvelopedTests.Tampering_IsRefused_WithoutPlaintext",
-      "layer": "csharp-unit",
-      "suite": "AuthEnvelopedTests",
-      "name": "Tampering_IsRefused_WithoutPlaintext"
-    },
-    {
-      "id": "csharp:AuthRetryTestEnvTests.DueRetries_WithDnsBack_EndFinal_AndARefusedNameDefersNothingElse",
-      "layer": "csharp-unit",
-      "suite": "AuthRetryTestEnvTests",
-      "name": "DueRetries_WithDnsBack_EndFinal_AndARefusedNameDefersNothingElse"
-    },
-    {
-      "id": "csharp:AutocryptKeyTests.AutocryptKey_BecomesUnverified_ForTheHeaderAddressOnly_AndNewerHeadersReplaceIt",
-      "layer": "csharp-unit",
-      "suite": "AutocryptKeyTests",
-      "name": "AutocryptKey_BecomesUnverified_ForTheHeaderAddressOnly_AndNewerHeadersReplaceIt"
-    },
-    {
-      "id": "csharp:AutocryptKeyTests.ImportedCert_IsIndexedByItsUserIds_AndAnAutocryptKeyTheUserImportsBecomesImported",
-      "layer": "csharp-unit",
-      "suite": "AutocryptKeyTests",
-      "name": "ImportedCert_IsIndexedByItsUserIds_AndAnAutocryptKeyTheUserImportsBecomesImported"
-    },
-    {
-      "id": "csharp:AutocryptKeyTests.Migration0012_KeepsEveryCryptoRow_AsImported_WithItsHistoryStarted",
-      "layer": "csharp-unit",
-      "suite": "AutocryptKeyTests",
-      "name": "Migration0012_KeepsEveryCryptoRow_AsImported_WithItsHistoryStarted"
-    },
-    {
-      "id": "csharp:AutocryptKeyTests.Parse_FollowsLevel1_Attributes",
-      "layer": "csharp-unit",
-      "suite": "AutocryptKeyTests",
-      "name": "Parse_FollowsLevel1_Attributes"
-    },
-    {
-      "id": "csharp:AutocryptKeyTests.SmimeCertificate_IsIndexedByItsAddresses",
-      "layer": "csharp-unit",
-      "suite": "AutocryptKeyTests",
-      "name": "SmimeCertificate_IsIndexedByItsAddresses"
-    },
-    {
-      "id": "csharp:AutocryptKeyTests.Take_OnlyFromDmarcPassingMail_ForTheOneFromAddress",
-      "layer": "csharp-unit",
-      "suite": "AutocryptKeyTests",
-      "name": "Take_OnlyFromDmarcPassingMail_ForTheOneFromAddress"
-    },
-    {
-      "id": "csharp:AutocryptKeyTests.Trust_IdentityKeys_AndDelete_KeepTheHistory",
-      "layer": "csharp-unit",
-      "suite": "AutocryptKeyTests",
-      "name": "Trust_IdentityKeys_AndDelete_KeepTheHistory"
-    },
-    {
-      "id": "csharp:BackupTests.Backup_KeepsTheBodyOfAMessageDeletedWhileItRuns_ThenScrubsIt",
-      "layer": "csharp-unit",
-      "suite": "BackupTests",
-      "name": "Backup_KeepsTheBodyOfAMessageDeletedWhileItRuns_ThenScrubsIt"
-    },
-    {
-      "id": "csharp:BackupTests.Backup_ThenRestoreIntoAnEmptyProfile_RoundTripsMessagesDraftsAndOutbox",
-      "layer": "csharp-unit",
-      "suite": "BackupTests",
-      "name": "Backup_ThenRestoreIntoAnEmptyProfile_RoundTripsMessagesDraftsAndOutbox"
-    },
-    {
-      "id": "csharp:BackupTests.Backup_WithABodyFileAlreadyMissing_IsIncomplete",
-      "layer": "csharp-unit",
-      "suite": "BackupTests",
-      "name": "Backup_WithABodyFileAlreadyMissing_IsIncomplete"
-    },
-    {
-      "id": "csharp:BackupTests.RecoveryMode_ExportsLocalFoldersDraftsAndOutbox_AndBacksUp",
-      "layer": "csharp-unit",
-      "suite": "BackupTests",
-      "name": "RecoveryMode_ExportsLocalFoldersDraftsAndOutbox_AndBacksUp"
-    },
-    {
-      "id": "csharp:BackupTests.Restore_AcceptsABlobLargerThanTheOldLimit_AndAnyArchiveSize",
-      "layer": "csharp-unit",
-      "suite": "BackupTests",
-      "name": "Restore_AcceptsABlobLargerThanTheOldLimit_AndAnyArchiveSize"
-    },
-    {
-      "id": "csharp:BackupTests.Restore_RefusesAForeignSchema_AndInstallsAnchorsAndVerifiedKeysOnlyAsTheUserDecides",
-      "layer": "csharp-unit",
-      "suite": "BackupTests",
-      "name": "Restore_RefusesAForeignSchema_AndInstallsAnchorsAndVerifiedKeysOnlyAsTheUserDecides"
-    },
-    {
-      "id": "csharp:BackupTests.Restore_RefusesANewerSchema_AndDamage_WithoutChangingTheProfile",
-      "layer": "csharp-unit",
-      "suite": "BackupTests",
-      "name": "Restore_RefusesANewerSchema_AndDamage_WithoutChangingTheProfile"
-    },
-    {
-      "id": "csharp:BackupTests.Restore_RefusesReviewItemsTheDesktopWouldReject_AndKeepsServing",
-      "layer": "csharp-unit",
-      "suite": "BackupTests",
-      "name": "Restore_RefusesReviewItemsTheDesktopWouldReject_AndKeepsServing"
-    },
-    {
-      "id": "csharp:BackupTests.Restore_StagesBlobsInTmpUntilInstall_AndCleansOnCancelOrStartup",
-      "layer": "csharp-unit",
-      "suite": "BackupTests",
-      "name": "Restore_StagesBlobsInTmpUntilInstall_AndCleansOnCancelOrStartup"
-    },
-    {
-      "id": "csharp:BodySelectionTests.AlternativeHtmlParts_TheFirstIsScanned",
-      "layer": "csharp-unit",
-      "suite": "BodySelectionTests",
-      "name": "AlternativeHtmlParts_TheFirstIsScanned"
-    },
-    {
-      "id": "csharp:BodySelectionTests.AlternativePlainAndHtml_TheHtmlIsTheVisibleText",
-      "layer": "csharp-unit",
-      "suite": "BodySelectionTests",
-      "name": "AlternativePlainAndHtml_TheHtmlIsTheVisibleText"
-    },
-    {
-      "id": "csharp:BodySelectionTests.AttachedTextPlain_IsNotBodyText",
-      "layer": "csharp-unit",
-      "suite": "BodySelectionTests",
-      "name": "AttachedTextPlain_IsNotBodyText"
-    },
-    {
-      "id": "csharp:BodySelectionTests.EngineSelection_EqualsTheReaderRule",
-      "layer": "csharp-unit",
-      "suite": "BodySelectionTests",
-      "name": "EngineSelection_EqualsTheReaderRule"
-    },
-    {
-      "id": "csharp:BodySelectionTests.MixedPlainParts_AllAreScanned",
-      "layer": "csharp-unit",
-      "suite": "BodySelectionTests",
-      "name": "MixedPlainParts_AllAreScanned"
-    },
-    {
-      "id": "csharp:CalendarTests.CalDavClient_DiscoverQuerySyncPutDeleteAndXxeRefusal",
-      "layer": "csharp-unit",
-      "suite": "CalendarTests",
-      "name": "CalDavClient_DiscoverQuerySyncPutDeleteAndXxeRefusal"
-    },
-    {
-      "id": "csharp:CalendarTests.CalendarStore_CrudAndDueAlarms",
-      "layer": "csharp-unit",
-      "suite": "CalendarTests",
-      "name": "CalendarStore_CrudAndDueAlarms"
-    },
-    {
-      "id": "csharp:CalendarTests.ICalendar_ParseSerializeRRuleExDateAndItipReply",
-      "layer": "csharp-unit",
-      "suite": "CalendarTests",
-      "name": "ICalendar_ParseSerializeRRuleExDateAndItipReply"
-    },
-    {
-      "id": "csharp:CapsTestEnvTests.ComposerOpenProbe_On465_ReadsSize300000000_AndTheLimitIs268MB",
-      "layer": "csharp-unit",
-      "suite": "CapsTestEnvTests",
-      "name": "ComposerOpenProbe_On465_ReadsSize300000000_AndTheLimitIs268MB"
-    },
-    {
-      "id": "csharp:CapsTestEnvTests.ComposerOpenProbe_On587_ReadsSize10240000OverStartTls_WithoutSigningIn",
-      "layer": "csharp-unit",
-      "suite": "CapsTestEnvTests",
-      "name": "ComposerOpenProbe_On587_ReadsSize10240000OverStartTls_WithoutSigningIn"
-    },
-    {
-      "id": "csharp:CapsTestEnvTests.Send_RecordsThePostAuthEhlo_AndImapCapabilities_RefreshedOnEachConnection",
-      "layer": "csharp-unit",
-      "suite": "CapsTestEnvTests",
-      "name": "Send_RecordsThePostAuthEhlo_AndImapCapabilities_RefreshedOnEachConnection"
-    },
-    {
-      "id": "csharp:CapsTests.Bound_KeepsPrintableAsciiOnly_AndCapsLinesAndBytes",
-      "layer": "csharp-unit",
-      "suite": "CapsTests",
-      "name": "Bound_KeepsPrintableAsciiOnly_AndCapsLinesAndBytes"
-    },
-    {
-      "id": "csharp:CapsTests.Ehlo_IsRecordedPerAccount_WithSizeAndLimits_AndRefreshedOnTheNextConnection",
-      "layer": "csharp-unit",
-      "suite": "CapsTests",
-      "name": "Ehlo_IsRecordedPerAccount_WithSizeAndLimits_AndRefreshedOnTheNextConnection"
-    },
-    {
-      "id": "csharp:CapsTests.MessageLimit_IsSizeCappedAt268MB_AndNoSizeIsNoBlockUpToIt",
-      "layer": "csharp-unit",
-      "suite": "CapsTests",
-      "name": "MessageLimit_IsSizeCappedAt268MB_AndNoSizeIsNoBlockUpToIt"
-    },
-    {
-      "id": "csharp:CapsTests.Probe_OnAPlaintextAccount_RecordsNothing_AndAsksForNoCredential",
-      "layer": "csharp-unit",
-      "suite": "CapsTests",
-      "name": "Probe_OnAPlaintextAccount_RecordsNothing_AndAsksForNoCredential"
-    },
-    {
-      "id": "csharp:CapsTests.QueueSend_OverTheServersSize_IsRefusedWithThatLimit",
-      "layer": "csharp-unit",
-      "suite": "CapsTests",
-      "name": "QueueSend_OverTheServersSize_IsRefusedWithThatLimit"
-    },
-    {
-      "id": "csharp:CapsTests.Quota_IsReadOnConnect_AndStoredForAccountStatus",
-      "layer": "csharp-unit",
-      "suite": "CapsTests",
-      "name": "Quota_IsReadOnConnect_AndStoredForAccountStatus"
-    },
-    {
-      "id": "csharp:CapsTests.RcptMax_ALaterTransactionFailing_IsRetriedForItsRecipientsOnly",
-      "layer": "csharp-unit",
-      "suite": "CapsTests",
-      "name": "RcptMax_ALaterTransactionFailing_IsRetriedForItsRecipientsOnly"
-    },
-    {
-      "id": "csharp:CapsTests.RcptMax_SplitsIntoSeveralTransactions_OfTheSameBytes_WithOneSentCopy",
-      "layer": "csharp-unit",
-      "suite": "CapsTests",
-      "name": "RcptMax_SplitsIntoSeveralTransactions_OfTheSameBytes_WithOneSentCopy"
-    },
-    {
-      "id": "csharp:CapsTests.Restart_InsideASplitTransaction_MakesOnlyItsRecipientsAmbiguous",
-      "layer": "csharp-unit",
-      "suite": "CapsTests",
-      "name": "Restart_InsideASplitTransaction_MakesOnlyItsRecipientsAmbiguous"
-    },
-    {
-      "id": "csharp:CapsTests.SentCopy_OverTheSentFoldersAppendLimit_IsKeptInLocalFolders",
-      "layer": "csharp-unit",
-      "suite": "CapsTests",
-      "name": "SentCopy_OverTheSentFoldersAppendLimit_IsKeptInLocalFolders"
-    },
-    {
-      "id": "csharp:CapsTests.SentCopy_RefusedWithOverQuota_RereadsTheQuotaAtOnce",
-      "layer": "csharp-unit",
-      "suite": "CapsTests",
-      "name": "SentCopy_RefusedWithOverQuota_RereadsTheQuotaAtOnce"
-    },
-    {
-      "id": "csharp:CapsTests.SentCopy_UnderTheAppendLimit_IsAppendedAsBefore",
-      "layer": "csharp-unit",
-      "suite": "CapsTests",
-      "name": "SentCopy_UnderTheAppendLimit_IsAppendedAsBefore"
-    },
-    {
-      "id": "csharp:CertExceptionTestEnvTests.DismissedDecision_UserSyncAsksAgain_EveryTime",
-      "layer": "csharp-unit",
-      "suite": "CertExceptionTestEnvTests",
-      "name": "DismissedDecision_UserSyncAsksAgain_EveryTime"
-    },
-    {
-      "id": "csharp:CertExceptionTestEnvTests.Exception_ForThisHostPortAndLeaf_SyncsAndSends",
-      "layer": "csharp-unit",
-      "suite": "CertExceptionTestEnvTests",
-      "name": "Exception_ForThisHostPortAndLeaf_SyncsAndSends"
-    },
-    {
-      "id": "csharp:CertExceptionTestEnvTests.Exception_ThatDoesNotMatch_IsRefusedBeforeAnySecret",
-      "layer": "csharp-unit",
-      "suite": "CertExceptionTestEnvTests",
-      "name": "Exception_ThatDoesNotMatch_IsRefusedBeforeAnySecret"
-    },
-    {
-      "id": "csharp:CertExceptionTestEnvTests.NoException_PausesAtTheCertificate_AndReleasesNoSecret",
-      "layer": "csharp-unit",
-      "suite": "CertExceptionTestEnvTests",
-      "name": "NoException_PausesAtTheCertificate_AndReleasesNoSecret"
-    },
-    {
-      "id": "csharp:CertExceptionTestEnvTests.Update_IdleTlsSession_AnswersPromptly_AndSyncsAgain",
-      "layer": "csharp-unit",
-      "suite": "CertExceptionTestEnvTests",
-      "name": "Update_IdleTlsSession_AnswersPromptly_AndSyncsAgain"
-    },
-    {
-      "id": "csharp:ChromeStringTests.Line_ClipsToBytesOnWholeCodePoints",
-      "layer": "csharp-unit",
-      "suite": "ChromeStringTests",
-      "name": "Line_ClipsToBytesOnWholeCodePoints"
-    },
-    {
-      "id": "csharp:ChromeStringTests.Line_RemovesControls",
-      "layer": "csharp-unit",
-      "suite": "ChromeStringTests",
-      "name": "Line_RemovesControls"
-    },
-    {
-      "id": "csharp:ChromeStringTests.WholeAddress_IsKeptOrDropped_NeverCut",
-      "layer": "csharp-unit",
-      "suite": "ChromeStringTests",
-      "name": "WholeAddress_IsKeptOrDropped_NeverCut"
-    },
-    {
-      "id": "csharp:ConformanceTests.MimeCorpus_AllSpecimensMatchExpectedOutcomes",
-      "layer": "csharp-unit",
-      "suite": "ConformanceTests",
-      "name": "MimeCorpus_AllSpecimensMatchExpectedOutcomes"
-    },
-    {
-      "id": "csharp:ConformanceTests.ThreadingCorpus_AllCasesMatchExpectedGroups",
-      "layer": "csharp-unit",
-      "suite": "ConformanceTests",
-      "name": "ThreadingCorpus_AllCasesMatchExpectedGroups"
-    },
-    {
-      "id": "csharp:ContactStoreTests.Delete_CascadesAddresses_AndFreesThePhotoBlob",
-      "layer": "csharp-unit",
-      "suite": "ContactStoreTests",
-      "name": "Delete_CascadesAddresses_AndFreesThePhotoBlob"
-    },
-    {
-      "id": "csharp:ContactStoreTests.Photo_IsStoredAsDurableRgba_WithAlphaForced_AndReplacementFreesTheOldBlob",
-      "layer": "csharp-unit",
-      "suite": "ContactStoreTests",
-      "name": "Photo_IsStoredAsDurableRgba_WithAlphaForced_AndReplacementFreesTheOldBlob"
-    },
-    {
-      "id": "csharp:ContactStoreTests.Photo_OfTheWrongLengthOrUnsealed_IsRefused",
-      "layer": "csharp-unit",
-      "suite": "ContactStoreTests",
-      "name": "Photo_OfTheWrongLengthOrUnsealed_IsRefused"
-    },
-    {
-      "id": "csharp:ContactStoreTests.Upsert_ReplacesAddresses_KeepsCreatedAt_AndReplayIsDuplicate",
-      "layer": "csharp-unit",
-      "suite": "ContactStoreTests",
-      "name": "Upsert_ReplacesAddresses_KeepsCreatedAt_AndReplayIsDuplicate"
-    },
-    {
-      "id": "csharp:ContactStoreTests.Upsert_StoresFamilyPayeeFlagsAndSafePhone",
-      "layer": "csharp-unit",
-      "suite": "ContactStoreTests",
-      "name": "Upsert_StoresFamilyPayeeFlagsAndSafePhone"
-    },
-    {
-      "id": "csharp:ContactStoreTests.Upsert_WithAnInvalidAddress_ChangesNothing",
-      "layer": "csharp-unit",
-      "suite": "ContactStoreTests",
-      "name": "Upsert_WithAnInvalidAddress_ChangesNothing"
-    },
-    {
-      "id": "csharp:ConversationTests.AddressFields_KeepAddressesMimeKitRefuses",
-      "layer": "csharp-unit",
-      "suite": "ConversationTests",
-      "name": "AddressFields_KeepAddressesMimeKitRefuses"
-    },
-    {
-      "id": "csharp:ConversationTests.Backfill_ThreadsMessagesStoredBefore0006",
-      "layer": "csharp-unit",
-      "suite": "ConversationTests",
-      "name": "Backfill_ThreadsMessagesStoredBefore0006"
-    },
-    {
-      "id": "csharp:ConversationTests.Conversation_IsStableAcrossFolders",
-      "layer": "csharp-unit",
-      "suite": "ConversationTests",
-      "name": "Conversation_IsStableAcrossFolders"
-    },
-    {
-      "id": "csharp:ConversationTests.Counters_FollowFlags_AndAnExpungeEmptiesAndDeletesTheConversation",
-      "layer": "csharp-unit",
-      "suite": "ConversationTests",
-      "name": "Counters_FollowFlags_AndAnExpungeEmptiesAndDeletesTheConversation"
-    },
-    {
-      "id": "csharp:ConversationTests.GmailThreadId_Wins_OverHeaders",
-      "layer": "csharp-unit",
-      "suite": "ConversationTests",
-      "name": "GmailThreadId_Wins_OverHeaders"
-    },
-    {
-      "id": "csharp:ConversationTests.Grouping_IsTheSame_InEveryArrivalOrder",
-      "layer": "csharp-unit",
-      "suite": "ConversationTests",
-      "name": "Grouping_IsTheSame_InEveryArrivalOrder"
-    },
-    {
-      "id": "csharp:ConversationTests.LabelOperations_ChangeTheLabelView_AndJournalAgainstAllMail",
-      "layer": "csharp-unit",
-      "suite": "ConversationTests",
-      "name": "LabelOperations_ChangeTheLabelView_AndJournalAgainstAllMail"
-    },
-    {
-      "id": "csharp:ConversationTests.Migration0006_KeepsJournalRows_AndAcceptsLabelKinds",
-      "layer": "csharp-unit",
-      "suite": "ConversationTests",
-      "name": "Migration0006_KeepsJournalRows_AndAcceptsLabelKinds"
-    },
-    {
-      "id": "csharp:ConversationTests.NonParticipantCannotMergeUnrelatedConversations_AndCollidingMessageIdFromOtherSenderIsIsolated",
-      "layer": "csharp-unit",
-      "suite": "ConversationTests",
-      "name": "NonParticipantCannotMergeUnrelatedConversations_AndCollidingMessageIdFromOtherSenderIsIsolated"
-    },
-    {
-      "id": "csharp:ConversationTests.ParentArrivingLater_MergesItsReplies_IntoTheOldestConversation",
-      "layer": "csharp-unit",
-      "suite": "ConversationTests",
-      "name": "ParentArrivingLater_MergesItsReplies_IntoTheOldestConversation"
-    },
-    {
-      "id": "csharp:ConversationTests.RepeatedSameSenderNotificationsWithoutReplyPrefix_StaySeparateConversations",
-      "layer": "csharp-unit",
-      "suite": "ConversationTests",
-      "name": "RepeatedSameSenderNotificationsWithoutReplyPrefix_StaySeparateConversations"
-    },
-    {
-      "id": "csharp:ConversationTests.SubjectNormalization",
-      "layer": "csharp-unit",
-      "suite": "ConversationTests",
-      "name": "SubjectNormalization"
-    },
-    {
-      "id": "csharp:ConversationTests.SyncedMessages_GetAddressRows",
-      "layer": "csharp-unit",
-      "suite": "ConversationTests",
-      "name": "SyncedMessages_GetAddressRows"
-    },
-    {
-      "id": "csharp:CopyAndFolderMoveTestEnvTests.Enron_CopyAndFolderMove_LocalFirst_ThenReplayed",
-      "layer": "csharp-unit",
-      "suite": "CopyAndFolderMoveTestEnvTests",
-      "name": "Enron_CopyAndFolderMove_LocalFirst_ThenReplayed"
-    },
-    {
-      "id": "csharp:CopyAndFolderMoveTestEnvTests.Enron_KillAfterCopyAndAfterRename_TheRestartedEngineFinishesWithoutDuplicates",
-      "layer": "csharp-unit",
-      "suite": "CopyAndFolderMoveTestEnvTests",
-      "name": "Enron_KillAfterCopyAndAfterRename_TheRestartedEngineFinishesWithoutDuplicates"
-    },
-    {
-      "id": "csharp:CopyAndFolderMoveTestEnvTests.GmailStandIn_AddAndRemoveLabel_LocalFirst_ThenReplayedAsXGmLabels",
-      "layer": "csharp-unit",
-      "suite": "CopyAndFolderMoveTestEnvTests",
-      "name": "GmailStandIn_AddAndRemoveLabel_LocalFirst_ThenReplayedAsXGmLabels"
-    },
-    {
-      "id": "csharp:CopyAndFolderMoveTestEnvTests.GmailStandIn_CopyIsALabel_AndLabelsMoveUnderUserLabels",
-      "layer": "csharp-unit",
-      "suite": "CopyAndFolderMoveTestEnvTests",
-      "name": "GmailStandIn_CopyIsALabel_AndLabelsMoveUnderUserLabels"
-    },
-    {
-      "id": "csharp:CrashLogTests.Describe_NamesTypesAndFrames_NeverMessagesOrData",
-      "layer": "csharp-unit",
-      "suite": "CrashLogTests",
-      "name": "Describe_NamesTypesAndFrames_NeverMessagesOrData"
-    },
-    {
-      "id": "csharp:CrashLogTests.NoAsyncVoidMethod_InTheEngineOrItsLibraries",
-      "layer": "csharp-unit",
-      "suite": "CrashLogTests",
-      "name": "NoAsyncVoidMethod_InTheEngineOrItsLibraries"
-    },
-    {
-      "id": "csharp:CrashLogTests.UnhandledException_InTheEngine_ReachesStderrAsTypesFramesAndAnErrorId",
-      "layer": "csharp-unit",
-      "suite": "CrashLogTests",
-      "name": "UnhandledException_InTheEngine_ReachesStderrAsTypesFramesAndAnErrorId"
-    },
-    {
-      "id": "csharp:CryptoBoundarySerial.ALibraryCall_OutsideAnOperation_FailsFast",
-      "layer": "csharp-unit",
-      "suite": "CryptoBoundarySerial",
-      "name": "ALibraryCall_OutsideAnOperation_FailsFast"
-    },
-    {
-      "id": "csharp:CryptoBoundarySerial.Allocation_IsCheckedInsideCallbacks",
-      "layer": "csharp-unit",
-      "suite": "CryptoBoundarySerial",
-      "name": "Allocation_IsCheckedInsideCallbacks"
-    },
-    {
-      "id": "csharp:CryptoBoundarySerial.Allocation_OverTheLimit_EndsTheOperation",
-      "layer": "csharp-unit",
-      "suite": "CryptoBoundarySerial",
-      "name": "Allocation_OverTheLimit_EndsTheOperation"
-    },
-    {
-      "id": "csharp:CryptoBoundarySerial.AnEmptyOperation_CostsAThreadStart",
-      "layer": "csharp-unit",
-      "suite": "CryptoBoundarySerial",
-      "name": "AnEmptyOperation_CostsAThreadStart"
-    },
-    {
-      "id": "csharp:CryptoBoundarySerial.Deadline_AbandonsTheOperation_AndAnswersInTime",
-      "layer": "csharp-unit",
-      "suite": "CryptoBoundarySerial",
-      "name": "Deadline_AbandonsTheOperation_AndAnswersInTime"
-    },
-    {
-      "id": "csharp:CryptoBoundarySerial.LibraryThrow_IsContained_WithItsType",
-      "layer": "csharp-unit",
-      "suite": "CryptoBoundarySerial",
-      "name": "LibraryThrow_IsContained_WithItsType"
-    },
-    {
-      "id": "csharp:CryptoBoundarySerial.OurCallback_Exception_PassesEvenIfTheLibrarySwallowsIt",
-      "layer": "csharp-unit",
-      "suite": "CryptoBoundarySerial",
-      "name": "OurCallback_Exception_PassesEvenIfTheLibrarySwallowsIt"
-    },
-    {
-      "id": "csharp:CryptoBoundarySerial.OurCallback_Exception_PassesEvenIfTheLibraryWrapsIt",
-      "layer": "csharp-unit",
-      "suite": "CryptoBoundarySerial",
-      "name": "OurCallback_Exception_PassesEvenIfTheLibraryWrapsIt"
-    },
-    {
-      "id": "csharp:CryptoBoundarySerial.OurOwnException_OutsideALibraryCall_IsRethrown",
-      "layer": "csharp-unit",
-      "suite": "CryptoBoundarySerial",
-      "name": "OurOwnException_OutsideALibraryCall_IsRethrown"
-    },
-    {
-      "id": "csharp:CryptoBoundarySerial.Section_MapsLocally_AndTheOperationContinues",
-      "layer": "csharp-unit",
-      "suite": "CryptoBoundarySerial",
-      "name": "Section_MapsLocally_AndTheOperationContinues"
-    },
-    {
-      "id": "csharp:CryptoBoundarySerial.TooManyAbandoned_RefusesNewOperations_UntilTheyFinish",
-      "layer": "csharp-unit",
-      "suite": "CryptoBoundarySerial",
-      "name": "TooManyAbandoned_RefusesNewOperations_UntilTheyFinish"
-    },
-    {
-      "id": "csharp:CryptoBoundarySerial.Try_MapsLocally_AndTheOperationContinues",
-      "layer": "csharp-unit",
-      "suite": "CryptoBoundarySerial",
-      "name": "Try_MapsLocally_AndTheOperationContinues"
-    },
-    {
-      "id": "csharp:DeletedDataTests.DeletedCanaries_LeaveNoTrace_InDbWalShmOrJournal",
-      "layer": "csharp-unit",
-      "suite": "DeletedDataTests",
-      "name": "DeletedCanaries_LeaveNoTrace_InDbWalShmOrJournal"
-    },
-    {
-      "id": "csharp:DeletedDataTests.DeletedMessages_LeaveNoTrace_InBlobsOrDatabase",
-      "layer": "csharp-unit",
-      "suite": "DeletedDataTests",
-      "name": "DeletedMessages_LeaveNoTrace_InBlobsOrDatabase"
-    },
-    {
-      "id": "csharp:DeletedDataTests.Engine_RunsAnOwedFullScrub_AfterStart",
-      "layer": "csharp-unit",
-      "suite": "DeletedDataTests",
-      "name": "Engine_RunsAnOwedFullScrub_AfterStart"
-    },
-    {
-      "id": "csharp:DeletedDataTests.FullScrub_ClearsAProfileWrittenBeforeIt_ChunkByChunk",
-      "layer": "csharp-unit",
-      "suite": "DeletedDataTests",
-      "name": "FullScrub_ClearsAProfileWrittenBeforeIt_ChunkByChunk"
-    },
-    {
-      "id": "csharp:DeletedDataTests.NegativeControl_WithoutPageScrub_RebalancedPagesKeepDeletedRows",
-      "layer": "csharp-unit",
-      "suite": "DeletedDataTests",
-      "name": "NegativeControl_WithoutPageScrub_RebalancedPagesKeepDeletedRows"
-    },
-    {
-      "id": "csharp:DeletedDataTests.NegativeControl_WithoutSecureDelete_CanariesSurvive",
-      "layer": "csharp-unit",
-      "suite": "DeletedDataTests",
-      "name": "NegativeControl_WithoutSecureDelete_CanariesSurvive"
-    },
-    {
-      "id": "csharp:DeletedDataTests.RebalancedPages_KeepNoDeletedRow_AfterScrubDeleted",
-      "layer": "csharp-unit",
-      "suite": "DeletedDataTests",
-      "name": "RebalancedPages_KeepNoDeletedRow_AfterScrubDeleted"
-    },
-    {
-      "id": "csharp:DeletedDataTests.SyncExpunge_LeavesNoTrace_InBlobsOrDatabase",
-      "layer": "csharp-unit",
-      "suite": "DeletedDataTests",
-      "name": "SyncExpunge_LeavesNoTrace_InBlobsOrDatabase"
-    },
-    {
-      "id": "csharp:DeliveryTimeSignalsTests.EspReceiptSyncedAMonthLate_IsVerifiedAtItsDeliveryTime",
-      "layer": "csharp-unit",
-      "suite": "DeliveryTimeSignalsTests",
-      "name": "EspReceiptSyncedAMonthLate_IsVerifiedAtItsDeliveryTime"
-    },
-    {
-      "id": "csharp:DeliveryTimeSignalsTests.JudgedNow_ItWasTheFalseFailure",
-      "layer": "csharp-unit",
-      "suite": "DeliveryTimeSignalsTests",
-      "name": "JudgedNow_ItWasTheFalseFailure"
-    },
-    {
-      "id": "csharp:DeliveryTimeSignalsTests.RefusedOrTemporaryLookups_AreTemporaryNeverFailed",
-      "layer": "csharp-unit",
-      "suite": "DeliveryTimeSignalsTests",
-      "name": "RefusedOrTemporaryLookups_AreTemporaryNeverFailed"
-    },
-    {
-      "id": "csharp:DesktopFailureTests.OutboxDesktop_RefusedConnect_FailsWaitStateAtOnce_AndTheFixtureDisposes",
-      "layer": "csharp-unit",
-      "suite": "DesktopFailureTests",
-      "name": "OutboxDesktop_RefusedConnect_FailsWaitStateAtOnce_AndTheFixtureDisposes"
-    },
-    {
-      "id": "csharp:DesktopFailureTests.SyncDesktop_RefusedConnect_FailsTheWaitAtOnce_AndTheFixtureDisposes",
-      "layer": "csharp-unit",
-      "suite": "DesktopFailureTests",
-      "name": "SyncDesktop_RefusedConnect_FailsTheWaitAtOnce_AndTheFixtureDisposes"
-    },
-    {
-      "id": "csharp:FamilyHelperStoreTests.HelperLifecycle_RequiresConfirmation_RespectsRemovalDelay_AndRateLimits",
-      "layer": "csharp-unit",
-      "suite": "FamilyHelperStoreTests",
-      "name": "HelperLifecycle_RequiresConfirmation_RespectsRemovalDelay_AndRateLimits"
-    },
-    {
-      "id": "csharp:FirstSyncAuthTestEnvTests.FirstSync_PastTheOldWindowAndBudget_NeverFails_AndTheNextSyncVerifiesEverything",
-      "layer": "csharp-unit",
-      "suite": "FirstSyncAuthTestEnvTests",
-      "name": "FirstSync_PastTheOldWindowAndBudget_NeverFails_AndTheNextSyncVerifiesEverything"
-    },
-    {
-      "id": "csharp:FolderOperationsTestEnvTests.Enron_KillBetweenStoreAndExpunge_TheRestartedEngineFinishesTheEmpty",
-      "layer": "csharp-unit",
-      "suite": "FolderOperationsTestEnvTests",
-      "name": "Enron_KillBetweenStoreAndExpunge_TheRestartedEngineFinishesTheEmpty"
-    },
-    {
-      "id": "csharp:FolderOperationsTestEnvTests.Enron_RenameDeleteMarkAllReadAndEmptyTrash_LocalFirst_ThenReplayed",
-      "layer": "csharp-unit",
-      "suite": "FolderOperationsTestEnvTests",
-      "name": "Enron_RenameDeleteMarkAllReadAndEmptyTrash_LocalFirst_ThenReplayed"
-    },
-    {
-      "id": "csharp:FolderOperationsTestEnvTests.GmailStandIn_EmptyTrashAndSpam_AndMarkALabelViewRead",
-      "layer": "csharp-unit",
-      "suite": "FolderOperationsTestEnvTests",
-      "name": "GmailStandIn_EmptyTrashAndSpam_AndMarkALabelViewRead"
-    },
-    {
-      "id": "csharp:FolderRoleTests.Proposal_IsAttributesThenOneFolderPerHeuristicRole",
-      "layer": "csharp-unit",
-      "suite": "FolderRoleTests",
-      "name": "Proposal_IsAttributesThenOneFolderPerHeuristicRole"
-    },
-    {
-      "id": "csharp:FolderRoleTests.RoleMovedOntoAnotherRolesDefaultFolder_KeepsTheRole_WhateverTheOrder",
-      "layer": "csharp-unit",
-      "suite": "FolderRoleTests",
-      "name": "RoleMovedOntoAnotherRolesDefaultFolder_KeepsTheRole_WhateverTheOrder"
-    },
-    {
-      "id": "csharp:FolderRoleTests.UnchosenFolders_FollowTheServersAttributes",
-      "layer": "csharp-unit",
-      "suite": "FolderRoleTests",
-      "name": "UnchosenFolders_FollowTheServersAttributes"
-    },
-    {
-      "id": "csharp:FolderRoleTests.UserMovesSentAndUnassignsJunk_TheUsersRolesSurviveEveryDiscovery_TheRestFollowSpecialUse",
-      "layer": "csharp-unit",
-      "suite": "FolderRoleTests",
-      "name": "UserMovesSentAndUnassignsJunk_TheUsersRolesSurviveEveryDiscovery_TheRestFollowSpecialUse"
-    },
-    {
-      "id": "csharp:ImapBoundsTests.AttachmentAnalyzer_NonZipLargePart_StopsDecodingAtHeadBytes",
-      "layer": "csharp-unit",
-      "suite": "ImapBoundsTests",
-      "name": "AttachmentAnalyzer_NonZipLargePart_StopsDecodingAtHeadBytes"
-    },
-    {
-      "id": "csharp:ImapBoundsTests.BlobStore_ScrubBlob_RemovesFileWithoutSharingViolation",
-      "layer": "csharp-unit",
-      "suite": "ImapBoundsTests",
-      "name": "BlobStore_ScrubBlob_RemovesFileWithoutSharingViolation"
-    },
-    {
-      "id": "csharp:ImapBoundsTests.BlobStore_ScrubBlobs_RemovesBatchAndRespectsHold",
-      "layer": "csharp-unit",
-      "suite": "ImapBoundsTests",
-      "name": "BlobStore_ScrubBlobs_RemovesBatchAndRespectsHold"
-    },
-    {
-      "id": "csharp:ImapBoundsTests.BodyLimit_IsTheDeclaredSizePlusSlack_CappedAtTheMaximum",
-      "layer": "csharp-unit",
-      "suite": "ImapBoundsTests",
-      "name": "BodyLimit_IsTheDeclaredSizePlusSlack_CappedAtTheMaximum"
-    },
-    {
-      "id": "csharp:ImapBoundsTests.ReadBudgetStream_EnforcesWallClockDeadlineAndSlowTransferFloor_ExceptIdle",
-      "layer": "csharp-unit",
-      "suite": "ImapBoundsTests",
-      "name": "ReadBudgetStream_EnforcesWallClockDeadlineAndSlowTransferFloor_ExceptIdle"
-    },
-    {
-      "id": "csharp:ImapBoundsTests.ReadBudgetStream_StopsAnOversizedLiteralWhileItArrives",
-      "layer": "csharp-unit",
-      "suite": "ImapBoundsTests",
-      "name": "ReadBudgetStream_StopsAnOversizedLiteralWhileItArrives"
-    },
-    {
-      "id": "csharp:ImapBoundsTests.Schema0038_DeleteForeignKeyChecksAvoidTableScans",
-      "layer": "csharp-unit",
-      "suite": "ImapBoundsTests",
-      "name": "Schema0038_DeleteForeignKeyChecksAvoidTableScans"
-    },
-    {
-      "id": "csharp:ImapBoundsTests.SearchUids_RefusesARangePastUidNextOrTheMaximum_WithoutExpandingIt",
-      "layer": "csharp-unit",
-      "suite": "ImapBoundsTests",
-      "name": "SearchUids_RefusesARangePastUidNextOrTheMaximum_WithoutExpandingIt"
-    },
-    {
-      "id": "csharp:ImapBoundsTests.Sync_AgainstAFloodingSearch_FailsWithAProtocolError",
-      "layer": "csharp-unit",
-      "suite": "ImapBoundsTests",
-      "name": "Sync_AgainstAFloodingSearch_FailsWithAProtocolError"
-    },
-    {
-      "id": "csharp:ImapBoundsTests.Sync_AgainstAFolderFlood_FailsWithAProtocolError",
-      "layer": "csharp-unit",
-      "suite": "ImapBoundsTests",
-      "name": "Sync_AgainstAFolderFlood_FailsWithAProtocolError"
-    },
-    {
-      "id": "csharp:ImapBoundsTests.Vanished_KeepsOnlyLocalUids_AndRefusesAnOversizedRange",
-      "layer": "csharp-unit",
-      "suite": "ImapBoundsTests",
-      "name": "Vanished_KeepsOnlyLocalUids_AndRefusesAnOversizedRange"
-    },
-    {
-      "id": "csharp:ImapBoundsTests.Writer_TransactDurable_RestoresNormalSynchronousMode",
-      "layer": "csharp-unit",
-      "suite": "ImapBoundsTests",
-      "name": "Writer_TransactDurable_RestoresNormalSynchronousMode"
-    },
-    {
-      "id": "csharp:JmapTests.BrokeredHttps_RefusesHostMismatchAndUntrustedCertBeforeSecret",
-      "layer": "csharp-unit",
-      "suite": "JmapTests",
-      "name": "BrokeredHttps_RefusesHostMismatchAndUntrustedCertBeforeSecret"
-    },
-    {
-      "id": "csharp:JmapTests.JmapSync_InitialDeltaBlobSubmitAndEventSource",
-      "layer": "csharp-unit",
-      "suite": "JmapTests",
-      "name": "JmapSync_InitialDeltaBlobSubmitAndEventSource"
-    },
-    {
-      "id": "csharp:LargeBodyTestEnvTests.LargeMessage_OpenBodyStreamsThroughDisk_WithBoundedMemory",
-      "layer": "csharp-unit",
-      "suite": "LargeBodyTestEnvTests",
-      "name": "LargeMessage_OpenBodyStreamsThroughDisk_WithBoundedMemory"
-    },
-    {
-      "id": "csharp:ListKeysTests.Backfill_FillsTheRowsStoredBefore0027_OneIdWindowPerCall",
-      "layer": "csharp-unit",
-      "suite": "ListKeysTests",
-      "name": "Backfill_FillsTheRowsStoredBefore0027_OneIdWindowPerCall"
-    },
-    {
-      "id": "csharp:ListKeysTests.FromMe_FollowsAccountsAndIdentitiesAsTheyComeAndGo",
-      "layer": "csharp-unit",
-      "suite": "ListKeysTests",
-      "name": "FromMe_FollowsAccountsAndIdentitiesAsTheyComeAndGo"
-    },
-    {
-      "id": "csharp:ListKeysTests.ImportedEml_StoresEmptyKeys",
-      "layer": "csharp-unit",
-      "suite": "ListKeysTests",
-      "name": "ImportedEml_StoresEmptyKeys"
-    },
-    {
-      "id": "csharp:ListKeysTests.SyncedMessages_StoreTheirRecipientKeyAndFromMe",
-      "layer": "csharp-unit",
-      "suite": "ListKeysTests",
-      "name": "SyncedMessages_StoreTheirRecipientKeyAndFromMe"
-    },
-    {
-      "id": "csharp:ListSink.ApplyOperation_CopyAndFolderMove_OnLocalFolders_AreFinalAtCommit",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "ApplyOperation_CopyAndFolderMove_OnLocalFolders_AreFinalAtCommit"
-    },
-    {
-      "id": "csharp:ListSink.ApplyOperation_CopyAndFolderMove_OnServerFolders_JournalAndRefuseTakenNames",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "ApplyOperation_CopyAndFolderMove_OnServerFolders_JournalAndRefuseTakenNames"
-    },
-    {
-      "id": "csharp:ListSink.ApplyOperation_Delete_RemovesOnlyItsTargetsInItsFolder",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "ApplyOperation_Delete_RemovesOnlyItsTargetsInItsFolder"
-    },
-    {
-      "id": "csharp:ListSink.ApplyOperation_FlagsMoveDelete_OnLocalFolders_AreIdempotentAndScrubBlobs",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "ApplyOperation_FlagsMoveDelete_OnLocalFolders_AreIdempotentAndScrubBlobs"
-    },
-    {
-      "id": "csharp:ListSink.ApplyOperation_OnServerMessages_WritesOneJournalRowPerTarget_InTheSameTransaction",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "ApplyOperation_OnServerMessages_WritesOneJournalRowPerTarget_InTheSameTransaction"
-    },
-    {
-      "id": "csharp:ListSink.BlobRefs_OnlyMatchTheirDigest",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "BlobRefs_OnlyMatchTheirDigest"
-    },
-    {
-      "id": "csharp:ListSink.DeleteDraft_QueuesServerCleanup_WhenDraftWasSynced",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "DeleteDraft_QueuesServerCleanup_WhenDraftWasSynced"
-    },
-    {
-      "id": "csharp:ListSink.Export_IsByteIdentical_IncludingBareLfAndEightBit",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "Export_IsByteIdentical_IncludingBareLfAndEightBit"
-    },
-    {
-      "id": "csharp:ListSink.Headers_Up_To_256KiB_AreParsed_AndLongerOnesStillImportByteExact",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "Headers_Up_To_256KiB_AreParsed_AndLongerOnesStillImportByteExact"
-    },
-    {
-      "id": "csharp:ListSink.ImportEml_SizeMismatch_Fails_AndStoresNothing",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "ImportEml_SizeMismatch_Fails_AndStoresNothing"
-    },
-    {
-      "id": "csharp:ListSink.ImportEml_WithoutItsBuffer_IsAProtocolViolation",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "ImportEml_WithoutItsBuffer_IsAProtocolViolation"
-    },
-    {
-      "id": "csharp:ListSink.Import_ReplayedUuid_IsDuplicateWithTheSameMessage",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "Import_ReplayedUuid_IsDuplicateWithTheSameMessage"
-    },
-    {
-      "id": "csharp:ListSink.Import_SameBytesUnderNewUuid_IsOneMessage_AndSurvivesARestart",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "Import_SameBytesUnderNewUuid_IsOneMessage_AndSurvivesARestart"
-    },
-    {
-      "id": "csharp:ListSink.MaybeTrimMemory_ShrinksSqliteAndTrimsNativeHeap",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "MaybeTrimMemory_ShrinksSqliteAndTrimsNativeHeap"
-    },
-    {
-      "id": "csharp:ListSink.Preview_IsCollapsedTextUpTo256Chars",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "Preview_IsCollapsedTextUpTo256Chars"
-    },
-    {
-      "id": "csharp:ListSink.ReadyGatedSink_AlwaysDeliversReadyFirst",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "ReadyGatedSink_AlwaysDeliversReadyFirst"
-    },
-    {
-      "id": "csharp:ListSink.RecoveryMode_LeavesTheDatabaseUntouched_AndServesExportOnly",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "RecoveryMode_LeavesTheDatabaseUntouched_AndServesExportOnly"
-    },
-    {
-      "id": "csharp:ListSink.Restart_ScrubsBlobFilesWithoutARow_AndTmpLeftovers",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "Restart_ScrubsBlobFilesWithoutARow_AndTmpLeftovers"
-    },
-    {
-      "id": "csharp:ListSink.SetOffline_PausesSyncAndOutbox_AndRefusesRemoteOpenBody",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "SetOffline_PausesSyncAndOutbox_AndRefusesRemoteOpenBody"
-    },
-    {
-      "id": "csharp:ListSink.Writer_RunsHighPriorityWorkBeforeQueuedBulkWork",
-      "layer": "csharp-unit",
-      "suite": "ListSink",
-      "name": "Writer_RunsHighPriorityWorkBeforeQueuedBulkWork"
-    },
-    {
-      "id": "csharp:ListSortTests.HeaderPage_DecodesPriority_AndKeepsItOutOfSearchTextAndContentKey",
-      "layer": "csharp-unit",
-      "suite": "ListSortTests",
-      "name": "HeaderPage_DecodesPriority_AndKeepsItOutOfSearchTextAndContentKey"
-    },
-    {
-      "id": "csharp:ListSortTests.ImportedEml_StoresItsPriority",
-      "layer": "csharp-unit",
-      "suite": "ListSortTests",
-      "name": "ImportedEml_StoresItsPriority"
-    },
-    {
-      "id": "csharp:ListSortTests.Priority_DecodesTheHeaderForms",
-      "layer": "csharp-unit",
-      "suite": "ListSortTests",
-      "name": "Priority_DecodesTheHeaderForms"
-    },
-    {
-      "id": "csharp:ListSortTests.SyncedMessages_StoreTheirPriority",
-      "layer": "csharp-unit",
-      "suite": "ListSortTests",
-      "name": "SyncedMessages_StoreTheirPriority"
-    },
-    {
-      "id": "csharp:ListSortTests.TrackersBlocked_StoresTheCount_SkipsUnknown_AndIsQuietWhenUnchanged",
-      "layer": "csharp-unit",
-      "suite": "ListSortTests",
-      "name": "TrackersBlocked_StoresTheCount_SkipsUnknown_AndIsQuietWhenUnchanged"
-    },
-    {
-      "id": "csharp:ListSortTests.TrackersBlocked_Validator_RefusesBadValues",
-      "layer": "csharp-unit",
-      "suite": "ListSortTests",
-      "name": "TrackersBlocked_Validator_RefusesBadValues"
-    },
-    {
-      "id": "csharp:ListsTests.Imported_Unsubscribe_WithoutDkimCoverage_IsNotOneClick_AndTheReceiptRequestIsOnlyStored",
-      "layer": "csharp-unit",
-      "suite": "ListsTests",
-      "name": "Imported_Unsubscribe_WithoutDkimCoverage_IsNotOneClick_AndTheReceiptRequestIsOnlyStored"
-    },
-    {
-      "id": "csharp:ListsTests.ListRows_FollowTheSignalsRecord",
-      "layer": "csharp-unit",
-      "suite": "ListsTests",
-      "name": "ListRows_FollowTheSignalsRecord"
-    },
-    {
-      "id": "csharp:ListsTests.OneClick_NeedsAPassingAlignedDkimSignatureCoveringTheListFields",
-      "layer": "csharp-unit",
-      "suite": "ListsTests",
-      "name": "OneClick_NeedsAPassingAlignedDkimSignatureCoveringTheListFields"
-    },
-    {
-      "id": "csharp:ListsTests.Parse_ListHeaders",
-      "layer": "csharp-unit",
-      "suite": "ListsTests",
-      "name": "Parse_ListHeaders"
-    },
-    {
-      "id": "csharp:ListsTests.Subscriptions_And_Duplicates_Views",
-      "layer": "csharp-unit",
-      "suite": "ListsTests",
-      "name": "Subscriptions_And_Duplicates_Views"
-    },
-    {
-      "id": "csharp:MailFrameTests.AccountDraft_OnlyBrokeredPorts",
-      "layer": "csharp-unit",
-      "suite": "MailFrameTests",
-      "name": "AccountDraft_OnlyBrokeredPorts"
-    },
-    {
-      "id": "csharp:MailFrameTests.EventFromTheEngineDirection_IsRejected",
-      "layer": "csharp-unit",
-      "suite": "MailFrameTests",
-      "name": "EventFromTheEngineDirection_IsRejected"
-    },
-    {
-      "id": "csharp:MailFrameTests.Garbage_IsAParseError_NotAnException",
-      "layer": "csharp-unit",
-      "suite": "MailFrameTests",
-      "name": "Garbage_IsAParseError_NotAnException"
-    },
-    {
-      "id": "csharp:MailFrameTests.MessageSignalsRecord_RoundTripsThroughTheSchema",
-      "layer": "csharp-unit",
-      "suite": "MailFrameTests",
-      "name": "MessageSignalsRecord_RoundTripsThroughTheSchema"
-    },
-    {
-      "id": "csharp:MailFrameTests.OpenBody_NeedsAMessageAndARequest",
-      "layer": "csharp-unit",
-      "suite": "MailFrameTests",
-      "name": "OpenBody_NeedsAMessageAndARequest"
-    },
-    {
-      "id": "csharp:MailFrameTests.OperationUuid_IsChecked",
-      "layer": "csharp-unit",
-      "suite": "MailFrameTests",
-      "name": "OperationUuid_IsChecked"
-    },
-    {
-      "id": "csharp:MailFrameTests.OversizeHeader_IsRejectedBeforeThePayload",
-      "layer": "csharp-unit",
-      "suite": "MailFrameTests",
-      "name": "OversizeHeader_IsRejectedBeforeThePayload"
-    },
-    {
-      "id": "csharp:MailFrameTests.Sequence_MustAdvanceByOne",
-      "layer": "csharp-unit",
-      "suite": "MailFrameTests",
-      "name": "Sequence_MustAdvanceByOne"
-    },
-    {
-      "id": "csharp:MailFrameTests.TxtAnswer_Limits",
-      "layer": "csharp-unit",
-      "suite": "MailFrameTests",
-      "name": "TxtAnswer_Limits"
-    },
-    {
-      "id": "csharp:MailFrameTests.ValidCommand_Decodes",
-      "layer": "csharp-unit",
-      "suite": "MailFrameTests",
-      "name": "ValidCommand_Decodes"
-    },
-    {
-      "id": "csharp:MailFrameTests.WrongVersion_IsRejected",
-      "layer": "csharp-unit",
-      "suite": "MailFrameTests",
-      "name": "WrongVersion_IsRejected"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_H1_SealedBuffer_RefusesExecutableMemfdMissingFSealExec",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_H1_SealedBuffer_RefusesExecutableMemfdMissingFSealExec"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_H2_ImapLink_NeverNegotiatesCompressDeflate",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_H2_ImapLink_NeverNegotiatesCompressDeflate"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_H3_FlagFetchBudget_CappedAtDefaultBudget",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_H3_FlagFetchBudget_CappedAtDefaultBudget"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_H4_DuplexPipeStream_EnforcesReadAndWriteTimeoutsViaCancelIo",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_H4_DuplexPipeStream_EnforcesReadAndWriteTimeoutsViaCancelIo"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_H5_BrokeredHttpsClient_BindsSecretsStrictlyPerValidatedConnection",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_H5_BrokeredHttpsClient_BindsSecretsStrictlyPerValidatedConnection"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_H6_FromHeaderDifferential_FlagsInvalidFromAndFeedsDisplayedSenderToSignals",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_H6_FromHeaderDifferential_FlagsInvalidFromAndFeedsDisplayedSenderToSignals"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_H7_ProtectedSubject_IgnoresUnsignedOuterMultipartSignedAndUnauthenticatedCbc",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_H7_ProtectedSubject_IgnoresUnsignedOuterMultipartSignedAndUnauthenticatedCbc"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_L1_TlsTrustApply_PinsTls12AndTls13",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_L1_TlsTrustApply_PinsTls12AndTls13"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_L2_CommandValidator_RejectsUnsafeCharactersInAccountDraftAliases",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_L2_CommandValidator_RejectsUnsafeCharactersInAccountDraftAliases"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_L3_MimeParse_EnforcesMaxHeadersAndMaxPartsIncrementally",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_L3_MimeParse_EnforcesMaxHeadersAndMaxPartsIncrementally"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_L4_JmapSyncEngine_CapsMailboxesAndChecksFreeDiskSpace",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_L4_JmapSyncEngine_CapsMailboxesAndChecksFreeDiskSpace"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_L5_WinSelfCheck_RequiresExactExpectedCapabilitySet",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_L5_WinSelfCheck_RequiresExactExpectedCapabilitySet"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_M1_BlobStore_ReconcileAsync_NeverScrubsPinnedOffWriterBlobs",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_M1_BlobStore_ReconcileAsync_NeverScrubsPinnedOffWriterBlobs"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_M2_BrokeredHttps_ReadBoundedAndCopyBounded_AbortOnSlowlorisIdleTimeout",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_M2_BrokeredHttps_ReadBoundedAndCopyBounded_AbortOnSlowlorisIdleTimeout"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_M3_And_L2_FutureReleaseSmtp_StripsTlsRequired_ValidatesEnvelope_DotStuffsBareCr",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_M3_And_L2_FutureReleaseSmtp_StripsTlsRequired_ValidatesEnvelope_DotStuffsBareCr"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_M4_AccountTests_ScrubsLongOAuth2JwtBeforeClippingAndTruncatedEchoes",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_M4_AccountTests_ScrubsLongOAuth2JwtBeforeClippingAndTruncatedEchoes"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_M5_IsolatedRevocationWatcher_DoesNotOverwriteImapWatcherAndDisposesCleanly",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_M5_IsolatedRevocationWatcher_DoesNotOverwriteImapWatcherAndDisposesCleanly"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_M6_ProfileBackup_ClearsUntrustedSecurityTablesOnRestoreAndRejectsForeignSchemaFirst",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_M6_ProfileBackup_ClearsUntrustedSecurityTablesOnRestoreAndRejectsForeignSchemaFirst"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_M7_SmimeVerifier_EnforcesLeafKeyUsageAndIntermediateCaEku",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_M7_SmimeVerifier_EnforcesLeafKeyUsageAndIntermediateCaEku"
-    },
-    {
-      "id": "csharp:MailSecurityAuditTests.ML_M8_VcardRead_FiltersUnknownPropertiesAndCapsPerCardCount",
-      "layer": "csharp-unit",
-      "suite": "MailSecurityAuditTests",
-      "name": "ML_M8_VcardRead_FiltersUnknownPropertiesAndCapsPerCardCount"
-    },
-    {
-      "id": "csharp:MailTestEnv.CertificateMismatch_ReleasesNoSecret",
-      "layer": "csharp-unit",
-      "suite": "MailTestEnv",
-      "name": "CertificateMismatch_ReleasesNoSecret"
-    },
-    {
-      "id": "csharp:MailTestEnv.KillBetweenDataAndReply_ExactlyOneDelivery_NoDuplicateSentCopy",
-      "layer": "csharp-unit",
-      "suite": "MailTestEnv",
-      "name": "KillBetweenDataAndReply_ExactlyOneDelivery_NoDuplicateSentCopy"
-    },
-    {
-      "id": "csharp:MailTestEnv.KillChild_SubmitThroughProxy",
-      "layer": "csharp-unit",
-      "suite": "MailTestEnv",
-      "name": "KillChild_SubmitThroughProxy"
-    },
-    {
-      "id": "csharp:MailTestEnv.ProviderCopyAppearsAfterOurAppend_OursIsRemoved_OneCopyLeft",
-      "layer": "csharp-unit",
-      "suite": "MailTestEnv",
-      "name": "ProviderCopyAppearsAfterOurAppend_OursIsRemoved_OneCopyLeft"
-    },
-    {
-      "id": "csharp:MailTestEnv.ProviderCopyNeverAppears_WaitsForTheUser_ThenOneAppend",
-      "layer": "csharp-unit",
-      "suite": "MailTestEnv",
-      "name": "ProviderCopyNeverAppears_WaitsForTheUser_ThenOneAppend"
-    },
-    {
-      "id": "csharp:MailTestEnv.ProviderSavesSentMail_NoAppend_WhenTheCopyIsThere",
-      "layer": "csharp-unit",
-      "suite": "MailTestEnv",
-      "name": "ProviderSavesSentMail_NoAppend_WhenTheCopyIsThere"
-    },
-    {
-      "id": "csharp:MailTestEnv.RejectedRecipient_ShowsPerRecipientState",
-      "layer": "csharp-unit",
-      "suite": "MailTestEnv",
-      "name": "RejectedRecipient_ShowsPerRecipientState"
-    },
-    {
-      "id": "csharp:MailTestEnv.Send_ImplicitTls465_SubmitsAndAppendsTheSentCopy",
-      "layer": "csharp-unit",
-      "suite": "MailTestEnv",
-      "name": "Send_ImplicitTls465_SubmitsAndAppendsTheSentCopy"
-    },
-    {
-      "id": "csharp:MailTestEnv.Send_Starttls587_SubmitsAndAppendsTheSentCopy",
-      "layer": "csharp-unit",
-      "suite": "MailTestEnv",
-      "name": "Send_Starttls587_SubmitsAndAppendsTheSentCopy"
-    },
-    {
-      "id": "csharp:MailTestEnv.Send_Xoauth2_UsesTheAccessTokenForSmtpAndImap",
-      "layer": "csharp-unit",
-      "suite": "MailTestEnv",
-      "name": "Send_Xoauth2_UsesTheAccessTokenForSmtpAndImap"
-    },
-    {
-      "id": "csharp:MboxTests.Enron10k_RoundTrip_IsByteIdentical",
-      "layer": "csharp-unit",
-      "suite": "MboxTests",
-      "name": "Enron10k_RoundTrip_IsByteIdentical"
-    },
-    {
-      "id": "csharp:MboxTests.Export_ToAFullDisk_EndsFailed_NoSpace",
-      "layer": "csharp-unit",
-      "suite": "MboxTests",
-      "name": "Export_ToAFullDisk_EndsFailed_NoSpace"
-    },
-    {
-      "id": "csharp:MboxTests.Import_OfAnUnreadableFile_EndsFailed_WithItsCode",
-      "layer": "csharp-unit",
-      "suite": "MboxTests",
-      "name": "Import_OfAnUnreadableFile_EndsFailed_WithItsCode"
-    },
-    {
-      "id": "csharp:MboxTests.Mboxo_UnquotesOneLevelOnly_AndUnquotedBodyFromLinesDoNotSplit",
-      "layer": "csharp-unit",
-      "suite": "MboxTests",
-      "name": "Mboxo_UnquotesOneLevelOnly_AndUnquotedBodyFromLinesDoNotSplit"
-    },
-    {
-      "id": "csharp:MboxTests.Mboxrd_RoundTripsEveryQuotingDepth",
-      "layer": "csharp-unit",
-      "suite": "MboxTests",
-      "name": "Mboxrd_RoundTripsEveryQuotingDepth"
-    },
-    {
-      "id": "csharp:MboxTests.Thunderbird_Import_SkipsExpunged_AndKeepsFlags",
-      "layer": "csharp-unit",
-      "suite": "MboxTests",
-      "name": "Thunderbird_Import_SkipsExpunged_AndKeepsFlags"
-    },
-    {
-      "id": "csharp:MboxTests.Thunderbird_PlansMailFoldersOnly",
-      "layer": "csharp-unit",
-      "suite": "MboxTests",
-      "name": "Thunderbird_PlansMailFoldersOnly"
-    },
-    {
-      "id": "csharp:MboxTests.Thunderbird_PlansMaildirFolders_NotTheirMessages",
-      "layer": "csharp-unit",
-      "suite": "MboxTests",
-      "name": "Thunderbird_PlansMaildirFolders_NotTheirMessages"
-    },
-    {
-      "id": "csharp:MigrationTests.EmbeddedMigrations_AreContiguousFromOne",
-      "layer": "csharp-unit",
-      "suite": "MigrationTests",
-      "name": "EmbeddedMigrations_AreContiguousFromOne"
-    },
-    {
-      "id": "csharp:MigrationTests.FailedMigration_RollsBack_AndLeavesTheDatabaseAtItsVersion",
-      "layer": "csharp-unit",
-      "suite": "MigrationTests",
-      "name": "FailedMigration_RollsBack_AndLeavesTheDatabaseAtItsVersion"
-    },
-    {
-      "id": "csharp:MigrationTests.FreshProfile_ReachesLatestVersion_WithEveryMigrationRecorded",
-      "layer": "csharp-unit",
-      "suite": "MigrationTests",
-      "name": "FreshProfile_ReachesLatestVersion_WithEveryMigrationRecorded"
-    },
-    {
-      "id": "csharp:MigrationTests.Migration0019_MarksOnlyLocalFailuresForARecheck",
-      "layer": "csharp-unit",
-      "suite": "MigrationTests",
-      "name": "Migration0019_MarksOnlyLocalFailuresForARecheck"
-    },
-    {
-      "id": "csharp:MigrationTests.Migration0032_SeedsLocalFolders_WithoutCollidingWithExistingCustomPaths",
-      "layer": "csharp-unit",
-      "suite": "MigrationTests",
-      "name": "Migration0032_SeedsLocalFolders_WithoutCollidingWithExistingCustomPaths"
-    },
-    {
-      "id": "csharp:MigrationTests.Migration0033_FastmailProvider_PreservesExistingAccountsAndChildren",
-      "layer": "csharp-unit",
-      "suite": "MigrationTests",
-      "name": "Migration0033_FastmailProvider_PreservesExistingAccountsAndChildren"
-    },
-    {
-      "id": "csharp:MigrationTests.NewerDatabase_IsRefused",
-      "layer": "csharp-unit",
-      "suite": "MigrationTests",
-      "name": "NewerDatabase_IsRefused"
-    },
-    {
-      "id": "csharp:MigrationTests.Reapplying_IsANoOp",
-      "layer": "csharp-unit",
-      "suite": "MigrationTests",
-      "name": "Reapplying_IsANoOp"
-    },
-    {
-      "id": "csharp:MigrationTests.SchemaSql_MatchesTheMigrations",
-      "layer": "csharp-unit",
-      "suite": "MigrationTests",
-      "name": "SchemaSql_MatchesTheMigrations"
-    },
-    {
-      "id": "csharp:MigrationTests.Schema_HasNoFts5Table",
-      "layer": "csharp-unit",
-      "suite": "MigrationTests",
-      "name": "Schema_HasNoFts5Table"
-    },
-    {
-      "id": "csharp:MigrationTests.TamperedChecksum_RefusesToStart",
-      "layer": "csharp-unit",
-      "suite": "MigrationTests",
-      "name": "TamperedChecksum_RefusesToStart"
-    },
-    {
-      "id": "csharp:MigrationTests.Upgrade_TakesAnOnlineBackupFirst",
-      "layer": "csharp-unit",
-      "suite": "MigrationTests",
-      "name": "Upgrade_TakesAnOnlineBackupFirst"
-    },
-    {
-      "id": "csharp:MigrationTests.WriterConnection_HasTheDeletedDataPragmas",
-      "layer": "csharp-unit",
-      "suite": "MigrationTests",
-      "name": "WriterConnection_HasTheDeletedDataPragmas"
-    },
-    {
-      "id": "csharp:OpenBodyTestEnvTests.LargeMessage_HeaderOnlyWarnsFromBodystructure_OpenBodyStoresAll_CancelAndKillStoreNothing",
-      "layer": "csharp-unit",
-      "suite": "OpenBodyTestEnvTests",
-      "name": "LargeMessage_HeaderOnlyWarnsFromBodystructure_OpenBodyStoresAll_CancelAndKillStoreNothing"
-    },
-    {
-      "id": "csharp:OpenBodyTestEnvTests.Refusals_TooLargeHeldAndOffline_StoreNothing",
-      "layer": "csharp-unit",
-      "suite": "OpenBodyTestEnvTests",
-      "name": "Refusals_TooLargeHeldAndOffline_StoreNothing"
-    },
-    {
-      "id": "csharp:OpenDraftTests.CommandValidator_ChecksOpenDraftBounds",
-      "layer": "csharp-unit",
-      "suite": "OpenDraftTests",
-      "name": "CommandValidator_ChecksOpenDraftBounds"
-    },
-    {
-      "id": "csharp:OpenDraftTests.OpenDraft_MissingDraftReturnsNotFound",
-      "layer": "csharp-unit",
-      "suite": "OpenDraftTests",
-      "name": "OpenDraft_MissingDraftReturnsNotFound"
-    },
-    {
-      "id": "csharp:OpenDraftTests.OpenDraft_ParsesMultipartHtmlHeadersAndProtection",
-      "layer": "csharp-unit",
-      "suite": "OpenDraftTests",
-      "name": "OpenDraft_ParsesMultipartHtmlHeadersAndProtection"
-    },
-    {
-      "id": "csharp:OpenDraftTests.OpenDraft_ParsesPlainTextAndLegacyAttachments",
-      "layer": "csharp-unit",
-      "suite": "OpenDraftTests",
-      "name": "OpenDraft_ParsesPlainTextAndLegacyAttachments"
-    },
-    {
-      "id": "csharp:OutboxTests.Classify_RetriesNetworkFailures_AndHoldsOthers",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "Classify_RetriesNetworkFailures_AndHoldsOthers"
-    },
-    {
-      "id": "csharp:OutboxTests.ConnectionLostAfterFinalDot_IsDeliveryAmbiguous_AndNeverResent",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "ConnectionLostAfterFinalDot_IsDeliveryAmbiguous_AndNeverResent"
-    },
-    {
-      "id": "csharp:OutboxTests.ConnectionLostBeforeFinalDot_IsRetried_AndDeliveredOnce",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "ConnectionLostBeforeFinalDot_IsRetried_AndDeliveredOnce"
-    },
-    {
-      "id": "csharp:OutboxTests.DeleteDraft_RemovesTheDraftAndItsBlob_ThenIsDuplicate",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "DeleteDraft_RemovesTheDraftAndItsBlob_ThenIsDuplicate"
-    },
-    {
-      "id": "csharp:OutboxTests.EncryptedBccCopies_AreSubmittedSeparately_MakeNoSentCopy_AndUndoSendCancelsThem",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "EncryptedBccCopies_AreSubmittedSeparately_MakeNoSentCopy_AndUndoSendCancelsThem"
-    },
-    {
-      "id": "csharp:OutboxTests.PinnedBlobWrite_KeepsAReusedFile_UntilItsReferenceCommits",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "PinnedBlobWrite_KeepsAReusedFile_UntilItsReferenceCommits"
-    },
-    {
-      "id": "csharp:OutboxTests.QueueSend_ReplayedWithTheSameUuid_ReturnsTheSameOutboxId_AndOneRow",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "QueueSend_ReplayedWithTheSameUuid_ReturnsTheSameOutboxId_AndOneRow"
-    },
-    {
-      "id": "csharp:OutboxTests.ResolveAmbiguous_Decisions",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "ResolveAmbiguous_Decisions"
-    },
-    {
-      "id": "csharp:OutboxTests.Restart_AfterSmtpAccepted_GoesOnToTheSentCopy_WithoutSendingAgain",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "Restart_AfterSmtpAccepted_GoesOnToTheSentCopy_WithoutSendingAgain"
-    },
-    {
-      "id": "csharp:OutboxTests.Restart_AfterTheDataBoundary_IsDeliveryAmbiguous_BeforeIt_Queued",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "Restart_AfterTheDataBoundary_IsDeliveryAmbiguous_BeforeIt_Queued"
-    },
-    {
-      "id": "csharp:OutboxTests.RetryingRow_CanBeDiscardedByTheUser",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "RetryingRow_CanBeDiscardedByTheUser"
-    },
-    {
-      "id": "csharp:OutboxTests.SubmissionClassify_HandlesReadBudgetAndSlowTransfer",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "SubmissionClassify_HandlesReadBudgetAndSlowTransfer"
-    },
-    {
-      "id": "csharp:OutboxTests.Submit_ARecipientRefusedForNow_StaysPending_AndIsRetriedAlone",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "Submit_ARecipientRefusedForNow_StaysPending_AndIsRetriedAlone"
-    },
-    {
-      "id": "csharp:OutboxTests.Submit_AllAccepted_SendsTheExactWireBlob_ThenWaitsForTheSentCopy",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "Submit_AllAccepted_SendsTheExactWireBlob_ThenWaitsForTheSentCopy"
-    },
-    {
-      "id": "csharp:OutboxTests.Submit_EveryRecipientRejected_IsRejected_AndNotRetried",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "Submit_EveryRecipientRejected_IsRejected_AndNotRetried"
-    },
-    {
-      "id": "csharp:OutboxTests.Submit_OneRecipientRejected_IsPartiallyAccepted_WithPerRecipientState",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "Submit_OneRecipientRejected_IsPartiallyAccepted_WithPerRecipientState"
-    },
-    {
-      "id": "csharp:OutboxTests.TransientReply_IsRetriedUntilSent_NeverGivenUp",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "TransientReply_IsRetriedUntilSent_NeverGivenUp"
-    },
-    {
-      "id": "csharp:OutboxTests.WireContent_IsImmutable_InTheSchema",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "WireContent_IsImmutable_InTheSchema"
-    },
-    {
-      "id": "csharp:OutboxTests.Wire_AddsMissingHeaders_DropsBcc_CollectsRecipients_UsesCrlf",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "Wire_AddsMissingHeaders_DropsBcc_CollectsRecipients_UsesCrlf"
-    },
-    {
-      "id": "csharp:OutboxTests.Wire_RejectsControlCharsInRecipientAddress",
-      "layer": "csharp-unit",
-      "suite": "OutboxTests",
-      "name": "Wire_RejectsControlCharsInRecipientAddress"
-    },
-    {
-      "id": "csharp:PartBlobTests.BackfillPartBlobsAsync_ParsesOffWriterThreadAndCancelsWithoutLeavingParseGuardSlots",
-      "layer": "csharp-unit",
-      "suite": "PartBlobTests",
-      "name": "BackfillPartBlobsAsync_ParsesOffWriterThreadAndCancelsWithoutLeavingParseGuardSlots"
-    },
-    {
-      "id": "csharp:PartBlobTests.Backfill_AddsBlobsToATreeStoredWithout_AndSkipsDone",
-      "layer": "csharp-unit",
-      "suite": "PartBlobTests",
-      "name": "Backfill_AddsBlobsToATreeStoredWithout_AndSkipsDone"
-    },
-    {
-      "id": "csharp:PartBlobTests.Backfill_ExpandsLegacyMultipartDigestTree_Idempotently",
-      "layer": "csharp-unit",
-      "suite": "PartBlobTests",
-      "name": "Backfill_ExpandsLegacyMultipartDigestTree_Idempotently"
-    },
-    {
-      "id": "csharp:PartBlobTests.LocalFoldersImport_StoresTheTreeWithBlobs",
-      "layer": "csharp-unit",
-      "suite": "PartBlobTests",
-      "name": "LocalFoldersImport_StoresTheTreeWithBlobs"
-    },
-    {
-      "id": "csharp:PartBlobTests.MultipartDigest_ExpandsAllChildMessagesAsInlinePlainParts_WithoutHtmlHijack",
-      "layer": "csharp-unit",
-      "suite": "PartBlobTests",
-      "name": "MultipartDigest_ExpandsAllChildMessagesAsInlinePlainParts_WithoutHtmlHijack"
-    },
-    {
-      "id": "csharp:PartBlobTests.StoredBody_HasUtf8TextAndDecodedLeafBlobs",
-      "layer": "csharp-unit",
-      "suite": "PartBlobTests",
-      "name": "StoredBody_HasUtf8TextAndDecodedLeafBlobs"
-    },
-    {
-      "id": "csharp:PerfInvariantTests.BlobStore_CleanTmpAndAdoptBlobs_BatchCorrectly",
-      "layer": "csharp-unit",
-      "suite": "PerfInvariantTests",
-      "name": "BlobStore_CleanTmpAndAdoptBlobs_BatchCorrectly"
-    },
-    {
-      "id": "csharp:PerfInvariantTests.FocusStore_ShortCircuitsWhenNotFromMe_AndPromotesWhenFromMe",
-      "layer": "csharp-unit",
-      "suite": "PerfInvariantTests",
-      "name": "FocusStore_ShortCircuitsWhenNotFromMe_AndPromotesWhenFromMe"
-    },
-    {
-      "id": "csharp:PerfInvariantTests.QueryPlans_UseSchema0039Indexes_WithoutUnintendedScansOrTempSorts",
-      "layer": "csharp-unit",
-      "suite": "PerfInvariantTests",
-      "name": "QueryPlans_UseSchema0039Indexes_WithoutUnintendedScansOrTempSorts"
-    },
-    {
-      "id": "csharp:PerfInvariantTests.SearchText_RefreshCoverageForMessages_MatchesExactSinglePassCounts",
-      "layer": "csharp-unit",
-      "suite": "PerfInvariantTests",
-      "name": "SearchText_RefreshCoverageForMessages_MatchesExactSinglePassCounts"
-    },
-    {
-      "id": "csharp:PermanentDeleteTestEnvTests.Enron_PermanentDelete_MixedFoldersAndAccounts_RemovesOnlyTheSelection",
-      "layer": "csharp-unit",
-      "suite": "PermanentDeleteTestEnvTests",
-      "name": "Enron_PermanentDelete_MixedFoldersAndAccounts_RemovesOnlyTheSelection"
-    },
-    {
-      "id": "csharp:PermanentDeleteTestEnvTests.Enron_PermanentDelete_WithoutUidPlus_ExpungesOnlyWhenNothingElseIsDeleted",
-      "layer": "csharp-unit",
-      "suite": "PermanentDeleteTestEnvTests",
-      "name": "Enron_PermanentDelete_WithoutUidPlus_ExpungesOnlyWhenNothingElseIsDeleted"
-    },
-    {
-      "id": "csharp:PhishCountsTests.CheckList_FullMessage_InDisplayOrder",
-      "layer": "csharp-unit",
-      "suite": "PhishCountsTests",
-      "name": "CheckList_FullMessage_InDisplayOrder"
-    },
-    {
-      "id": "csharp:PhishCountsTests.CheckList_SaysWhatDidNotRun",
-      "layer": "csharp-unit",
-      "suite": "PhishCountsTests",
-      "name": "CheckList_SaysWhatDidNotRun"
-    },
-    {
-      "id": "csharp:PhishCountsTests.CheckList_StaysWithinItsBound",
-      "layer": "csharp-unit",
-      "suite": "PhishCountsTests",
-      "name": "CheckList_StaysWithinItsBound"
-    },
-    {
-      "id": "csharp:PhishCountsTests.Counts_OutliveTheirMessagesAndDecisions",
-      "layer": "csharp-unit",
-      "suite": "PhishCountsTests",
-      "name": "Counts_OutliveTheirMessagesAndDecisions"
-    },
-    {
-      "id": "csharp:PhishCountsTests.Decisions_CountOncePerMessageAndClass_EventsEveryTime_LocalAndUnknownSkipped",
-      "layer": "csharp-unit",
-      "suite": "PhishCountsTests",
-      "name": "Decisions_CountOncePerMessageAndClass_EventsEveryTime_LocalAndUnknownSkipped"
-    },
-    {
-      "id": "csharp:PhishCountsTests.Months_RollOver_AndThirteenAreKept",
-      "layer": "csharp-unit",
-      "suite": "PhishCountsTests",
-      "name": "Months_RollOver_AndThirteenAreKept"
-    },
-    {
-      "id": "csharp:PhishCountsTests.ReadPhishChecks_AnswersFromTheStoredRecord",
-      "layer": "csharp-unit",
-      "suite": "PhishCountsTests",
-      "name": "ReadPhishChecks_AnswersFromTheStoredRecord"
-    },
-    {
-      "id": "csharp:PhishCountsTests.Validator_BoundsTheCounts_AndTheReads",
-      "layer": "csharp-unit",
-      "suite": "PhishCountsTests",
-      "name": "Validator_BoundsTheCounts_AndTheReads"
-    },
-    {
-      "id": "csharp:PhishCountsTests.Validator_RejectsOutOfBounds",
-      "layer": "csharp-unit",
-      "suite": "PhishCountsTests",
-      "name": "Validator_RejectsOutOfBounds"
-    },
-    {
-      "id": "csharp:PhishMarksTests.DangerAfter_IsStored_ReplacesAndIsReplacedByAutomaticDecisions_NeverAUsersOne",
-      "layer": "csharp-unit",
-      "suite": "PhishMarksTests",
-      "name": "DangerAfter_IsStored_ReplacesAndIsReplacedByAutomaticDecisions_NeverAUsersOne"
-    },
-    {
-      "id": "csharp:PhishMarksTests.Decisions_AreStoredOnce_UserDecisionWins_AndReplayIsDuplicate",
-      "layer": "csharp-unit",
-      "suite": "PhishMarksTests",
-      "name": "Decisions_AreStoredOnce_UserDecisionWins_AndReplayIsDuplicate"
-    },
-    {
-      "id": "csharp:PhishMarksTests.SenderRules_AddAndRemove_PerAccount",
-      "layer": "csharp-unit",
-      "suite": "PhishMarksTests",
-      "name": "SenderRules_AddAndRemove_PerAccount"
-    },
-    {
-      "id": "csharp:PhishMarksTests.Validator_RejectsOutOfBounds",
-      "layer": "csharp-unit",
-      "suite": "PhishMarksTests",
-      "name": "Validator_RejectsOutOfBounds"
-    },
-    {
-      "id": "csharp:ProfileFileTests.FilesThatHoldMail_AreCreatedOwnerOnly",
-      "layer": "csharp-unit",
-      "suite": "ProfileFileTests",
-      "name": "FilesThatHoldMail_AreCreatedOwnerOnly"
-    },
-    {
-      "id": "csharp:ProfileFileTests.ProfileLock_RejectsSecondEngineOnSameProfile_AndReleasesOnDispose",
-      "layer": "csharp-unit",
-      "suite": "ProfileFileTests",
-      "name": "ProfileLock_RejectsSecondEngineOnSameProfile_AndReleasesOnDispose"
-    },
-    {
-      "id": "csharp:ProfileFileTests.RollbackCopies_OlderGoAtNextStart_NewestSevenDaysAfterTheUpgrade",
-      "layer": "csharp-unit",
-      "suite": "ProfileFileTests",
-      "name": "RollbackCopies_OlderGoAtNextStart_NewestSevenDaysAfterTheUpgrade"
-    },
-    {
-      "id": "csharp:ProfileFileTests.RollbackCopies_ScrubbedAtOnce_ByEmptyingTrash",
-      "layer": "csharp-unit",
-      "suite": "ProfileFileTests",
-      "name": "RollbackCopies_ScrubbedAtOnce_ByEmptyingTrash"
-    },
-    {
-      "id": "csharp:ProfileFileTests.RollbackCopy_KeptBeforeSevenDays_HoweverManyStarts",
-      "layer": "csharp-unit",
-      "suite": "ProfileFileTests",
-      "name": "RollbackCopy_KeptBeforeSevenDays_HoweverManyStarts"
-    },
-    {
-      "id": "csharp:ProfileFileTests.RollbackCopy_ScrubbedWhileTheEngineRuns_SevenDaysAfterTheUpgrade",
-      "layer": "csharp-unit",
-      "suite": "ProfileFileTests",
-      "name": "RollbackCopy_ScrubbedWhileTheEngineRuns_SevenDaysAfterTheUpgrade"
-    },
-    {
-      "id": "csharp:ProfileFileTests.ZeroFill_SyncsEveryFourMiB_AndAtTheEnd",
-      "layer": "csharp-unit",
-      "suite": "ProfileFileTests",
-      "name": "ZeroFill_SyncsEveryFourMiB_AndAtTheEnd"
-    },
-    {
-      "id": "csharp:ProtectedPartBoundsTests.Clip_AtAndOverTheBound",
-      "layer": "csharp-unit",
-      "suite": "ProtectedPartBoundsTests",
-      "name": "Clip_AtAndOverTheBound"
-    },
-    {
-      "id": "csharp:ProtectedPartBoundsTests.FileNameAndContentId_AreBoundedByUtf8Bytes_OnCodePointBoundaries",
-      "layer": "csharp-unit",
-      "suite": "ProtectedPartBoundsTests",
-      "name": "FileNameAndContentId_AreBoundedByUtf8Bytes_OnCodePointBoundaries"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.Autocrypt_KeyWhosePrimaryExpired_IsNotTaken_SoEncryptedMailToItsAddressIsRefused",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "Autocrypt_KeyWhosePrimaryExpired_IsNotTaken_SoEncryptedMailToItsAddressIsRefused"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.Autocrypt_OptIn_PublishesTheIdentitysKey_OnPlainMail",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "Autocrypt_OptIn_PublishesTheIdentitysKey_OnPlainMail"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.OpenPgp_EncryptedToBccOnly_TheSentCopyIsEncryptedToTheSenderAlone_AndHasNoRecipients",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "OpenPgp_EncryptedToBccOnly_TheSentCopyIsEncryptedToTheSenderAlone_AndHasNoRecipients"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.OpenPgp_EncryptedToBcc_EachBccRecipientGetsItsOwnCopy_ToTheSenderAndThemOnly",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "OpenPgp_EncryptedToBcc_EachBccRecipientGetsItsOwnCopy_ToTheSenderAndThemOnly"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.OpenPgp_EncryptedToBcc_RealHelper_NoBccKeyIdInTheToCcCopy_EachBccCopyOnlyItsRecipient",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "OpenPgp_EncryptedToBcc_RealHelper_NoBccKeyIdInTheToCcCopy_EachBccCopyOnlyItsRecipient"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.OpenPgp_RealHelper_GeneratedKeySignsAndEncrypts_AndTheRecipientOpensItVerified",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "OpenPgp_RealHelper_GeneratedKeySignsAndEncrypts_AndTheRecipientOpensItVerified"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.OpenPgp_Refusals_HaveStableReasons",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "OpenPgp_Refusals_HaveStableReasons"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.OpenPgp_SignedAndEncrypted_IsRfc3156Combined_WithProtectedHeaders",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "OpenPgp_SignedAndEncrypted_IsRfc3156Combined_WithProtectedHeaders"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.OpenPgp_SignedOnly_SignsExactlyTheFirstPartOnTheWire",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "OpenPgp_SignedOnly_SignsExactlyTheFirstPartOnTheWire"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.QueueSend_ThroughTheEngine_RunsTheKeyRoundsOffTheWriter_AndAnswersWithStableReasons",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "QueueSend_ThroughTheEngine_RunsTheKeyRoundsOffTheWriter_AndAnswersWithStableReasons"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.Renewal_ExtendsGeneratedKeysBeforeExpiry_NoticesOnlyRepeatedFailures_AndRepublishesTheKey",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "Renewal_ExtendsGeneratedKeysBeforeExpiry_NoticesOnlyRepeatedFailures_AndRepublishesTheKey"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.Renewal_RealHelper_ExtendsTheGeneratedKey_AndTheRenewedCertIsStored",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "Renewal_RealHelper_ExtendsTheGeneratedKey_AndTheRenewedCertIsStored"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.Smime_CorruptedRecipientCert_IsRefusedCleanlyInsideCryptoBoundary",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "Smime_CorruptedRecipientCert_IsRefusedCleanlyInsideCryptoBoundary"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.Smime_EncryptedToBcc_RecipientInfosNameOnlyEachCopysRecipientAndTheSender_AndTheBccCopyOpens",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "Smime_EncryptedToBcc_RecipientInfosNameOnlyEachCopysRecipientAndTheSender_AndTheBccCopyOpens"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.Smime_SignedAndEncrypted_OpensAsVerifiedThroughTheEnginesOwnReceivePath",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "Smime_SignedAndEncrypted_OpensAsVerifiedThroughTheEnginesOwnReceivePath"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.Smime_SignedAttributes_CarryTheRequestsSigningTime_NeverTheClock",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "Smime_SignedAttributes_CarryTheRequestsSigningTime_NeverTheClock"
-    },
-    {
-      "id": "csharp:ProtectedSendTests.Smime_SignedContentWithAnotherFrom_IsAFromMismatch",
-      "layer": "csharp-unit",
-      "suite": "ProtectedSendTests",
-      "name": "Smime_SignedContentWithAnotherFrom_IsAFromMismatch"
-    },
-    {
-      "id": "csharp:ProtectionCorpusTests.EveryFixture_GetsTheSpikeVerdict",
-      "layer": "csharp-unit",
-      "suite": "ProtectionCorpusTests",
-      "name": "EveryFixture_GetsTheSpikeVerdict"
-    },
-    {
-      "id": "csharp:ProtectionCorpusTests.FromDifferential_MultiFromMultiMailboxEmptyOrDisplayedMismatch_NeverVerifies",
-      "layer": "csharp-unit",
-      "suite": "ProtectionCorpusTests",
-      "name": "FromDifferential_MultiFromMultiMailboxEmptyOrDisplayedMismatch_NeverVerifies"
-    },
-    {
-      "id": "csharp:ProtectionCorpusTests.GnupgNonMinimalMpiKey_Imports",
-      "layer": "csharp-unit",
-      "suite": "ProtectionCorpusTests",
-      "name": "GnupgNonMinimalMpiKey_Imports"
-    },
-    {
-      "id": "csharp:ProtectionCorpusTests.MultipartSigned_RejectsSpoofedSignaturePartAndTrailingArmor_AndDisplaysOnlySignedPart",
-      "layer": "csharp-unit",
-      "suite": "ProtectionCorpusTests",
-      "name": "MultipartSigned_RejectsSpoofedSignaturePartAndTrailingArmor_AndDisplaysOnlySignedPart"
-    },
-    {
-      "id": "csharp:ProtectionCorpusTests.P12Import_AcceptsTheThreeFormats_AndRefusesAWrongPassword",
-      "layer": "csharp-unit",
-      "suite": "ProtectionCorpusTests",
-      "name": "P12Import_AcceptsTheThreeFormats_AndRefusesAWrongPassword"
-    },
-    {
-      "id": "csharp:ProtectionCorpusTests.PassphraseProtectedKey_IsStrippedOnImport_AndAWrongPassphraseIsRefused",
-      "layer": "csharp-unit",
-      "suite": "ProtectionCorpusTests",
-      "name": "PassphraseProtectedKey_IsStrippedOnImport_AndAWrongPassphraseIsRefused"
-    },
-    {
-      "id": "csharp:ProtectionCorpusTests.SignedPartBytes_MatchesBoundariesStrictly_AndRefusesNearBoundaryLines",
-      "layer": "csharp-unit",
-      "suite": "ProtectionCorpusTests",
-      "name": "SignedPartBytes_MatchesBoundariesStrictly_AndRefusesNearBoundaryLines"
-    },
-    {
-      "id": "csharp:ProtectionCorpusTests.SmimeVerify_CostsLessWithTheValidationCache",
-      "layer": "csharp-unit",
-      "suite": "ProtectionCorpusTests",
-      "name": "SmimeVerify_CostsLessWithTheValidationCache"
-    },
-    {
-      "id": "csharp:ProtectionEngineTests.OpenProtected_DecryptsThroughTheDesktop_AndLeavesNoPlaintextAtRest",
-      "layer": "csharp-unit",
-      "suite": "ProtectionEngineTests",
-      "name": "OpenProtected_DecryptsThroughTheDesktop_AndLeavesNoPlaintextAtRest"
-    },
-    {
-      "id": "csharp:ProtectionEngineTests.OpenProtected_NonMimeOrMissingBody_IsNotAnEncryptionFailure",
-      "layer": "csharp-unit",
-      "suite": "ProtectionEngineTests",
-      "name": "OpenProtected_NonMimeOrMissingBody_IsNotAnEncryptionFailure"
-    },
-    {
-      "id": "csharp:ProtectionEngineTests.OpenProtected_NotAuthorised_IsACalmFailureToOpenAgain",
-      "layer": "csharp-unit",
-      "suite": "ProtectionEngineTests",
-      "name": "OpenProtected_NotAuthorised_IsACalmFailureToOpenAgain"
-    },
-    {
-      "id": "csharp:ProtectionEngineTests.OpenProtected_PlainMessage_NeedsNoRound",
-      "layer": "csharp-unit",
-      "suite": "ProtectionEngineTests",
-      "name": "OpenProtected_PlainMessage_NeedsNoRound"
-    },
-    {
-      "id": "csharp:ProtectionFuzzRegressionTests.DeeplyNestedCms_IsSignatureNotValid",
-      "layer": "csharp-unit",
-      "suite": "ProtectionFuzzRegressionTests",
-      "name": "DeeplyNestedCms_IsSignatureNotValid"
-    },
-    {
-      "id": "csharp:ProtectionFuzzRegressionTests.Replay_NeverThrows",
-      "layer": "csharp-unit",
-      "suite": "ProtectionFuzzRegressionTests",
-      "name": "Replay_NeverThrows"
-    },
-    {
-      "id": "csharp:ProtectionFuzzRegressionTests.SignerDigestMissingFromDigestAlgorithms_IsSignatureNotValid",
-      "layer": "csharp-unit",
-      "suite": "ProtectionFuzzRegressionTests",
-      "name": "SignerDigestMissingFromDigestAlgorithms_IsSignatureNotValid"
-    },
-    {
-      "id": "csharp:ProtocolChaosTests.CalDavChaos_CrossHostHrefAndRedirect_RefusedCleanly",
-      "layer": "csharp-unit",
-      "suite": "ProtocolChaosTests",
-      "name": "CalDavChaos_CrossHostHrefAndRedirect_RefusedCleanly"
-    },
-    {
-      "id": "csharp:ProtocolChaosTests.CalDavChaos_HostileIcsAndRRuleBombs_BoundedAndSafe",
-      "layer": "csharp-unit",
-      "suite": "ProtocolChaosTests",
-      "name": "CalDavChaos_HostileIcsAndRRuleBombs_BoundedAndSafe"
-    },
-    {
-      "id": "csharp:ProtocolChaosTests.CalDavChaos_MidStreamDrop_Conflict412_Idempotent404Delete_And503",
-      "layer": "csharp-unit",
-      "suite": "ProtocolChaosTests",
-      "name": "CalDavChaos_MidStreamDrop_Conflict412_Idempotent404Delete_And503"
-    },
-    {
-      "id": "csharp:ProtocolChaosTests.FutureReleaseChaos_RejectsUnsupportedMalformedAndOverflowBounds",
-      "layer": "csharp-unit",
-      "suite": "ProtocolChaosTests",
-      "name": "FutureReleaseChaos_RejectsUnsupportedMalformedAndOverflowBounds"
-    },
-    {
-      "id": "csharp:ProtocolChaosTests.JmapChaos_CannotCalculateChanges_FallsBackToFullResync",
-      "layer": "csharp-unit",
-      "suite": "ProtocolChaosTests",
-      "name": "JmapChaos_CannotCalculateChanges_FallsBackToFullResync"
-    },
-    {
-      "id": "csharp:ProtocolChaosTests.JmapChaos_Http429And503_RefusedCleanlyPreservingState",
-      "layer": "csharp-unit",
-      "suite": "ProtocolChaosTests",
-      "name": "JmapChaos_Http429And503_RefusedCleanlyPreservingState"
-    },
-    {
-      "id": "csharp:ProtocolChaosTests.JmapChaos_MalformedAndTruncatedJson_ThrowsCleanly",
-      "layer": "csharp-unit",
-      "suite": "ProtocolChaosTests",
-      "name": "JmapChaos_MalformedAndTruncatedJson_ThrowsCleanly"
-    },
-    {
-      "id": "csharp:ProtocolChaosTests.JmapChaos_MidStreamDrop_RetriesCleanlyWithNoPartialState",
-      "layer": "csharp-unit",
-      "suite": "ProtocolChaosTests",
-      "name": "JmapChaos_MidStreamDrop_RetriesCleanlyWithNoPartialState"
-    },
-    {
-      "id": "csharp:ProtocolChaosTests.JmapChaos_OversizedContentLengthAndGzipBomb_RefusedBeforeOom",
-      "layer": "csharp-unit",
-      "suite": "ProtocolChaosTests",
-      "name": "JmapChaos_OversizedContentLengthAndGzipBomb_RefusedBeforeOom"
-    },
-    {
-      "id": "csharp:ProtocolChaosTests.JmapChaos_RedirectAndCrossOriginSessionUrls_RefusedWithoutLeakingSecret",
-      "layer": "csharp-unit",
-      "suite": "ProtocolChaosTests",
-      "name": "JmapChaos_RedirectAndCrossOriginSessionUrls_RefusedWithoutLeakingSecret"
-    },
-    {
-      "id": "csharp:ProtocolChaosTests.ManageSieveChaos_DisconnectsTruncatedLiteralsAndQuotaFailure",
-      "layer": "csharp-unit",
-      "suite": "ProtocolChaosTests",
-      "name": "ManageSieveChaos_DisconnectsTruncatedLiteralsAndQuotaFailure"
-    },
-    {
-      "id": "csharp:ProtocolChaosTests.SieveGeneratorChaos_AdversarialInputsNeverInjectRedirect",
-      "layer": "csharp-unit",
-      "suite": "ProtocolChaosTests",
-      "name": "SieveGeneratorChaos_AdversarialInputsNeverInjectRedirect"
-    },
-    {
-      "id": "csharp:ProtocolExtensionsTests.EnhancedStatus_ParsesSmtpAndImapCodes",
-      "layer": "csharp-unit",
-      "suite": "ProtocolExtensionsTests",
-      "name": "EnhancedStatus_ParsesSmtpAndImapCodes"
-    },
-    {
-      "id": "csharp:ProtocolExtensionsTests.FutureRelease_ParsesIntervalAndDateAndChecksBounds",
-      "layer": "csharp-unit",
-      "suite": "ProtocolExtensionsTests",
-      "name": "FutureRelease_ParsesIntervalAndDateAndChecksBounds"
-    },
-    {
-      "id": "csharp:ProtocolExtensionsTests.SessionTimeouts_UsesServerCapabilitiesAndTightensAfterDrops",
-      "layer": "csharp-unit",
-      "suite": "ProtocolExtensionsTests",
-      "name": "SessionTimeouts_UsesServerCapabilitiesAndTightensAfterDrops"
-    },
-    {
-      "id": "csharp:ProtocolExtensionsTests.SieveCapabilities_PrefersOAuthBearerAndReadsExtensions",
-      "layer": "csharp-unit",
-      "suite": "ProtocolExtensionsTests",
-      "name": "SieveCapabilities_PrefersOAuthBearerAndReadsExtensions"
-    },
-    {
-      "id": "csharp:PslVectorsTests.Psl_MatchesTheLibraryVectors",
-      "layer": "csharp-unit",
-      "suite": "PslVectorsTests",
-      "name": "Psl_MatchesTheLibraryVectors"
-    },
-    {
-      "id": "csharp:RefusedOperationTestEnvTests.Enron_MoveAndCopyIntoAFolderGoneOnTheServer_FailAndRestoreTheSource",
-      "layer": "csharp-unit",
-      "suite": "RefusedOperationTestEnvTests",
-      "name": "Enron_MoveAndCopyIntoAFolderGoneOnTheServer_FailAndRestoreTheSource"
-    },
-    {
-      "id": "csharp:RemindersAndRulesTests.FollowUp_FlagsWithoutAReply_ButNotAfterOne",
-      "layer": "csharp-unit",
-      "suite": "RemindersAndRulesTests",
-      "name": "FollowUp_FlagsWithoutAReply_ButNotAfterOne"
-    },
-    {
-      "id": "csharp:RemindersAndRulesTests.Rule_AtArrival_AppliesOncePerMessage_OnlyToMailAfterTheRule",
-      "layer": "csharp-unit",
-      "suite": "RemindersAndRulesTests",
-      "name": "Rule_AtArrival_AppliesOncePerMessage_OnlyToMailAfterTheRule"
-    },
-    {
-      "id": "csharp:RemindersAndRulesTests.Rule_BlockSender_AndDelete_UseTheAccountFolders",
-      "layer": "csharp-unit",
-      "suite": "RemindersAndRulesTests",
-      "name": "Rule_BlockSender_AndDelete_UseTheAccountFolders"
-    },
-    {
-      "id": "csharp:RemindersAndRulesTests.Rule_DryRunEqualsRealRun_AndARepeatChangesNothing",
-      "layer": "csharp-unit",
-      "suite": "RemindersAndRulesTests",
-      "name": "Rule_DryRunEqualsRealRun_AndARepeatChangesNothing"
-    },
-    {
-      "id": "csharp:RemindersAndRulesTests.Snooze_FollowsAMovedMessage_AndEndsOnRequest",
-      "layer": "csharp-unit",
-      "suite": "RemindersAndRulesTests",
-      "name": "Snooze_FollowsAMovedMessage_AndEndsOnRequest"
-    },
-    {
-      "id": "csharp:RemindersAndRulesTests.Snooze_HidesUntilDue_ThenResurfacesUnread_AcrossARestart",
-      "layer": "csharp-unit",
-      "suite": "RemindersAndRulesTests",
-      "name": "Snooze_HidesUntilDue_ThenResurfacesUnread_AcrossARestart"
-    },
-    {
-      "id": "csharp:ReplayTransientErrorTests.IsTransientImapError_MatchesRfcTransientResponseCodes",
-      "layer": "csharp-unit",
-      "suite": "ReplayTransientErrorTests",
-      "name": "IsTransientImapError_MatchesRfcTransientResponseCodes"
-    },
-    {
-      "id": "csharp:ReplayTransientErrorTests.IsTransientImapError_MatchesTransientNoResponseText",
-      "layer": "csharp-unit",
-      "suite": "ReplayTransientErrorTests",
-      "name": "IsTransientImapError_MatchesTransientNoResponseText"
-    },
-    {
-      "id": "csharp:ReplayTransientErrorTests.IsTransientImapError_RejectsBadAndGenericNo",
-      "layer": "csharp-unit",
-      "suite": "ReplayTransientErrorTests",
-      "name": "IsTransientImapError_RejectsBadAndGenericNo"
-    },
-    {
-      "id": "csharp:ReplayTransientErrorTests.IsTransientImapError_RejectsPermanentResponseCodes_EvenWithTransientText",
-      "layer": "csharp-unit",
-      "suite": "ReplayTransientErrorTests",
-      "name": "IsTransientImapError_RejectsPermanentResponseCodes_EvenWithTransientText"
-    },
-    {
-      "id": "csharp:RevocationTests.CachedGoodPastNextUpdate_CountsForSevenDays",
-      "layer": "csharp-unit",
-      "suite": "RevocationTests",
-      "name": "CachedGoodPastNextUpdate_CountsForSevenDays"
-    },
-    {
-      "id": "csharp:RevocationTests.Crl_GoodRevokedStaleAndForeignSignature",
-      "layer": "csharp-unit",
-      "suite": "RevocationTests",
-      "name": "Crl_GoodRevokedStaleAndForeignSignature"
-    },
-    {
-      "id": "csharp:RevocationTests.GoodStaple_NeedsNoFetchAndNoWait",
-      "layer": "csharp-unit",
-      "suite": "RevocationTests",
-      "name": "GoodStaple_NeedsNoFetchAndNoWait"
-    },
-    {
-      "id": "csharp:RevocationTests.Ocsp_GoodRevokedAndAnotherCertificate",
-      "layer": "csharp-unit",
-      "suite": "RevocationTests",
-      "name": "Ocsp_GoodRevokedAndAnotherCertificate"
-    },
-    {
-      "id": "csharp:RevocationTests.RevokedCertificate_IgnoresTheUsersException",
-      "layer": "csharp-unit",
-      "suite": "RevocationTests",
-      "name": "RevokedCertificate_IgnoresTheUsersException"
-    },
-    {
-      "id": "csharp:RevocationTests.RevokedCertificate_IsRefusedBeforeTheCredential",
-      "layer": "csharp-unit",
-      "suite": "RevocationTests",
-      "name": "RevokedCertificate_IsRefusedBeforeTheCredential"
-    },
-    {
-      "id": "csharp:RevocationTests.Smime_PrefetchOnArrival_FetchesTheChainsCrlOnce",
-      "layer": "csharp-unit",
-      "suite": "RevocationTests",
-      "name": "Smime_PrefetchOnArrival_FetchesTheChainsCrlOnce"
-    },
-    {
-      "id": "csharp:RevocationTests.Smime_StaleCrl_IsValidButRevocationNotChecked",
-      "layer": "csharp-unit",
-      "suite": "RevocationTests",
-      "name": "Smime_StaleCrl_IsValidButRevocationNotChecked"
-    },
-    {
-      "id": "csharp:RevocationTests.TlsTrust_NullOrEmptyChain_FailsClosed",
-      "layer": "csharp-unit",
-      "suite": "RevocationTests",
-      "name": "TlsTrust_NullOrEmptyChain_FailsClosed"
-    },
-    {
-      "id": "csharp:RevocationTests.Unreachable_ProceedsWithinThreeSeconds_ThenLateRevokedEndsTheConnection",
-      "layer": "csharp-unit",
-      "suite": "RevocationTests",
-      "name": "Unreachable_ProceedsWithinThreeSeconds_ThenLateRevokedEndsTheConnection"
-    },
-    {
-      "id": "csharp:RevocationTests.Unreachable_RetriesUntilTheIssuerAnswers",
-      "layer": "csharp-unit",
-      "suite": "RevocationTests",
-      "name": "Unreachable_RetriesUntilTheIssuerAnswers"
-    },
-    {
-      "id": "csharp:RevocationTests.Urls_OnlyHttpOnPort80",
-      "layer": "csharp-unit",
-      "suite": "RevocationTests",
-      "name": "Urls_OnlyHttpOnPort80"
-    },
-    {
-      "id": "csharp:RuleEngineTests.AgeArchiveRule_SweepAgedMovesOldInboxMailAndLeavesRecent",
-      "layer": "csharp-unit",
-      "suite": "RuleEngineTests",
-      "name": "AgeArchiveRule_SweepAgedMovesOldInboxMailAndLeavesRecent"
-    },
-    {
-      "id": "csharp:RuleEngineTests.RunRule_BatchesAcrossMultiplePagesAndMatchesSearchGrammar",
-      "layer": "csharp-unit",
-      "suite": "RuleEngineTests",
-      "name": "RunRule_BatchesAcrossMultiplePagesAndMatchesSearchGrammar"
-    },
-    {
-      "id": "csharp:RuleEngineTests.SearchGrammar_ParsesFieldsNegationAndAge",
-      "layer": "csharp-unit",
-      "suite": "RuleEngineTests",
-      "name": "SearchGrammar_ParsesFieldsNegationAndAge"
-    },
-    {
-      "id": "csharp:RuleWatchTests.Cap_OneMiBScriptIsRead_OverTheCapIsALimit",
-      "layer": "csharp-unit",
-      "suite": "RuleWatchTests",
-      "name": "Cap_OneMiBScriptIsRead_OverTheCapIsALimit"
-    },
-    {
-      "id": "csharp:RuleWatchTests.Client_AuthRefused_Stall_AndOverCapScript",
-      "layer": "csharp-unit",
-      "suite": "RuleWatchTests",
-      "name": "Client_AuthRefused_Stall_AndOverCapScript"
-    },
-    {
-      "id": "csharp:RuleWatchTests.Client_ReadsActiveScriptAndPersonalIncludes_OverStartTls_WithPlain",
-      "layer": "csharp-unit",
-      "suite": "RuleWatchTests",
-      "name": "Client_ReadsActiveScriptAndPersonalIncludes_OverStartTls_WithPlain"
-    },
-    {
-      "id": "csharp:RuleWatchTests.Client_RefusesBeforeAnyCredential_CertificateNoStartTlsInjection",
-      "layer": "csharp-unit",
-      "suite": "RuleWatchTests",
-      "name": "Client_RefusesBeforeAnyCredential_CertificateNoStartTlsInjection"
-    },
-    {
-      "id": "csharp:RuleWatchTests.Pigeonhole_ReviewListWithInclude_TooLarge_WrongPassword_UntrustedCertificate",
-      "layer": "csharp-unit",
-      "suite": "RuleWatchTests",
-      "name": "Pigeonhole_ReviewListWithInclude_TooLarge_WrongPassword_UntrustedCertificate"
-    },
-    {
-      "id": "csharp:RuleWatchTests.Reader_IgnoresFormatting_SeesHiddenRedirects_AndFailsClosed",
-      "layer": "csharp-unit",
-      "suite": "RuleWatchTests",
-      "name": "Reader_IgnoresFormatting_SeesHiddenRedirects_AndFailsClosed"
-    },
-    {
-      "id": "csharp:RuleWatchTests.ResponseReader_Bounds_LineLengthScriptCountAndLiteralBudget",
-      "layer": "csharp-unit",
-      "suite": "RuleWatchTests",
-      "name": "ResponseReader_Bounds_LineLengthScriptCountAndLiteralBudget"
-    },
-    {
-      "id": "csharp:RuleWatchTests.ResponseReader_Capabilities_StrictSyntax",
-      "layer": "csharp-unit",
-      "suite": "RuleWatchTests",
-      "name": "ResponseReader_Capabilities_StrictSyntax"
-    },
-    {
-      "id": "csharp:RuleWatchTests.Schedule_IsHourlyWithJitter",
-      "layer": "csharp-unit",
-      "suite": "RuleWatchTests",
-      "name": "Schedule_IsHourlyWithJitter"
-    },
-    {
-      "id": "csharp:RuleWatchTests.SieveAuthoring_CheckPutBackupActivate_AndGenerator",
-      "layer": "csharp-unit",
-      "suite": "RuleWatchTests",
-      "name": "SieveAuthoring_CheckPutBackupActivate_AndGenerator"
-    },
-    {
-      "id": "csharp:RuleWatchTests.SpikeCases_StricterPolicy_All44AsExpected_AndTheReviewMarksPlantedRules",
-      "layer": "csharp-unit",
-      "suite": "RuleWatchTests",
-      "name": "SpikeCases_StricterPolicy_All44AsExpected_AndTheReviewMarksPlantedRules"
-    },
-    {
-      "id": "csharp:RuleWatchTests.Store_EmptyFirstRun_ConfirmsAtOnce_FailuresAndSetting",
-      "layer": "csharp-unit",
-      "suite": "RuleWatchTests",
-      "name": "Store_EmptyFirstRun_ConfirmsAtOnce_FailuresAndSetting"
-    },
-    {
-      "id": "csharp:RuleWatchTests.Store_FirstRunReview_Confirm_Change_Revert",
-      "layer": "csharp-unit",
-      "suite": "RuleWatchTests",
-      "name": "Store_FirstRunReview_Confirm_Change_Revert"
-    },
-    {
-      "id": "csharp:RuleWatchTests.Watcher_ThroughTheBroker_ReviewThenChange_AndCertificateFailureNotice",
-      "layer": "csharp-unit",
-      "suite": "RuleWatchTests",
-      "name": "Watcher_ThroughTheBroker_ReviewThenChange_AndCertificateFailureNotice"
-    },
-    {
-      "id": "csharp:RulesTestEnvTests.Rule_SavedBeforeArrival_AppliesOnceAtSync_AndASecondSyncChangesNothing",
-      "layer": "csharp-unit",
-      "suite": "RulesTestEnvTests",
-      "name": "Rule_SavedBeforeArrival_AppliesOnceAtSync_AndASecondSyncChangesNothing"
-    },
-    {
-      "id": "csharp:ScheduledSendTests.Reschedule_BeforeRelease_MovesTheTime",
-      "layer": "csharp-unit",
-      "suite": "ScheduledSendTests",
-      "name": "Reschedule_BeforeRelease_MovesTheTime"
-    },
-    {
-      "id": "csharp:ScheduledSendTests.ScheduledSend_DueWhileClosed_IsSentAtNextStart_WithANotice_AndADateOfRelease",
-      "layer": "csharp-unit",
-      "suite": "ScheduledSendTests",
-      "name": "ScheduledSend_DueWhileClosed_IsSentAtNextStart_WithANotice_AndADateOfRelease"
-    },
-    {
-      "id": "csharp:ScheduledSendTests.ScheduledSend_FiresOnceAcrossRestarts",
-      "layer": "csharp-unit",
-      "suite": "ScheduledSendTests",
-      "name": "ScheduledSend_FiresOnceAcrossRestarts"
-    },
-    {
-      "id": "csharp:ScheduledSendTests.Undo_AfterRelease_IsTooLate",
-      "layer": "csharp-unit",
-      "suite": "ScheduledSendTests",
-      "name": "Undo_AfterRelease_IsTooLate"
-    },
-    {
-      "id": "csharp:ScheduledSendTests.Undo_BeforeSubmission_ReturnsTheDraft_AndNothingIsSent",
-      "layer": "csharp-unit",
-      "suite": "ScheduledSendTests",
-      "name": "Undo_BeforeSubmission_ReturnsTheDraft_AndNothingIsSent"
-    },
-    {
-      "id": "csharp:SchemaRuleTests.AddressDateKey_MustCopySearchKey",
-      "layer": "csharp-unit",
-      "suite": "SchemaRuleTests",
-      "name": "AddressDateKey_MustCopySearchKey"
-    },
-    {
-      "id": "csharp:SchemaRuleTests.BlobRelPath_MustBeDerivedFromTheDigest",
-      "layer": "csharp-unit",
-      "suite": "SchemaRuleTests",
-      "name": "BlobRelPath_MustBeDerivedFromTheDigest"
-    },
-    {
-      "id": "csharp:SchemaRuleTests.DeletingAMessage_QueuesItsIndexDelete_InTheSameTransaction",
-      "layer": "csharp-unit",
-      "suite": "SchemaRuleTests",
-      "name": "DeletingAMessage_QueuesItsIndexDelete_InTheSameTransaction"
-    },
-    {
-      "id": "csharp:SchemaRuleTests.FolderCounts_StayExact_ThroughInsertSeenMoveAndDelete",
-      "layer": "csharp-unit",
-      "suite": "SchemaRuleTests",
-      "name": "FolderCounts_StayExact_ThroughInsertSeenMoveAndDelete"
-    },
-    {
-      "id": "csharp:SchemaRuleTests.SearchKey_IsImmutable",
-      "layer": "csharp-unit",
-      "suite": "SchemaRuleTests",
-      "name": "SearchKey_IsImmutable"
-    },
-    {
-      "id": "csharp:SchemaRuleTests.SearchKey_IsUnique",
-      "layer": "csharp-unit",
-      "suite": "SchemaRuleTests",
-      "name": "SearchKey_IsUnique"
-    },
-    {
-      "id": "csharp:SealedBufferTests.CryptoResult_WithABufferThatCouldChange_IsAHelperFailure",
-      "layer": "csharp-unit",
-      "suite": "SealedBufferTests",
-      "name": "CryptoResult_WithABufferThatCouldChange_IsAHelperFailure"
-    },
-    {
-      "id": "csharp:SealedBufferTests.ImportEml_WithABufferThatCouldChange_Fails_AndTheEngineKeepsServing",
-      "layer": "csharp-unit",
-      "suite": "SealedBufferTests",
-      "name": "ImportEml_WithABufferThatCouldChange_Fails_AndTheEngineKeepsServing"
-    },
-    {
-      "id": "csharp:SealedBufferTests.TryRead_RefusesBuffersThatCouldChangeOrDoNotMatch",
-      "layer": "csharp-unit",
-      "suite": "SealedBufferTests",
-      "name": "TryRead_RefusesBuffersThatCouldChangeOrDoNotMatch"
-    },
-    {
-      "id": "csharp:SealedBufferTests.TryRead_ReturnsTheBytesOfAFullySealedBufferOfTheDeclaredSize",
-      "layer": "csharp-unit",
-      "suite": "SealedBufferTests",
-      "name": "TryRead_ReturnsTheBytesOfAFullySealedBufferOfTheDeclaredSize"
-    },
-    {
-      "id": "csharp:SearchDeletedDataTests.DeletedMessages_SearchTextCanaries_LeaveNoTrace",
-      "layer": "csharp-unit",
-      "suite": "SearchDeletedDataTests",
-      "name": "DeletedMessages_SearchTextCanaries_LeaveNoTrace"
-    },
-    {
-      "id": "csharp:SearchFeatureTests.AttachmentClassificationAndExtractedTextStorage",
-      "layer": "csharp-unit",
-      "suite": "SearchFeatureTests",
-      "name": "AttachmentClassificationAndExtractedTextStorage"
-    },
-    {
-      "id": "csharp:SearchFeatureTests.SaveUpdateReplayAndDeleteSearchFolder",
-      "layer": "csharp-unit",
-      "suite": "SearchFeatureTests",
-      "name": "SaveUpdateReplayAndDeleteSearchFolder"
-    },
-    {
-      "id": "csharp:SearchFeatureTests.ServerSearchCompilerCompilesBoundedAst",
-      "layer": "csharp-unit",
-      "suite": "SearchFeatureTests",
-      "name": "ServerSearchCompilerCompilesBoundedAst"
-    },
-    {
-      "id": "csharp:SearchFeatureTests.ServerSearchUnknownAccountFailsCleanly",
-      "layer": "csharp-unit",
-      "suite": "SearchFeatureTests",
-      "name": "ServerSearchUnknownAccountFailsCleanly"
-    },
-    {
-      "id": "csharp:SearchLinkTests.Decode_AcceptsInOrderIndexerBodies",
-      "layer": "csharp-unit",
-      "suite": "SearchLinkTests",
-      "name": "Decode_AcceptsInOrderIndexerBodies"
-    },
-    {
-      "id": "csharp:SearchLinkTests.Decode_RejectsBadFraming_VersionAndLimits",
-      "layer": "csharp-unit",
-      "suite": "SearchLinkTests",
-      "name": "Decode_RejectsBadFraming_VersionAndLimits"
-    },
-    {
-      "id": "csharp:SearchLinkTests.Decode_RejectsSeqGapsReplaysAndWrongDirection",
-      "layer": "csharp-unit",
-      "suite": "SearchLinkTests",
-      "name": "Decode_RejectsSeqGapsReplaysAndWrongDirection"
-    },
-    {
-      "id": "csharp:SearchLinkTests.Link_CorruptIndex_HelloCarriesRefusedDir_RebuildReasonCorrupt",
-      "layer": "csharp-unit",
-      "suite": "SearchLinkTests",
-      "name": "Link_CorruptIndex_HelloCarriesRefusedDir_RebuildReasonCorrupt"
-    },
-    {
-      "id": "csharp:SearchLinkTests.Link_EmptyIndex_RebuildReasonMissing_EventsPassDesktopRules",
-      "layer": "csharp-unit",
-      "suite": "SearchLinkTests",
-      "name": "Link_EmptyIndex_RebuildReasonMissing_EventsPassDesktopRules"
-    },
-    {
-      "id": "csharp:SearchLinkTests.Link_Reattach_ResendsFromCover",
-      "layer": "csharp-unit",
-      "suite": "SearchLinkTests",
-      "name": "Link_Reattach_ResendsFromCover"
-    },
-    {
-      "id": "csharp:SearchLinkTests.Link_Rebuild_BulkThenSwitch",
-      "layer": "csharp-unit",
-      "suite": "SearchLinkTests",
-      "name": "Link_Rebuild_BulkThenSwitch"
-    },
-    {
-      "id": "csharp:SearchLinkTests.Link_StreamsQueue_DeletesCovered_EmitsIndexCommitted_DropsOnViolation",
-      "layer": "csharp-unit",
-      "suite": "SearchLinkTests",
-      "name": "Link_StreamsQueue_DeletesCovered_EmitsIndexCommitted_DropsOnViolation"
-    },
-    {
-      "id": "csharp:SearchLinkTests.Link_UserRebuild_ReasonUser_IgnoredWhileRunning",
-      "layer": "csharp-unit",
-      "suite": "SearchLinkTests",
-      "name": "Link_UserRebuild_ReasonUser_IgnoredWhileRunning"
-    },
-    {
-      "id": "csharp:SearchTextTests.Batch_SplitsOversizeDocs_WithCont_AndMore",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "Batch_SplitsOversizeDocs_WithCont_AndMore"
-    },
-    {
-      "id": "csharp:SearchTextTests.Build_DocFromTables_WithHashes",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "Build_DocFromTables_WithHashes"
-    },
-    {
-      "id": "csharp:SearchTextTests.DeletingMessage_RemovesSearchText_QueuesDelete",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "DeletingMessage_RemovesSearchText_QueuesDelete"
-    },
-    {
-      "id": "csharp:SearchTextTests.EncodeDecode_RoundTrip_DeflateAboveThreshold",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "EncodeDecode_RoundTrip_DeflateAboveThreshold"
-    },
-    {
-      "id": "csharp:SearchTextTests.Fnv1a64_Vectors",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "Fnv1a64_Vectors"
-    },
-    {
-      "id": "csharp:SearchTextTests.RemoveGarbage_DropsLongTokensAndBase64Blocks_KeepsWords",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "RemoveGarbage_DropsLongTokensAndBase64Blocks_KeepsWords"
-    },
-    {
-      "id": "csharp:SearchTextTests.Rows_AttachedMessage_IsForwarded_InlinePgpNotIndexed",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "Rows_AttachedMessage_IsForwarded_InlinePgpNotIndexed"
-    },
-    {
-      "id": "csharp:SearchTextTests.Rows_CapAtOneMiB",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "Rows_CapAtOneMiB"
-    },
-    {
-      "id": "csharp:SearchTextTests.Rows_HtmlOnly_IndexesNothingFromHtml_AlternativeUsesPlain",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "Rows_HtmlOnly_IndexesNothingFromHtml_AlternativeUsesPlain"
-    },
-    {
-      "id": "csharp:SearchTextTests.Rows_PlainWithAttachmentAndLinks",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "Rows_PlainWithAttachmentAndLinks"
-    },
-    {
-      "id": "csharp:SearchTextTests.Segment_ForwardHeaders_GoToForwarded",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "Segment_ForwardHeaders_GoToForwarded"
-    },
-    {
-      "id": "csharp:SearchTextTests.Segment_OutlookHeaderBlockAndOriginalMessage_InReply",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "Segment_OutlookHeaderBlockAndOriginalMessage_InReply"
-    },
-    {
-      "id": "csharp:SearchTextTests.Segment_QuotedInsideForward_StaysQuoted",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "Segment_QuotedInsideForward_StaysQuoted"
-    },
-    {
-      "id": "csharp:SearchTextTests.Segment_QuotedLinesAndAttribution_GoToQuoted",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "Segment_QuotedLinesAndAttribution_GoToQuoted"
-    },
-    {
-      "id": "csharp:SearchTextTests.Segment_ShortSignatureAndMobileFooter_GoToQuoted_LongSignatureStays",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "Segment_ShortSignatureAndMobileFooter_GoToQuoted_LongSignatureStays"
-    },
-    {
-      "id": "csharp:SearchTextTests.Segment_WrappedAndLocalizedAttribution",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "Segment_WrappedAndLocalizedAttribution"
-    },
-    {
-      "id": "csharp:SearchTextTests.Store_HtmlOnly_RecordsPendingExtractState",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "Store_HtmlOnly_RecordsPendingExtractState"
-    },
-    {
-      "id": "csharp:SearchTextTests.Store_IsIdempotent_ReplacesRows_OneQueueRowPerCall",
-      "layer": "csharp-unit",
-      "suite": "SearchTextTests",
-      "name": "Store_IsIdempotent_ReplacesRows_OneQueueRowPerCall"
-    },
-    {
-      "id": "csharp:ServerTrustTestEnvTests.StampedMail_EnablingTrust_ClearsOnlyTheGenuineServerVerdicts_AndOffersTheJunkMoveBack",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTestEnvTests",
-      "name": "StampedMail_EnablingTrust_ClearsOnlyTheGenuineServerVerdicts_AndOffersTheJunkMoveBack"
-    },
-    {
-      "id": "csharp:ServerTrustTests.AmbiguousAuthor_OrServerDmarcFailure_ClearsNothing",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "AmbiguousAuthor_OrServerDmarcFailure_ClearsNothing"
-    },
-    {
-      "id": "csharp:ServerTrustTests.BackupMxStraightToTheMailstore_IsIgnored",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "BackupMxStraightToTheMailstore_IsIgnored"
-    },
-    {
-      "id": "csharp:ServerTrustTests.ForgedHandOffBelowTheRealEdge_IsIgnored",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "ForgedHandOffBelowTheRealEdge_IsIgnored"
-    },
-    {
-      "id": "csharp:ServerTrustTests.ForgedReceivedByALearnedHost_WithNoRealDeliveryLine_StaysFailed",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "ForgedReceivedByALearnedHost_WithNoRealDeliveryLine_StaysFailed"
-    },
-    {
-      "id": "csharp:ServerTrustTests.ForgedStampBelowTheDeliveryLine_FailsTheWalk_AndAStampWithoutAHandOffLinksNothing",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "ForgedStampBelowTheDeliveryLine_FailsTheWalk_AndAStampWithoutAHandOffLinksNothing"
-    },
-    {
-      "id": "csharp:ServerTrustTests.ForgedVerdictBelowTheDeliveryLine_WithTheSameId_IsIgnored",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "ForgedVerdictBelowTheDeliveryLine_WithTheSameId_IsIgnored"
-    },
-    {
-      "id": "csharp:ServerTrustTests.ForgedVerdictWithoutAnyServerStamp_IsIgnored",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "ForgedVerdictWithoutAnyServerStamp_IsIgnored"
-    },
-    {
-      "id": "csharp:ServerTrustTests.GenuineOwnerLayout_IsStillCleared",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "GenuineOwnerLayout_IsStillCleared"
-    },
-    {
-      "id": "csharp:ServerTrustTests.GenuineServerVerdict_AboveItsDeliveryLine_ClearsTheLocalFailure",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "GenuineServerVerdict_AboveItsDeliveryLine_ClearsTheLocalFailure"
-    },
-    {
-      "id": "csharp:ServerTrustTests.HeaderOnlySync_AndTemporaryLocalVerdicts_AreClearedToo",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "HeaderOnlySync_AndTemporaryLocalVerdicts_AreClearedToo"
-    },
-    {
-      "id": "csharp:ServerTrustTests.Hosts_ParseToBoundedPatterns",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "Hosts_ParseToBoundedPatterns"
-    },
-    {
-      "id": "csharp:ServerTrustTests.InternalAuthenticatedResubmission_IsIgnored",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "InternalAuthenticatedResubmission_IsIgnored"
-    },
-    {
-      "id": "csharp:ServerTrustTests.LookalikeOrForeignStampingHost_LinksNothing",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "LookalikeOrForeignStampingHost_LinksNothing"
-    },
-    {
-      "id": "csharp:ServerTrustTests.OnlyResultOk_CarriesALink_AndOnlyShippedEntriesLoad",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "OnlyResultOk_CarriesALink_AndOnlyShippedEntriesLoad"
-    },
-    {
-      "id": "csharp:ServerTrustTests.OtherCustomersSubmission_ForgedStampAndForgedStamperLine_IsIgnored",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "OtherCustomersSubmission_ForgedStampAndForgedStamperLine_IsIgnored"
-    },
-    {
-      "id": "csharp:ServerTrustTests.PinPoisoning_ByAnAttackerRelay_CannotBeTurnedOn",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "PinPoisoning_ByAnAttackerRelay_CannotBeTurnedOn"
-    },
-    {
-      "id": "csharp:ServerTrustTests.ProviderChain_NamesTheShippedProvider",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "ProviderChain_NamesTheShippedProvider"
-    },
-    {
-      "id": "csharp:ServerTrustTests.ResentFieldsAboveTheStamp_AreIgnored",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "ResentFieldsAboveTheStamp_AreIgnored"
-    },
-    {
-      "id": "csharp:ServerTrustTests.RotatedKeyOldMail_IsCleared",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "RotatedKeyOldMail_IsCleared"
-    },
-    {
-      "id": "csharp:ServerTrustTests.ServerFailure_NeverLowersALocalPass",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "ServerFailure_NeverLowersALocalPass"
-    },
-    {
-      "id": "csharp:ServerTrustTests.SettingOff_HasNoEffect",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "SettingOff_HasNoEffect"
-    },
-    {
-      "id": "csharp:ServerTrustTests.SpfOnlyPass_TheSaksCase_IsCleared_WhenAligned",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "SpfOnlyPass_TheSaksCase_IsCleared_WhenAligned"
-    },
-    {
-      "id": "csharp:ServerTrustTests.StampInTheMailServersOwnDomain_IsLinkedWithoutTheList",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "StampInTheMailServersOwnDomain_IsLinkedWithoutTheList"
-    },
-    {
-      "id": "csharp:ServerTrustTests.WrongAuthservId_IsIgnored",
-      "layer": "csharp-unit",
-      "suite": "ServerTrustTests",
-      "name": "WrongAuthservId_IsIgnored"
-    },
-    {
-      "id": "csharp:SignalRetryTests.AFailureThatNowPasses_ClearsItsDangerMarks_AndOffersItsMovesBack",
-      "layer": "csharp-unit",
-      "suite": "SignalRetryTests",
-      "name": "AFailureThatNowPasses_ClearsItsDangerMarks_AndOffersItsMovesBack"
-    },
-    {
-      "id": "csharp:SignalRetryTests.NextRetry_StartsAtOneHour_Doubles_CapsAt24h_AndGivesUpAfter7Days",
-      "layer": "csharp-unit",
-      "suite": "SignalRetryTests",
-      "name": "NextRetry_StartsAtOneHour_Doubles_CapsAt24h_AndGivesUpAfter7Days"
-    },
-    {
-      "id": "csharp:SignalRetryTests.RecheckMarkedRows_AreDueWhateverTheirSchedule_AndStoringAVerdictClearsTheMark",
-      "layer": "csharp-unit",
-      "suite": "SignalRetryTests",
-      "name": "RecheckMarkedRows_AreDueWhateverTheirSchedule_AndStoringAVerdictClearsTheMark"
-    },
-    {
-      "id": "csharp:SignalRetryTests.StoringVerdicts_KeepsTheSchedule_AndOnlyDueRowsAreRetried",
-      "layer": "csharp-unit",
-      "suite": "SignalRetryTests",
-      "name": "StoringVerdicts_KeepsTheSchedule_AndOnlyDueRowsAreRetried"
-    },
-    {
-      "id": "csharp:SignalsApacheTests.ApacheListMail_LocalDkimPassRate",
-      "layer": "csharp-unit",
-      "suite": "SignalsApacheTests",
-      "name": "ApacheListMail_LocalDkimPassRate"
-    },
-    {
-      "id": "csharp:SignalsTests.ArcSealerDkimFixtures_MatchTheSpikeVerdicts",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "ArcSealerDkimFixtures_MatchTheSpikeVerdicts"
-    },
-    {
-      "id": "csharp:SignalsTests.AttackerSealedArc_NeverUpgrades",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "AttackerSealedArc_NeverUpgrades"
-    },
-    {
-      "id": "csharp:SignalsTests.BadSelector_IsNotAskedAndCannotTurnFailedIntoTemporary",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "BadSelector_IsNotAskedAndCannotTurnFailedIntoTemporary"
-    },
-    {
-      "id": "csharp:SignalsTests.Cache_WarmPassAsksNothingAndTemporaryAnswersAreNeverPersisted",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "Cache_WarmPassAsksNothingAndTemporaryAnswersAreNeverPersisted"
-    },
-    {
-      "id": "csharp:SignalsTests.Cost_PerMessageComputeOnTheFixtures",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "Cost_PerMessageComputeOnTheFixtures"
-    },
-    {
-      "id": "csharp:SignalsTests.DkimAotFixtures_MatchTheSpikeVerdicts",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "DkimAotFixtures_MatchTheSpikeVerdicts"
-    },
-    {
-      "id": "csharp:SignalsTests.DkimBodyLength_BareLfHeadersWithTrailingCrlf_RejectsTruncatedLTag",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "DkimBodyLength_BareLfHeadersWithTrailingCrlf_RejectsTruncatedLTag"
-    },
-    {
-      "id": "csharp:SignalsTests.FamilySafetyCues_MatchScamsAndSkipBenignFamilyMail",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "FamilySafetyCues_MatchScamsAndSkipBenignFamilyMail"
-    },
-    {
-      "id": "csharp:SignalsTests.ForgedArh_IsNeverTrustedWithoutTheServersStamp",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "ForgedArh_IsNeverTrustedWithoutTheServersStamp"
-    },
-    {
-      "id": "csharp:SignalsTests.GmailPolicy_ShipsGoogleArcSealer_AndNeverTrustsPlainAuthenticationResults",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "GmailPolicy_ShipsGoogleArcSealer_AndNeverTrustsPlainAuthenticationResults"
-    },
-    {
-      "id": "csharp:SignalsTests.HeaderOnly_MatchesTheSpikeHeaderOnlyVerdicts",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "HeaderOnly_MatchesTheSpikeHeaderOnlyVerdicts"
-    },
-    {
-      "id": "csharp:SignalsTests.HostileInput_NeverThrows",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "HostileInput_NeverThrows"
-    },
-    {
-      "id": "csharp:SignalsTests.KeyGone_DependsOnTheAgeAtFirstSync",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "KeyGone_DependsOnTheAgeAtFirstSync"
-    },
-    {
-      "id": "csharp:SignalsTests.LengthTagNotCoveringTheBody_DoesNotCount",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "LengthTagNotCoveringTheBody_DoesNotCount"
-    },
-    {
-      "id": "csharp:SignalsTests.PrimeModulusKey_IsRejected",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "PrimeModulusKey_IsRejected"
-    },
-    {
-      "id": "csharp:SignalsTests.ProviderVerdictFixtures_MatchTheSpikeAuthVerdicts",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "ProviderVerdictFixtures_MatchTheSpikeAuthVerdicts"
-    },
-    {
-      "id": "csharp:SignalsTests.ProviderVerdicts_MatchTheSpikeRecords",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "ProviderVerdicts_MatchTheSpikeRecords"
-    },
-    {
-      "id": "csharp:SignalsTests.Record_IsBoundedAndVersioned",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "Record_IsBoundedAndVersioned"
-    },
-    {
-      "id": "csharp:SignalsTests.ServfailOnTheKey_IsNoneTemporaryNeverFailed",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "ServfailOnTheKey_IsNoneTemporaryNeverFailed"
-    },
-    {
-      "id": "csharp:SignalsTests.SigningHistory_LearnedLater_FlipsEarlierUnsignedRows_AndPreHistoryMailStaysNone",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "SigningHistory_LearnedLater_FlipsEarlierUnsignedRows_AndPreHistoryMailStaysNone"
-    },
-    {
-      "id": "csharp:SignalsTests.Store_WritesTheMessageSignalsRow",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "Store_WritesTheMessageSignalsRow"
-    },
-    {
-      "id": "csharp:SignalsTests.TwoFrom_IsFailed",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "TwoFrom_IsFailed"
-    },
-    {
-      "id": "csharp:SignalsTests.UnsignedSpoof_OfASigningDomain_IsFailed_WithoutHistory_None",
-      "layer": "csharp-unit",
-      "suite": "SignalsTests",
-      "name": "UnsignedSpoof_OfASigningDomain_IsFailed_WithoutHistory_None"
-    },
-    {
-      "id": "csharp:StreamBodyTests.Spool_OwnerOnlyHashedReadableAdoptedOrRemoved",
-      "layer": "csharp-unit",
-      "suite": "StreamBodyTests",
-      "name": "Spool_OwnerOnlyHashedReadableAdoptedOrRemoved"
-    },
-    {
-      "id": "csharp:StreamBodyTests.StreamedBlobWrite_EqualsSpanWrite_RestartAndFailureLeaveNothing",
-      "layer": "csharp-unit",
-      "suite": "StreamBodyTests",
-      "name": "StreamedBlobWrite_EqualsSpanWrite_RestartAndFailureLeaveNothing"
-    },
-    {
-      "id": "csharp:StreamBodyTests.TextContent_IsTextPartText",
-      "layer": "csharp-unit",
-      "suite": "StreamBodyTests",
-      "name": "TextContent_IsTextPartText"
-    },
-    {
-      "id": "csharp:StreamBodyTests.TextContent_PrefixOfALargePart_IsTheStartOfItsText",
-      "layer": "csharp-unit",
-      "suite": "StreamBodyTests",
-      "name": "TextContent_PrefixOfALargePart_IsTheStartOfItsText"
-    },
-    {
-      "id": "csharp:StreamBodyTests.Zip_IsListedFromTheTailOfItsDecodedStream",
-      "layer": "csharp-unit",
-      "suite": "StreamBodyTests",
-      "name": "Zip_IsListedFromTheTailOfItsDecodedStream"
-    },
-    {
-      "id": "csharp:StreamSendTestEnvTests.Send_12MB_On587_IsRefusedWith552ForTheMessage",
-      "layer": "csharp-unit",
-      "suite": "StreamSendTestEnvTests",
-      "name": "Send_12MB_On587_IsRefusedWith552ForTheMessage"
-    },
-    {
-      "id": "csharp:StreamSendTestEnvTests.Send_200MB_Through465_StreamsWithBoundedMemory_AndOneSentCopy",
-      "layer": "csharp-unit",
-      "suite": "StreamSendTestEnvTests",
-      "name": "Send_200MB_Through465_StreamsWithBoundedMemory_AndOneSentCopy"
-    },
-    {
-      "id": "csharp:StreamSendTests.Attach_RefusesAChangedFile_AndOneOverTheLimit_LeavingNothing",
-      "layer": "csharp-unit",
-      "suite": "StreamSendTests",
-      "name": "Attach_RefusesAChangedFile_AndOneOverTheLimit_LeavingNothing"
-    },
-    {
-      "id": "csharp:StreamSendTests.Attachment_IsCopiedOnceWhenAttached_AutosaveCarriesOnlyTheBody_AndTheWireStreamsIt",
-      "layer": "csharp-unit",
-      "suite": "StreamSendTests",
-      "name": "Attachment_IsCopiedOnceWhenAttached_AutosaveCarriesOnlyTheBody_AndTheWireStreamsIt"
-    },
-    {
-      "id": "csharp:StreamSendTests.Chunking_ConnectionLostAfterTheWholeChunk_IsDeliveryAmbiguous",
-      "layer": "csharp-unit",
-      "suite": "StreamSendTests",
-      "name": "Chunking_ConnectionLostAfterTheWholeChunk_IsDeliveryAmbiguous"
-    },
-    {
-      "id": "csharp:StreamSendTests.Chunking_ConnectionLostInsideTheChunk_IsRetried_NotAmbiguous",
-      "layer": "csharp-unit",
-      "suite": "StreamSendTests",
-      "name": "Chunking_ConnectionLostInsideTheChunk_IsRetried_NotAmbiguous"
-    },
-    {
-      "id": "csharp:StreamSendTests.Chunking_SendsOneBdatChunkOfTheExactWire_WithoutBinaryMime",
-      "layer": "csharp-unit",
-      "suite": "StreamSendTests",
-      "name": "Chunking_SendsOneBdatChunkOfTheExactWire_WithoutBinaryMime"
-    },
-    {
-      "id": "csharp:StreamSendTests.FutureRelease_SubmitsImmediatelyWithHoldUntil_AndFallsBackLocallyWhenUnsupported",
-      "layer": "csharp-unit",
-      "suite": "StreamSendTests",
-      "name": "FutureRelease_SubmitsImmediatelyWithHoldUntil_AndFallsBackLocallyWhenUnsupported"
-    },
-    {
-      "id": "csharp:StreamSendTests.RemovedAttachment_IsReleasedAtTheNextSave_AndDiscardReleasesTheRest",
-      "layer": "csharp-unit",
-      "suite": "StreamSendTests",
-      "name": "RemovedAttachment_IsReleasedAtTheNextSave_AndDiscardReleasesTheRest"
-    },
-    {
-      "id": "csharp:StreamSendTests.RequireTls_SendsParameterWhenAdvertised_AndFailsClosedWhenUnsupported",
-      "layer": "csharp-unit",
-      "suite": "StreamSendTests",
-      "name": "RequireTls_SendsParameterWhenAdvertised_AndFailsClosedWhenUnsupported"
-    },
-    {
-      "id": "csharp:StreamSendTests.ScheduledSend_ReleasesWithItsAttachments_ThenReleasesThem",
-      "layer": "csharp-unit",
-      "suite": "StreamSendTests",
-      "name": "ScheduledSend_ReleasesWithItsAttachments_ThenReleasesThem"
-    },
-    {
-      "id": "csharp:StreamSendTests.WithoutTheFreeDisk_AttachAndQueueSendAreRefused_NamingTheSpaceNeeded",
-      "layer": "csharp-unit",
-      "suite": "StreamSendTests",
-      "name": "WithoutTheFreeDisk_AttachAndQueueSendAreRefused_NamingTheSpaceNeeded"
-    },
-    {
-      "id": "csharp:StructureTests.AFromLineMimeKitCannotRead_FlagsInvalidFromAndPopulatesDisplayedSender",
-      "layer": "csharp-unit",
-      "suite": "StructureTests",
-      "name": "AFromLineMimeKitCannotRead_FlagsInvalidFromAndPopulatesDisplayedSender"
-    },
-    {
-      "id": "csharp:StructureTests.Backfill_AddsTheStructureFactsToVersion2Records",
-      "layer": "csharp-unit",
-      "suite": "StructureTests",
-      "name": "Backfill_AddsTheStructureFactsToVersion2Records"
-    },
-    {
-      "id": "csharp:StructureTests.Classification_IsTheNotesSet",
-      "layer": "csharp-unit",
-      "suite": "StructureTests",
-      "name": "Classification_IsTheNotesSet"
-    },
-    {
-      "id": "csharp:StructureTests.EachTrickGroup_IsRecordedInTheMessageItself",
-      "layer": "csharp-unit",
-      "suite": "StructureTests",
-      "name": "EachTrickGroup_IsRecordedInTheMessageItself"
-    },
-    {
-      "id": "csharp:StructureTests.Factory_LimitsTheDepthTo32",
-      "layer": "csharp-unit",
-      "suite": "StructureTests",
-      "name": "Factory_LimitsTheDepthTo32"
-    },
-    {
-      "id": "csharp:StructureTests.ForwardedMessage_IsFlagged_AsInsideAnAttachedEmail",
-      "layer": "csharp-unit",
-      "suite": "StructureTests",
-      "name": "ForwardedMessage_IsFlagged_AsInsideAnAttachedEmail"
-    },
-    {
-      "id": "csharp:StructureTests.FromLineTricks_AreRecordedInTheMessageItself",
-      "layer": "csharp-unit",
-      "suite": "StructureTests",
-      "name": "FromLineTricks_AreRecordedInTheMessageItself"
-    },
-    {
-      "id": "csharp:StructureTests.RepeatedReturnPath_StaysSilent",
-      "layer": "csharp-unit",
-      "suite": "StructureTests",
-      "name": "RepeatedReturnPath_StaysSilent"
-    },
-    {
-      "id": "csharp:StructureTests.RepeatedSubject_IsRecordedAndDeduplicatedWithInvalidHeader",
-      "layer": "csharp-unit",
-      "suite": "StructureTests",
-      "name": "RepeatedSubject_IsRecordedAndDeduplicatedWithInvalidHeader"
-    },
-    {
-      "id": "csharp:StructureTests.SameTrick_InBothPlaces_IsRecordedInBoth",
-      "layer": "csharp-unit",
-      "suite": "StructureTests",
-      "name": "SameTrick_InBothPlaces_IsRecordedInBoth"
-    },
-    {
-      "id": "csharp:StructureTests.Sloppiness_StaysSilent",
-      "layer": "csharp-unit",
-      "suite": "StructureTests",
-      "name": "Sloppiness_StaysSilent"
-    },
-    {
-      "id": "csharp:StructureTests.Truncated_WhenMoreTricksThanTheListKeeps",
-      "layer": "csharp-unit",
-      "suite": "StructureTests",
-      "name": "Truncated_WhenMoreTricksThanTheListKeeps"
-    },
-    {
-      "id": "csharp:StructureTests.TwoFromLines_AreRepeatedFromOnly",
-      "layer": "csharp-unit",
-      "suite": "StructureTests",
-      "name": "TwoFromLines_AreRepeatedFromOnly"
-    },
-    {
-      "id": "csharp:SyncCommandTests.CreateAccount_IsIdempotent_UsesTheOpUuid_AndWritesIdentities",
-      "layer": "csharp-unit",
-      "suite": "SyncCommandTests",
-      "name": "CreateAccount_IsIdempotent_UsesTheOpUuid_AndWritesIdentities"
-    },
-    {
-      "id": "csharp:SyncCommandTests.Replies_ForUnknownRequests_AreDropped_AndTheirDescriptorClosed",
-      "layer": "csharp-unit",
-      "suite": "SyncCommandTests",
-      "name": "Replies_ForUnknownRequests_AreDropped_AndTheirDescriptorClosed"
-    },
-    {
-      "id": "csharp:SyncCommandTests.Socket_Ok_WithoutItsDescriptor_IsAProtocolViolation_AndARefusalWithOne_Too",
-      "layer": "csharp-unit",
-      "suite": "SyncCommandTests",
-      "name": "Socket_Ok_WithoutItsDescriptor_IsAProtocolViolation_AndARefusalWithOne_Too"
-    },
-    {
-      "id": "csharp:SyncCommandTests.StartSync_ForAnUnknownAccount_IsAnsweredFailed",
-      "layer": "csharp-unit",
-      "suite": "SyncCommandTests",
-      "name": "StartSync_ForAnUnknownAccount_IsAnsweredFailed"
-    },
-    {
-      "id": "csharp:SyncTests.Gmail_FolderSizeLimit_IsDetected",
-      "layer": "csharp-unit",
-      "suite": "SyncTests",
-      "name": "Gmail_FolderSizeLimit_IsDetected"
-    },
-    {
-      "id": "csharp:SyncTests.Gmail_HiddenAllMail_FallsBackPerFolder_WithTheNotice",
-      "layer": "csharp-unit",
-      "suite": "SyncTests",
-      "name": "Gmail_HiddenAllMail_FallsBackPerFolder_WithTheNotice"
-    },
-    {
-      "id": "csharp:SyncTests.Gmail_NativeMode_ThreeRealFolders_LabelViews_AndLocalFirstAutoJunk",
-      "layer": "csharp-unit",
-      "suite": "SyncTests",
-      "name": "Gmail_NativeMode_ThreeRealFolders_LabelViews_AndLocalFirstAutoJunk"
-    },
-    {
-      "id": "csharp:SyncTests.Incremental_AfterASecondClientChangesFlagsMovesDeletesAndAppends_LocalEqualsServer",
-      "layer": "csharp-unit",
-      "suite": "SyncTests",
-      "name": "Incremental_AfterASecondClientChangesFlagsMovesDeletesAndAppends_LocalEqualsServer"
-    },
-    {
-      "id": "csharp:SyncTests.InitialSync_BigEnronUser_Numbers",
-      "layer": "csharp-unit",
-      "suite": "SyncTests",
-      "name": "InitialSync_BigEnronUser_Numbers"
-    },
-    {
-      "id": "csharp:SyncTests.InitialSync_SmallEnronUser_MatchesTheServer_WithBodiesSignalsAndSearchRows",
-      "layer": "csharp-unit",
-      "suite": "SyncTests",
-      "name": "InitialSync_SmallEnronUser_MatchesTheServer_WithBodiesSignalsAndSearchRows"
-    },
-    {
-      "id": "csharp:SyncTests.JournalReplay_ChainedOfflineMoves_AndADeleteAfterAMove_ReachTheServer",
-      "layer": "csharp-unit",
-      "suite": "SyncTests",
-      "name": "JournalReplay_ChainedOfflineMoves_AndADeleteAfterAMove_ReachTheServer"
-    },
-    {
-      "id": "csharp:SyncTests.JournalReplay_ReconcilesAmbiguousMoves_WithEvidence",
-      "layer": "csharp-unit",
-      "suite": "SyncTests",
-      "name": "JournalReplay_ReconcilesAmbiguousMoves_WithEvidence"
-    },
-    {
-      "id": "csharp:SyncTests.JournalReplay_TagsAsKeywords_AndServerFolderCreate",
-      "layer": "csharp-unit",
-      "suite": "SyncTests",
-      "name": "JournalReplay_TagsAsKeywords_AndServerFolderCreate"
-    },
-    {
-      "id": "csharp:SyncTests.KillAndRestart_MidSync_ResumesExactly",
-      "layer": "csharp-unit",
-      "suite": "SyncTests",
-      "name": "KillAndRestart_MidSync_ResumesExactly"
-    },
-    {
-      "id": "csharp:SyncTests.NoChangePass_RetriesOnlyDueTemporaryVerdicts_AndAsksNoTxt",
-      "layer": "csharp-unit",
-      "suite": "SyncTests",
-      "name": "NoChangePass_RetriesOnlyDueTemporaryVerdicts_AndAsksNoTxt"
-    },
-    {
-      "id": "csharp:SyncTests.SocketRefusal_GoesOffline_ThenRecovers",
-      "layer": "csharp-unit",
-      "suite": "SyncTests",
-      "name": "SocketRefusal_GoesOffline_ThenRecovers"
-    },
-    {
-      "id": "csharp:SyncTests.UidValidityChange_ResyncsKeepingIdentity_AndRebasesThePendingOperation",
-      "layer": "csharp-unit",
-      "suite": "SyncTests",
-      "name": "UidValidityChange_ResyncsKeepingIdentity_AndRebasesThePendingOperation"
-    },
-    {
-      "id": "csharp:TnefBytes.Fixture_DecodesBodyAndAttachments",
-      "layer": "csharp-unit",
-      "suite": "TnefBytes",
-      "name": "Fixture_DecodesBodyAndAttachments"
-    },
-    {
-      "id": "csharp:TnefBytes.Hostile_IsBoundedAndNeverThrows",
-      "layer": "csharp-unit",
-      "suite": "TnefBytes",
-      "name": "Hostile_IsBoundedAndNeverThrows"
-    },
-    {
-      "id": "csharp:TnefBytes.Import_OfAPartialWinmailDat_StoresItsItems_AndMarksTheContainer",
-      "layer": "csharp-unit",
-      "suite": "TnefBytes",
-      "name": "Import_OfAPartialWinmailDat_StoresItsItems_AndMarksTheContainer"
-    },
-    {
-      "id": "csharp:TnefBytes.Import_StoresExtractedParts_AndDeleteScrubsThem",
-      "layer": "csharp-unit",
-      "suite": "TnefBytes",
-      "name": "Import_StoresExtractedParts_AndDeleteScrubsThem"
-    },
-    {
-      "id": "csharp:TnefBytes.ManyAttachments_StopAtTheLimit",
-      "layer": "csharp-unit",
-      "suite": "TnefBytes",
-      "name": "ManyAttachments_StopAtTheLimit"
-    },
-    {
-      "id": "csharp:TnefBytes.RealOutlookSamples_Decode",
-      "layer": "csharp-unit",
-      "suite": "TnefBytes",
-      "name": "RealOutlookSamples_Decode"
-    },
-    {
-      "id": "csharp:TnefBytes.TruncatedStream_KeepsTheReadableItems_AndSaysSomeAreMissing",
-      "layer": "csharp-unit",
-      "suite": "TnefBytes",
-      "name": "TruncatedStream_KeepsTheReadableItems_AndSaysSomeAreMissing"
-    },
-    {
-      "id": "csharp:VcardTests.ExportThenImportAddsNothing",
-      "layer": "csharp-unit",
-      "suite": "VcardTests",
-      "name": "ExportThenImportAddsNothing"
-    },
-    {
-      "id": "csharp:VcardTests.ImportAddsMergesAndSkipsThenReplaysAsDuplicate",
-      "layer": "csharp-unit",
-      "suite": "VcardTests",
-      "name": "ImportAddsMergesAndSkipsThenReplaysAsDuplicate"
-    },
-    {
-      "id": "csharp:VcardTests.OversizedPhotoIsUnusableWithoutBeingHeld",
-      "layer": "csharp-unit",
-      "suite": "VcardTests",
-      "name": "OversizedPhotoIsUnusableWithoutBeingHeld"
-    },
-    {
-      "id": "csharp:VcardTests.PhotoIsASpanOfItsBase64AndUrlsAreUnusable",
-      "layer": "csharp-unit",
-      "suite": "VcardTests",
-      "name": "PhotoIsASpanOfItsBase64AndUrlsAreUnusable"
-    },
-    {
-      "id": "csharp:VcardTests.ReadsVersions3And4FoldedWithLabelsAndNames",
-      "layer": "csharp-unit",
-      "suite": "VcardTests",
-      "name": "ReadsVersions3And4FoldedWithLabelsAndNames"
-    },
-    {
-      "id": "csharp:for.EngineDiesAgainDuringAnotherMessage_WhileTheFirstIsHeld_NextStartReleasesTheHoldAndHoldsNone",
-      "layer": "csharp-unit",
-      "suite": "for",
-      "name": "EngineDiesAgainDuringAnotherMessage_WhileTheFirstIsHeld_NextStartReleasesTheHoldAndHoldsNone"
-    },
-    {
-      "id": "csharp:for.EngineDiesDuringASyncParse_RestartHoldsThatMessage_AndSyncCompletes",
-      "layer": "csharp-unit",
-      "suite": "for",
-      "name": "EngineDiesDuringASyncParse_RestartHoldsThatMessage_AndSyncCompletes"
-    },
-    {
-      "id": "csharp:for.EngineDiesDuringSmimeVerification_NextStartHoldsTheMessage_UntilTheUserRetries",
-      "layer": "csharp-unit",
-      "suite": "for",
-      "name": "EngineDiesDuringSmimeVerification_NextStartHoldsTheMessage_UntilTheUserRetries"
-    },
-    {
-      "id": "csharp:for.SmimeVerificationHangs_PastItsDeadline_TheMessageIsHeldAtOnce",
-      "layer": "csharp-unit",
-      "suite": "for",
-      "name": "SmimeVerificationHangs_PastItsDeadline_TheMessageIsHeldAtOnce"
-    },
-    {
-      "id": "csharp:go.SealedFrame_CommandJustOverTheRecordLimit_IsDecodedWithItsDescriptors",
-      "layer": "csharp-unit",
-      "suite": "go",
-      "name": "SealedFrame_CommandJustOverTheRecordLimit_IsDecodedWithItsDescriptors"
-    },
-    {
-      "id": "csharp:go.SealedFrame_CommandOfMaxFrame_IsDecodedWithItsDescriptors",
-      "layer": "csharp-unit",
-      "suite": "go",
-      "name": "SealedFrame_CommandOfMaxFrame_IsDecodedWithItsDescriptors"
-    },
-    {
-      "id": "csharp:go.SealedFrame_DescriptorThatIsNotAMemfd_IsRejected",
-      "layer": "csharp-unit",
-      "suite": "go",
-      "name": "SealedFrame_DescriptorThatIsNotAMemfd_IsRejected"
-    },
-    {
-      "id": "csharp:go.SealedFrame_InnerCommandThatBreaksTheRules_IsRejected",
-      "layer": "csharp-unit",
-      "suite": "go",
-      "name": "SealedFrame_InnerCommandThatBreaksTheRules_IsRejected"
-    },
-    {
-      "id": "csharp:go.SealedFrame_LenOutOfBounds_IsRejected",
-      "layer": "csharp-unit",
-      "suite": "go",
-      "name": "SealedFrame_LenOutOfBounds_IsRejected"
-    },
-    {
-      "id": "csharp:go.SealedFrame_SizeOtherThanLen_IsRejected",
-      "layer": "csharp-unit",
-      "suite": "go",
-      "name": "SealedFrame_SizeOtherThanLen_IsRejected"
-    },
-    {
-      "id": "csharp:go.SealedFrame_UnsealedOrPartlySealedMemfd_IsRejected",
-      "layer": "csharp-unit",
-      "suite": "go",
-      "name": "SealedFrame_UnsealedOrPartlySealedMemfd_IsRejected"
-    },
-    {
-      "id": "csharp:go.SealedFrame_WithoutDescriptor_IsRejected",
-      "layer": "csharp-unit",
-      "suite": "go",
-      "name": "SealedFrame_WithoutDescriptor_IsRejected"
-    },
-    {
-      "id": "csharp:go.Send_FailurePartWayThroughAFrame_LeavesTheChannelUnusable",
-      "layer": "csharp-unit",
-      "suite": "go",
-      "name": "Send_FailurePartWayThroughAFrame_LeavesTheChannelUnusable"
-    },
-    {
-      "id": "csharp:go.Send_FrameOneByteOverTheRecordLimit_GoesAsTwoRecords",
-      "layer": "csharp-unit",
-      "suite": "go",
-      "name": "Send_FrameOneByteOverTheRecordLimit_GoesAsTwoRecords"
-    },
-    {
-      "id": "csharp:go.Send_MaxFramePayload_GoesAsFullRecordsAndOneRemainder",
-      "layer": "csharp-unit",
-      "suite": "go",
-      "name": "Send_MaxFramePayload_GoesAsFullRecordsAndOneRemainder"
-    },
-    {
-      "id": "csharp:go.Send_OversizePayload_IsRefusedBeforeSendingWithoutConsumingASeq",
-      "layer": "csharp-unit",
-      "suite": "go",
-      "name": "Send_OversizePayload_IsRefusedBeforeSendingWithoutConsumingASeq"
-    },
-    {
-      "id": "csharp:go.TryDecodeSealedCommand_NamesWhatIsWrong",
-      "layer": "csharp-unit",
-      "suite": "go",
-      "name": "TryDecodeSealedCommand_NamesWhatIsWrong"
-    },
-    {
-      "id": "csharp:is.AnsweredUnsignedMail_TeachesBaseline_UnansweredSpoofStillDoesNot",
-      "layer": "csharp-unit",
-      "suite": "is",
-      "name": "AnsweredUnsignedMail_TeachesBaseline_UnansweredSpoofStillDoesNot"
-    },
-    {
-      "id": "csharp:is.BankIds_IbanChecked_KeywordAnchored",
-      "layer": "csharp-unit",
-      "suite": "is",
-      "name": "BankIds_IbanChecked_KeywordAnchored"
-    },
-    {
-      "id": "csharp:is.Changes_ArePerSet",
-      "layer": "csharp-unit",
-      "suite": "is",
-      "name": "Changes_ArePerSet"
-    },
-    {
-      "id": "csharp:is.EstablishedSenders_SurviveOneShotEvictionFlood",
-      "layer": "csharp-unit",
-      "suite": "is",
-      "name": "EstablishedSenders_SurviveOneShotEvictionFlood"
-    },
-    {
-      "id": "csharp:is.FirstMessage_IsNotCompared_AndCountsPriorMessages",
-      "layer": "csharp-unit",
-      "suite": "is",
-      "name": "FirstMessage_IsNotCompared_AndCountsPriorMessages"
-    },
-    {
-      "id": "csharp:is.OlderMessage_IsLearnedButNotCompared",
-      "layer": "csharp-unit",
-      "suite": "is",
-      "name": "OlderMessage_IsLearnedButNotCompared"
-    },
-    {
-      "id": "csharp:is.PruneOrphans_RemovesDeletedSenderMetadata",
-      "layer": "csharp-unit",
-      "suite": "is",
-      "name": "PruneOrphans_RemovesDeletedSenderMetadata"
-    },
-    {
-      "id": "csharp:is.ReplyToEqualToFrom_IsNoChange",
-      "layer": "csharp-unit",
-      "suite": "is",
-      "name": "ReplyToEqualToFrom_IsNoChange"
-    },
-    {
-      "id": "csharp:is.Senders_AreCappedPerAccount_LeastRecentlySeenFirst",
-      "layer": "csharp-unit",
-      "suite": "is",
-      "name": "Senders_AreCappedPerAccount_LeastRecentlySeenFirst"
-    },
-    {
-      "id": "csharp:is.Sets_AreCapped_AndRoundTrip",
-      "layer": "csharp-unit",
-      "suite": "is",
-      "name": "Sets_AreCapped_AndRoundTrip"
-    },
-    {
-      "id": "csharp:is.StoredAgain_KeepsTheFirstComparison_AndCountsOnce",
-      "layer": "csharp-unit",
-      "suite": "is",
-      "name": "StoredAgain_KeepsTheFirstComparison_AndCountsOnce"
-    },
-    {
-      "id": "csharp:is.UnverifiedOrJunkMail_ComparesWithoutTeachingBaseline",
-      "layer": "csharp-unit",
-      "suite": "is",
-      "name": "UnverifiedOrJunkMail_ComparesWithoutTeachingBaseline"
-    },
-    {
-      "id": "csharp:is.UserContentHosts_CompareByFullHost",
-      "layer": "csharp-unit",
-      "suite": "is",
-      "name": "UserContentHosts_CompareByFullHost"
-    },
-    {
-      "id": "csharp:length.Bench_ComputesSignals",
-      "layer": "csharp-unit",
-      "suite": "length",
-      "name": "Bench_ComputesSignals"
-    },
-    {
-      "id": "csharp:version.HiddenCounts_PerReason_TheFirstReasonInHiddenCountsOrderWins",
-      "layer": "csharp-unit",
-      "suite": "version",
-      "name": "HiddenCounts_PerReason_TheFirstReasonInHiddenCountsOrderWins"
-    },
-    {
-      "id": "csharp:version.HiddenCounts_PlainTextOnly_AreZero",
-      "layer": "csharp-unit",
-      "suite": "version",
-      "name": "HiddenCounts_PlainTextOnly_AreZero"
-    },
-    {
-      "id": "csharp:version.HiddenText_AFlattenedNestedRule_EndsTheStyleAttribute",
-      "layer": "csharp-unit",
-      "suite": "version",
-      "name": "HiddenText_AFlattenedNestedRule_EndsTheStyleAttribute"
-    },
-    {
-      "id": "csharp:version.HiddenText_APreheaderAndAResponsiveCopy_RepeatingTheBody_CountOnlyWordsTheBodyLacks",
-      "layer": "csharp-unit",
-      "suite": "version",
-      "name": "HiddenText_APreheaderAndAResponsiveCopy_RepeatingTheBody_CountOnlyWordsTheBodyLacks"
-    },
-    {
-      "id": "csharp:version.HiddenText_AZeroHeight_HidesOnlyWhenItClips_AndNeverATableBox",
-      "layer": "csharp-unit",
-      "suite": "version",
-      "name": "HiddenText_AZeroHeight_HidesOnlyWhenItClips_AndNeverATableBox"
-    },
-    {
-      "id": "csharp:version.HiddenText_FillerAndARepeatedCopyOfTheLure_CountWhole",
-      "layer": "csharp-unit",
-      "suite": "version",
-      "name": "HiddenText_FillerAndARepeatedCopyOfTheLure_CountWhole"
-    },
-    {
-      "id": "csharp:version.HiddenText_FontSizeZeroWrapper_ColumnsWithTheirOwnSize_AreVisible",
-      "layer": "csharp-unit",
-      "suite": "version",
-      "name": "HiddenText_FontSizeZeroWrapper_ColumnsWithTheirOwnSize_AreVisible"
-    },
-    {
-      "id": "csharp:version.HiddenText_FontSizeZero_ARelativeOrInvalidChildSize_StaysHidden",
-      "layer": "csharp-unit",
-      "suite": "version",
-      "name": "HiddenText_FontSizeZero_ARelativeOrInvalidChildSize_StaysHidden"
-    },
-    {
-      "id": "csharp:version.HiddenText_VisibilityVisibleChild_IsVisible_AndAnImportantDeclarationWins",
-      "layer": "csharp-unit",
-      "suite": "version",
-      "name": "HiddenText_VisibilityVisibleChild_IsVisible_AndAnImportantDeclarationWins"
-    },
-    {
-      "id": "csharp:version.Links_AnchorsInDocumentOrder_ThenPlainOnlyUrls_OneEntryPerHref",
-      "layer": "csharp-unit",
-      "suite": "version",
-      "name": "Links_AnchorsInDocumentOrder_ThenPlainOnlyUrls_OneEntryPerHref"
-    },
-    {
-      "id": "csharp:version.Links_HiddenTextInsideAnAnchor_IsCountedPerReason_AndLeftOutOfItsText",
-      "layer": "csharp-unit",
-      "suite": "version",
-      "name": "Links_HiddenTextInsideAnAnchor_IsCountedPerReason_AndLeftOutOfItsText"
-    },
-    {
-      "id": "csharp:version.Links_KeepTheRawHrefOfTheFirstOccurrence_DedupedByCanonicalUrl",
-      "layer": "csharp-unit",
-      "suite": "version",
-      "name": "Links_KeepTheRawHrefOfTheFirstOccurrence_DedupedByCanonicalUrl"
-    },
-    {
-      "id": "csharp:version.Migration0011_KeepsEveryRowByteForByte_AndTheBackfillRecomputesOnlyTheLinkParts",
-      "layer": "csharp-unit",
-      "suite": "version",
-      "name": "Migration0011_KeepsEveryRowByteForByte_AndTheBackfillRecomputesOnlyTheLinkParts"
-    },
-    {
-      "id": "csharp:version.Migration0021_RecountsTheHiddenTextOfRowsWithAStoredMessage_AndKeepsEverythingElse",
-      "layer": "csharp-unit",
-      "suite": "version",
-      "name": "Migration0021_RecountsTheHiddenTextOfRowsWithAStoredMessage_AndKeepsEverythingElse"
-    },
-    {
-      "id": "csharp:version.ParsedUrl_PercentEncodedForbiddenHostCodePoint_Fails",
-      "layer": "csharp-unit",
-      "suite": "version",
-      "name": "ParsedUrl_PercentEncodedForbiddenHostCodePoint_Fails"
-    },
-    {
-      "id": "csharp:version.ParsedUrl_PercentEncodedLetters_Decode",
-      "layer": "csharp-unit",
-      "suite": "version",
-      "name": "ParsedUrl_PercentEncodedLetters_Decode"
-    },
-    {
-      "id": "csharp:warns.HeaderOnly_KindsFromNameAndDeclaredType_WithoutBytes",
-      "layer": "csharp-unit",
-      "suite": "warns",
-      "name": "HeaderOnly_KindsFromNameAndDeclaredType_WithoutBytes"
-    },
-    {
-      "id": "csharp:warns.HeaderOnly_SettingContentMs_IsAProgram",
-      "layer": "csharp-unit",
-      "suite": "warns",
-      "name": "HeaderOnly_SettingContentMs_IsAProgram"
-    },
-    {
-      "id": "csharp:warns.HeaderOnly_WindowsUncShortcutsAndInstallers_AreClassifiedAsShortcutOrExecutable",
-      "layer": "csharp-unit",
-      "suite": "warns",
-      "name": "HeaderOnly_WindowsUncShortcutsAndInstallers_AreClassifiedAsShortcutOrExecutable"
-    },
-    {
-      "id": "csharp:warns.HeaderOnly_WithoutBodystructure_HasNoAttachments_AndAtMost32",
-      "layer": "csharp-unit",
-      "suite": "warns",
-      "name": "HeaderOnly_WithoutBodystructure_HasNoAttachments_AndAtMost32"
-    },
-    {
-      "id": "csharp:with.AlwaysFocused_Flagged_Contact_WrittenTo_TookPart_FromMe",
-      "layer": "csharp-unit",
-      "suite": "with",
-      "name": "AlwaysFocused_Flagged_Contact_WrittenTo_TookPart_FromMe"
-    },
-    {
-      "id": "csharp:with.BulkRule_EachHeaderRule",
-      "layer": "csharp-unit",
-      "suite": "with",
-      "name": "BulkRule_EachHeaderRule"
-    },
-    {
-      "id": "csharp:with.BulkRule_TheLowestRuleWins",
-      "layer": "csharp-unit",
-      "suite": "with",
-      "name": "BulkRule_TheLowestRuleWins"
-    },
-    {
-      "id": "csharp:with.EspRule5_MatchesPassingEspSigner_OnlyWithoutAlignedFromPass",
-      "layer": "csharp-unit",
-      "suite": "with",
-      "name": "EspRule5_MatchesPassingEspSigner_OnlyWithoutAlignedFromPass"
-    },
-    {
-      "id": "csharp:with.EspRule5_MovesOnlyUnseenWithoutHeaderRule_AndRespectsAlwaysFocused",
-      "layer": "csharp-unit",
-      "suite": "with",
-      "name": "EspRule5_MovesOnlyUnseenWithoutHeaderRule_AndRespectsAlwaysFocused"
-    },
-    {
-      "id": "csharp:with.FlagChange_Recomputes_ContactAddAndRemove_Recompute",
-      "layer": "csharp-unit",
-      "suite": "with",
-      "name": "FlagChange_Recomputes_ContactAddAndRemove_Recompute"
-    },
-    {
-      "id": "csharp:with.HeaderPage_FetchesTheBulkFields_DecodesTheRule_AndKeepsThemOutOfSearchTextAndContentKey",
-      "layer": "csharp-unit",
-      "suite": "with",
-      "name": "HeaderPage_FetchesTheBulkFields_DecodesTheRule_AndKeepsThemOutOfSearchTextAndContentKey"
-    },
-    {
-      "id": "csharp:with.Migration_ClassifiesStoredListMail_AndLeavesTheRestFocused",
-      "layer": "csharp-unit",
-      "suite": "with",
-      "name": "Migration_ClassifiesStoredListMail_AndLeavesTheRestFocused"
-    },
-    {
-      "id": "csharp:with.OwnMessage_MovesTheRecipientsOtherMail_AndReportsTheirFolders",
-      "layer": "csharp-unit",
-      "suite": "with",
-      "name": "OwnMessage_MovesTheRecipientsOtherMail_AndReportsTheirFolders"
-    },
-    {
-      "id": "csharp:with.Resync_NeverMovesAMessage",
-      "layer": "csharp-unit",
-      "suite": "with",
-      "name": "Resync_NeverMovesAMessage"
-    },
-    {
-      "id": "csharp:with.SetFocusOverride_StoresTheChoice_MovesEveryMessageFromTheSender_AndIsIdempotent",
-      "layer": "csharp-unit",
-      "suite": "with",
-      "name": "SetFocusOverride_StoresTheChoice_MovesEveryMessageFromTheSender_AndIsIdempotent"
-    },
-    {
-      "id": "csharp:with.SetFocusOverride_Validator",
-      "layer": "csharp-unit",
-      "suite": "with",
-      "name": "SetFocusOverride_Validator"
-    },
-    {
-      "id": "csharp:with.Stored_BulkIsOther_PlainIsFocused_AndTheRuleIsStored",
-      "layer": "csharp-unit",
-      "suite": "with",
-      "name": "Stored_BulkIsOther_PlainIsFocused_AndTheRuleIsStored"
-    },
-    {
       "id": "fuzz:c/fuzz_pdf_preview_request",
       "layer": "fuzz",
       "suite": "fuzz-c",
@@ -13075,6 +9378,66 @@
       "layer": "fuzz",
       "suite": "fuzz-rs",
       "name": "indexer_frame"
+    },
+    {
+      "id": "fuzz:rs/mail_ical",
+      "layer": "fuzz",
+      "suite": "fuzz-rs",
+      "name": "mail_ical"
+    },
+    {
+      "id": "fuzz:rs/mail_imap",
+      "layer": "fuzz",
+      "suite": "fuzz-rs",
+      "name": "mail_imap"
+    },
+    {
+      "id": "fuzz:rs/mail_mbox",
+      "layer": "fuzz",
+      "suite": "fuzz-rs",
+      "name": "mail_mbox"
+    },
+    {
+      "id": "fuzz:rs/mail_mime",
+      "layer": "fuzz",
+      "suite": "fuzz-rs",
+      "name": "mail_mime"
+    },
+    {
+      "id": "fuzz:rs/mail_revocation",
+      "layer": "fuzz",
+      "suite": "fuzz-rs",
+      "name": "mail_revocation"
+    },
+    {
+      "id": "fuzz:rs/mail_sieve_reader",
+      "layer": "fuzz",
+      "suite": "fuzz-rs",
+      "name": "mail_sieve_reader"
+    },
+    {
+      "id": "fuzz:rs/mail_signals",
+      "layer": "fuzz",
+      "suite": "fuzz-rs",
+      "name": "mail_signals"
+    },
+    {
+      "id": "fuzz:rs/mail_smime",
+      "layer": "fuzz",
+      "suite": "fuzz-rs",
+      "name": "mail_smime"
+    },
+    {
+      "id": "fuzz:rs/mail_tnef",
+      "layer": "fuzz",
+      "suite": "fuzz-rs",
+      "name": "mail_tnef"
+    },
+    {
+      "id": "fuzz:rs/mail_vcard",
+      "layer": "fuzz",
+      "suite": "fuzz-rs",
+      "name": "mail_vcard"
     },
     {
       "id": "fuzz:rs/preview_decode",
@@ -14157,6 +10520,216 @@
       "name": "switch_removes_the_old_directory_once_the_reader_left_it"
     },
     {
+      "id": "rust:graphein-mail-core::account_tests::five_stage_plaintext_run_emits_progress_and_infers_roles",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::account_tests",
+      "name": "five_stage_plaintext_run_emits_progress_and_infers_roles"
+    },
+    {
+      "id": "rust:graphein-mail-core::account_tests::scrubs_raw_base64_sasl_and_truncated_jwt_echoes",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::account_tests",
+      "name": "scrubs_raw_base64_sasl_and_truncated_jwt_echoes"
+    },
+    {
+      "id": "rust:graphein-mail-core::calendar_store::attendees_serialize_with_exact_keys",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::calendar_store",
+      "name": "attendees_serialize_with_exact_keys"
+    },
+    {
+      "id": "rust:graphein-mail-core::command_log::find_and_record_round_trip",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::command_log",
+      "name": "find_and_record_round_trip"
+    },
+    {
+      "id": "rust:graphein-mail-core::extraction_service::wire_kind_and_bounded_reader",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::extraction_service",
+      "name": "wire_kind_and_bounded_reader"
+    },
+    {
+      "id": "rust:graphein-mail-core::family_helper_store::confirm_code_and_constant_time_eq",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::family_helper_store",
+      "name": "confirm_code_and_constant_time_eq"
+    },
+    {
+      "id": "rust:graphein-mail-core::focus::esp_bulk_checks_pass_and_alignment",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::focus",
+      "name": "esp_bulk_checks_pass_and_alignment"
+    },
+    {
+      "id": "rust:graphein-mail-core::indexer_link::decode_accepts_in_order_replies_and_rejects_violations",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::indexer_link",
+      "name": "decode_accepts_in_order_replies_and_rejects_violations"
+    },
+    {
+      "id": "rust:graphein-mail-core::list_keys::store_and_backfill_compute_keys",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::list_keys",
+      "name": "store_and_backfill_compute_keys"
+    },
+    {
+      "id": "rust:graphein-mail-core::mbox_service::mozilla_status_parses_hex_header",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::mbox_service",
+      "name": "mozilla_status_parses_hex_header"
+    },
+    {
+      "id": "rust:graphein-mail-core::operations::keyword_sanitizes_non_atom_chars",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::operations",
+      "name": "keyword_sanitizes_non_atom_chars"
+    },
+    {
+      "id": "rust:graphein-mail-core::phish_counts::add_and_prune_old_months",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::phish_counts",
+      "name": "add_and_prune_old_months"
+    },
+    {
+      "id": "rust:graphein-mail-core::phish_counts::month_and_retention_window",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::phish_counts",
+      "name": "month_and_retention_window"
+    },
+    {
+      "id": "rust:graphein-mail-core::policy::classifies_forward_delete_skip_and_disabled",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::policy",
+      "name": "classifies_forward_delete_skip_and_disabled"
+    },
+    {
+      "id": "rust:graphein-mail-core::policy::mask_matches_spec",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::policy",
+      "name": "mask_matches_spec"
+    },
+    {
+      "id": "rust:graphein-mail-core::policy::notice_detail_caps_at_50_entries_and_sets_more",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::policy",
+      "name": "notice_detail_caps_at_50_entries_and_sets_more"
+    },
+    {
+      "id": "rust:graphein-mail-core::policy::wildcard_handles_stars_questions_and_escapes",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::policy",
+      "name": "wildcard_handles_stars_questions_and_escapes"
+    },
+    {
+      "id": "rust:graphein-mail-core::profile_backup::host_and_utf8_bound_validation",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::profile_backup",
+      "name": "host_and_utf8_bound_validation"
+    },
+    {
+      "id": "rust:graphein-mail-core::profile_backup::zip_writer_and_reader_round_trip",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::profile_backup",
+      "name": "zip_writer_and_reader_round_trip"
+    },
+    {
+      "id": "rust:graphein-mail-core::rule_engine::domain_match_handles_exact_and_subdomains",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::rule_engine",
+      "name": "domain_match_handles_exact_and_subdomains"
+    },
+    {
+      "id": "rust:graphein-mail-core::rule_engine::search_query_parses_predicates_and_negations",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::rule_engine",
+      "name": "search_query_parses_predicates_and_negations"
+    },
+    {
+      "id": "rust:graphein-mail-core::rule_store::validate_checks_bounds_and_terminals",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::rule_store",
+      "name": "validate_checks_bounds_and_terminals"
+    },
+    {
+      "id": "rust:graphein-mail-core::search_docs::batch_splits_oversize_docs_with_cont_and_more",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::search_docs",
+      "name": "batch_splits_oversize_docs_with_cont_and_more"
+    },
+    {
+      "id": "rust:graphein-mail-core::search_docs::fnv1a64_vectors",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::search_docs",
+      "name": "fnv1a64_vectors"
+    },
+    {
+      "id": "rust:graphein-mail-core::search_text::encode_decode_round_trip",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::search_text",
+      "name": "encode_decode_round_trip"
+    },
+    {
+      "id": "rust:graphein-mail-core::search_text::extract_plain_html_and_pgp",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::search_text",
+      "name": "extract_plain_html_and_pgp"
+    },
+    {
+      "id": "rust:graphein-mail-core::search_text::url_hosts_extraction",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::search_text",
+      "name": "url_hosts_extraction"
+    },
+    {
+      "id": "rust:graphein-mail-core::segmenter::outlook_and_forward_headers",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::segmenter",
+      "name": "outlook_and_forward_headers"
+    },
+    {
+      "id": "rust:graphein-mail-core::segmenter::quoted_lines_and_attribution",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::segmenter",
+      "name": "quoted_lines_and_attribution"
+    },
+    {
+      "id": "rust:graphein-mail-core::segmenter::signatures_mobile_footer_and_garbage",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::segmenter",
+      "name": "signatures_mobile_footer_and_garbage"
+    },
+    {
+      "id": "rust:graphein-mail-core::segmenter::wrapped_and_localized_attribution",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::segmenter",
+      "name": "wrapped_and_localized_attribution"
+    },
+    {
+      "id": "rust:graphein-mail-core::thunderbird::plans_mbox_and_maildir_and_skips_non_mail",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::thunderbird",
+      "name": "plans_mbox_and_maildir_and_skips_non_mail"
+    },
+    {
+      "id": "rust:graphein-mail-core::watcher::backup_stamp_formats_utc_correctly",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::watcher",
+      "name": "backup_stamp_formats_utc_correctly"
+    },
+    {
+      "id": "rust:graphein-mail-core::watcher::chooses_oauthbearer_over_xoauth2_and_plain_for_password",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::watcher",
+      "name": "chooses_oauthbearer_over_xoauth2_and_plain_for_password"
+    },
+    {
+      "id": "rust:graphein-mail-core::watcher::schedule_jitter_stays_within_bounds",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::watcher",
+      "name": "schedule_jitter_stays_within_bounds"
+    },
+    {
       "id": "rust:graphein-previewer::confined::fail_closed_cases",
       "layer": "rust-unit",
       "suite": "graphein-previewer::confined",
@@ -14353,6 +10926,588 @@
       "layer": "rust-unit",
       "suite": "graphein-sanitizer::serve",
       "name": "text_request_round_trip"
+    },
+    {
+      "id": "rust:graphein-sqlite::lib::memory_roundtrip_and_hardening",
+      "layer": "rust-unit",
+      "suite": "graphein-sqlite::lib",
+      "name": "memory_roundtrip_and_hardening"
+    },
+    {
+      "id": "rust:mail-auth::ar::parses_gmail_aar_and_m365_compauth",
+      "layer": "rust-unit",
+      "suite": "mail-auth::ar",
+      "name": "parses_gmail_aar_and_m365_compauth"
+    },
+    {
+      "id": "rust:mail-auth::ar::rejects_unclosed_comment_or_quote",
+      "layer": "rust-unit",
+      "suite": "mail-auth::ar",
+      "name": "rejects_unclosed_comment_or_quote"
+    },
+    {
+      "id": "rust:mail-auth::dkim::canonicalizes_body_simple_and_relaxed",
+      "layer": "rust-unit",
+      "suite": "mail-auth::dkim",
+      "name": "canonicalizes_body_simple_and_relaxed"
+    },
+    {
+      "id": "rust:mail-auth::dkim::canonicalizes_headers_and_strips_b_tag",
+      "layer": "rust-unit",
+      "suite": "mail-auth::dkim",
+      "name": "canonicalizes_headers_and_strips_b_tag"
+    },
+    {
+      "id": "rust:mail-auth::dkim::header_field_names_match_rfc5322_ftext",
+      "layer": "rust-unit",
+      "suite": "mail-auth::dkim",
+      "name": "header_field_names_match_rfc5322_ftext"
+    },
+    {
+      "id": "rust:mail-auth::dns::rejects_prime_rsa_modulus",
+      "layer": "rust-unit",
+      "suite": "mail-auth::dns",
+      "name": "rejects_prime_rsa_modulus"
+    },
+    {
+      "id": "rust:mail-auth::dns::try_name_validates_strictly",
+      "layer": "rust-unit",
+      "suite": "mail-auth::dns",
+      "name": "try_name_validates_strictly"
+    },
+    {
+      "id": "rust:mail-auth::policy::loads_shipped_sealer_signers",
+      "layer": "rust-unit",
+      "suite": "mail-auth::policy",
+      "name": "loads_shipped_sealer_signers"
+    },
+    {
+      "id": "rust:mail-auth::policy::matches_exact_and_wildcard",
+      "layer": "rust-unit",
+      "suite": "mail-auth::policy",
+      "name": "matches_exact_and_wildcard"
+    },
+    {
+      "id": "rust:mail-auth::tags::caps_at_max_tags",
+      "layer": "rust-unit",
+      "suite": "mail-auth::tags",
+      "name": "caps_at_max_tags"
+    },
+    {
+      "id": "rust:mail-auth::tags::parses_first_wins_and_strips_ws",
+      "layer": "rust-unit",
+      "suite": "mail-auth::tags",
+      "name": "parses_first_wins_and_strips_ws"
+    },
+    {
+      "id": "rust:mail-auth::verdicts::parses_spam_status_spamd_and_pairs",
+      "layer": "rust-unit",
+      "suite": "mail-auth::verdicts",
+      "name": "parses_spam_status_spamd_and_pairs"
+    },
+    {
+      "id": "rust:mail-jmap::client::listens_to_sse_state_events",
+      "layer": "rust-unit",
+      "suite": "mail-jmap::client",
+      "name": "listens_to_sse_state_events"
+    },
+    {
+      "id": "rust:mail-jmap::client::parses_session_and_expands_templates",
+      "layer": "rust-unit",
+      "suite": "mail-jmap::client",
+      "name": "parses_session_and_expands_templates"
+    },
+    {
+      "id": "rust:mail-mime::address::extracts_top_from_headers_in_order",
+      "layer": "rust-unit",
+      "suite": "mail-mime::address",
+      "name": "extracts_top_from_headers_in_order"
+    },
+    {
+      "id": "rust:mail-mime::address::parses_adversarial_from_addresses",
+      "layer": "rust-unit",
+      "suite": "mail-mime::address",
+      "name": "parses_adversarial_from_addresses"
+    },
+    {
+      "id": "rust:mail-mime::asn1::aes_gcm_nist_test_vectors",
+      "layer": "rust-unit",
+      "suite": "mail-mime::asn1",
+      "name": "aes_gcm_nist_test_vectors"
+    },
+    {
+      "id": "rust:mail-mime::asn1::aes_key_wrap_rfc3394_vector",
+      "layer": "rust-unit",
+      "suite": "mail-mime::asn1",
+      "name": "aes_key_wrap_rfc3394_vector"
+    },
+    {
+      "id": "rust:mail-mime::asn1::ber_to_der_flattens_indefinite_seq_and_constructed_octet_string",
+      "layer": "rust-unit",
+      "suite": "mail-mime::asn1",
+      "name": "ber_to_der_flattens_indefinite_seq_and_constructed_octet_string"
+    },
+    {
+      "id": "rust:mail-mime::asn1::pkcs7_pad_unpad_roundtrip_and_rejects_corrupt",
+      "layer": "rust-unit",
+      "suite": "mail-mime::asn1",
+      "name": "pkcs7_pad_unpad_roundtrip_and_rejects_corrupt"
+    },
+    {
+      "id": "rust:mail-mime::asn1::validate_rsa_modulus_rejects_small_even_small_factor_and_prime",
+      "layer": "rust-unit",
+      "suite": "mail-mime::asn1",
+      "name": "validate_rsa_modulus_rejects_small_even_small_factor_and_prime"
+    },
+    {
+      "id": "rust:mail-mime::autocrypt::binary_key_handles_raw_and_armored",
+      "layer": "rust-unit",
+      "suite": "mail-mime::autocrypt",
+      "name": "binary_key_handles_raw_and_armored"
+    },
+    {
+      "id": "rust:mail-mime::autocrypt::effective_date_clamps_future",
+      "layer": "rust-unit",
+      "suite": "mail-mime::autocrypt",
+      "name": "effective_date_clamps_future"
+    },
+    {
+      "id": "rust:mail-mime::autocrypt::parse_rejects_unknown_critical_and_malformed_attrs",
+      "layer": "rust-unit",
+      "suite": "mail-mime::autocrypt",
+      "name": "parse_rejects_unknown_critical_and_malformed_attrs"
+    },
+    {
+      "id": "rust:mail-mime::autocrypt::parse_valid_and_format_roundtrip",
+      "layer": "rust-unit",
+      "suite": "mail-mime::autocrypt",
+      "name": "parse_valid_and_format_roundtrip"
+    },
+    {
+      "id": "rust:mail-mime::autocrypt::take_enforces_dmarc_single_from_and_uniqueness",
+      "layer": "rust-unit",
+      "suite": "mail-mime::autocrypt",
+      "name": "take_enforces_dmarc_single_from_and_uniqueness"
+    },
+    {
+      "id": "rust:mail-mime::compliance::detects_from_line_tricks",
+      "layer": "rust-unit",
+      "suite": "mail-mime::compliance",
+      "name": "detects_from_line_tricks"
+    },
+    {
+      "id": "rust:mail-mime::compliance::detects_repeated_from_and_attached_tricks",
+      "layer": "rust-unit",
+      "suite": "mail-mime::compliance",
+      "name": "detects_repeated_from_and_attached_tricks"
+    },
+    {
+      "id": "rust:mail-mime::corpus::decodes_real_tnef_fixtures",
+      "layer": "rust-unit",
+      "suite": "mail-mime::corpus",
+      "name": "decodes_real_tnef_fixtures"
+    },
+    {
+      "id": "rust:mail-mime::corpus::decrypts_smime_cbc_gcm_and_rejects_tampered_gcm",
+      "layer": "rust-unit",
+      "suite": "mail-mime::corpus",
+      "name": "decrypts_smime_cbc_gcm_and_rejects_tampered_gcm"
+    },
+    {
+      "id": "rust:mail-mime::corpus::imports_openssl3_legacy_rc2_and_nss_pkcs12_bundles",
+      "layer": "rust-unit",
+      "suite": "mail-mime::corpus",
+      "name": "imports_openssl3_legacy_rc2_and_nss_pkcs12_bundles"
+    },
+    {
+      "id": "rust:mail-mime::corpus::parses_all_conformance_corpus_emls_without_panicking",
+      "layer": "rust-unit",
+      "suite": "mail-mime::corpus",
+      "name": "parses_all_conformance_corpus_emls_without_panicking"
+    },
+    {
+      "id": "rust:mail-mime::corpus::survives_all_29_smime_fuzz_regressions_fast",
+      "layer": "rust-unit",
+      "suite": "mail-mime::corpus",
+      "name": "survives_all_29_smime_fuzz_regressions_fast"
+    },
+    {
+      "id": "rust:mail-mime::corpus::verifies_all_smime_signed_corpus_fixtures",
+      "layer": "rust-unit",
+      "suite": "mail-mime::corpus",
+      "name": "verifies_all_smime_signed_corpus_fixtures"
+    },
+    {
+      "id": "rust:mail-mime::lists::parses_list_headers_and_mdn",
+      "layer": "rust-unit",
+      "suite": "mail-mime::lists",
+      "name": "parses_list_headers_and_mdn"
+    },
+    {
+      "id": "rust:mail-mime::mbox::mboxrd_round_trips_byte_identically",
+      "layer": "rust-unit",
+      "suite": "mail-mime::mbox",
+      "name": "mboxrd_round_trips_byte_identically"
+    },
+    {
+      "id": "rust:mail-mime::op::ecdh_encrypt_and_decrypt_cbc_and_gcm_roundtrip",
+      "layer": "rust-unit",
+      "suite": "mail-mime::op",
+      "name": "ecdh_encrypt_and_decrypt_cbc_and_gcm_roundtrip"
+    },
+    {
+      "id": "rust:mail-mime::op::sign_validation_rejects_bad_inputs",
+      "layer": "rust-unit",
+      "suite": "mail-mime::op",
+      "name": "sign_validation_rejects_bad_inputs"
+    },
+    {
+      "id": "rust:mail-mime::parse::parses_multipart_and_enforces_limits",
+      "layer": "rust-unit",
+      "suite": "mail-mime::parse",
+      "name": "parses_multipart_and_enforces_limits"
+    },
+    {
+      "id": "rust:mail-mime::pgp_packets::handles_malformed_and_caps_recipients",
+      "layer": "rust-unit",
+      "suite": "mail-mime::pgp_packets",
+      "name": "handles_malformed_and_caps_recipients"
+    },
+    {
+      "id": "rust:mail-mime::pgp_packets::parses_armored_pgp_message",
+      "layer": "rust-unit",
+      "suite": "mail-mime::pgp_packets",
+      "name": "parses_armored_pgp_message"
+    },
+    {
+      "id": "rust:mail-mime::pgp_packets::parses_v3_and_v6_and_skips_skesk_until_seipd",
+      "layer": "rust-unit",
+      "suite": "mail-mime::pgp_packets",
+      "name": "parses_v3_and_v6_and_skips_skesk_until_seipd"
+    },
+    {
+      "id": "rust:mail-mime::pkcs12::import_pkcs12_roundtrips_modern_pbes2_and_legacy_rc2_40",
+      "layer": "rust-unit",
+      "suite": "mail-mime::pkcs12",
+      "name": "import_pkcs12_roundtrips_modern_pbes2_and_legacy_rc2_40"
+    },
+    {
+      "id": "rust:mail-mime::pkcs12::pbkdf2_rfc6070_test_vector",
+      "layer": "rust-unit",
+      "suite": "mail-mime::pkcs12",
+      "name": "pbkdf2_rfc6070_test_vector"
+    },
+    {
+      "id": "rust:mail-mime::pkcs12::pkcs12_kdf_known_vector",
+      "layer": "rust-unit",
+      "suite": "mail-mime::pkcs12",
+      "name": "pkcs12_kdf_known_vector"
+    },
+    {
+      "id": "rust:mail-mime::pkcs12::rc2_rfc2268_test_vectors",
+      "layer": "rust-unit",
+      "suite": "mail-mime::pkcs12",
+      "name": "rc2_rfc2268_test_vectors"
+    },
+    {
+      "id": "rust:mail-mime::revocation::crl_verification_good_revoked_delta_and_idp",
+      "layer": "rust-unit",
+      "suite": "mail-mime::revocation",
+      "name": "crl_verification_good_revoked_delta_and_idp"
+    },
+    {
+      "id": "rust:mail-mime::revocation::is_fetchable_enforces_http_port_80_policy",
+      "layer": "rust-unit",
+      "suite": "mail-mime::revocation",
+      "name": "is_fetchable_enforces_http_port_80_policy"
+    },
+    {
+      "id": "rust:mail-mime::revocation::ocsp_request_and_response_verification",
+      "layer": "rust-unit",
+      "suite": "mail-mime::revocation",
+      "name": "ocsp_request_and_response_verification"
+    },
+    {
+      "id": "rust:mail-mime::summary::bulk_and_priority_rules",
+      "layer": "rust-unit",
+      "suite": "mail-mime::summary",
+      "name": "bulk_and_priority_rules"
+    },
+    {
+      "id": "rust:mail-mime::summary::subject_and_msgid_normalization",
+      "layer": "rust-unit",
+      "suite": "mail-mime::summary",
+      "name": "subject_and_msgid_normalization"
+    },
+    {
+      "id": "rust:mail-mime::text::latin1_fallback_and_flowed_unwrap",
+      "layer": "rust-unit",
+      "suite": "mail-mime::text",
+      "name": "latin1_fallback_and_flowed_unwrap"
+    },
+    {
+      "id": "rust:mail-mime::tnef::decodes_minimal_tnef_with_attachment",
+      "layer": "rust-unit",
+      "suite": "mail-mime::tnef",
+      "name": "decodes_minimal_tnef_with_attachment"
+    },
+    {
+      "id": "rust:mail-mime::tnef::rejects_bad_magic_and_bad_checksum",
+      "layer": "rust-unit",
+      "suite": "mail-mime::tnef",
+      "name": "rejects_bad_magic_and_bad_checksum"
+    },
+    {
+      "id": "rust:mail-mime::verifier::mozilla_email_roots_are_embedded_and_parsed",
+      "layer": "rust-unit",
+      "suite": "mail-mime::verifier",
+      "name": "mozilla_email_roots_are_embedded_and_parsed"
+    },
+    {
+      "id": "rust:mail-mime::verifier::sign_and_verify_detached_multipart_and_opaque_end_to_end",
+      "layer": "rust-unit",
+      "suite": "mail-mime::verifier",
+      "name": "sign_and_verify_detached_multipart_and_opaque_end_to_end"
+    },
+    {
+      "id": "rust:mail-mime::wire::builds_wire_strips_bcc_and_streams_attachment",
+      "layer": "rust-unit",
+      "suite": "mail-mime::wire",
+      "name": "builds_wire_strips_bcc_and_streams_attachment"
+    },
+    {
+      "id": "rust:mail-proto::budget::budget_enforces_exact_cap",
+      "layer": "rust-unit",
+      "suite": "mail-proto::budget",
+      "name": "budget_enforces_exact_cap"
+    },
+    {
+      "id": "rust:mail-proto::budget::sasl_encoders_match_rfc",
+      "layer": "rust-unit",
+      "suite": "mail-proto::budget",
+      "name": "sasl_encoders_match_rfc"
+    },
+    {
+      "id": "rust:mail-proto::caldav::discovers_calendars_and_queries_and_syncs",
+      "layer": "rust-unit",
+      "suite": "mail-proto::caldav",
+      "name": "discovers_calendars_and_queries_and_syncs"
+    },
+    {
+      "id": "rust:mail-proto::caldav::rejects_xxe_doctype_and_cross_host_hrefs",
+      "layer": "rust-unit",
+      "suite": "mail-proto::caldav",
+      "name": "rejects_xxe_doctype_and_cross_host_hrefs"
+    },
+    {
+      "id": "rust:mail-proto::ical::expands_monthly_ordinal_byday_and_bounds_hostile_rrule",
+      "layer": "rust-unit",
+      "suite": "mail-proto::ical",
+      "name": "expands_monthly_ordinal_byday_and_bounds_hostile_rrule"
+    },
+    {
+      "id": "rust:mail-proto::ical::expands_rrule_with_byday_bymonth_exdate_and_rdate",
+      "layer": "rust-unit",
+      "suite": "mail-proto::ical",
+      "name": "expands_rrule_with_byday_bymonth_exdate_and_rdate"
+    },
+    {
+      "id": "rust:mail-proto::ical::unfolds_parses_vtimezone_vevent_valarm_and_roundtrips",
+      "layer": "rust-unit",
+      "suite": "mail-proto::ical",
+      "name": "unfolds_parses_vtimezone_vevent_valarm_and_roundtrips"
+    },
+    {
+      "id": "rust:mail-proto::imap::parses_caps_ignores_compress_and_selects_qresync",
+      "layer": "rust-unit",
+      "suite": "mail-proto::imap",
+      "name": "parses_caps_ignores_compress_and_selects_qresync"
+    },
+    {
+      "id": "rust:mail-proto::imap::parses_full_fetch_envelope_bodystructure_gmail_objectid_preview",
+      "layer": "rust-unit",
+      "suite": "mail-proto::imap",
+      "name": "parses_full_fetch_envelope_bodystructure_gmail_objectid_preview"
+    },
+    {
+      "id": "rust:mail-proto::imap::supports_idle_esearch_list_status_quota_expunge_and_mailbox_ops",
+      "layer": "rust-unit",
+      "suite": "mail-proto::imap",
+      "name": "supports_idle_esearch_list_status_quota_expunge_and_mailbox_ops"
+    },
+    {
+      "id": "rust:mail-proto::sieve::parses_greeting_list_and_literal_script",
+      "layer": "rust-unit",
+      "suite": "mail-proto::sieve",
+      "name": "parses_greeting_list_and_literal_script"
+    },
+    {
+      "id": "rust:mail-proto::sieve_gen::validates_names_and_compiles_rule",
+      "layer": "rust-unit",
+      "suite": "mail-proto::sieve_gen",
+      "name": "validates_names_and_compiles_rule"
+    },
+    {
+      "id": "rust:mail-proto::sieve_reader::detects_redirect_inside_unknown_block_and_odd_tags",
+      "layer": "rust-unit",
+      "suite": "mail-proto::sieve_reader",
+      "name": "detects_redirect_inside_unknown_block_and_odd_tags"
+    },
+    {
+      "id": "rust:mail-proto::sieve_reader::long_elsif_chain_collapses_into_after_node",
+      "layer": "rust-unit",
+      "suite": "mail-proto::sieve_reader",
+      "name": "long_elsif_chain_collapses_into_after_node"
+    },
+    {
+      "id": "rust:mail-proto::sieve_reader::nesting_limit_triggers_limit_status_and_fallback_scan",
+      "layer": "rust-unit",
+      "suite": "mail-proto::sieve_reader",
+      "name": "nesting_limit_triggers_limit_status_and_fallback_scan"
+    },
+    {
+      "id": "rust:mail-proto::sieve_reader::parses_hidden_redirect_fileinto_flags_and_elsif_chains",
+      "layer": "rust-unit",
+      "suite": "mail-proto::sieve_reader",
+      "name": "parses_hidden_redirect_fileinto_flags_and_elsif_chains"
+    },
+    {
+      "id": "rust:mail-proto::sieve_reader::syntax_error_falls_back_and_still_reports_redirects",
+      "layer": "rust-unit",
+      "suite": "mail-proto::sieve_reader",
+      "name": "syntax_error_falls_back_and_still_reports_redirects"
+    },
+    {
+      "id": "rust:mail-proto::smtp::ehlo_and_chunking_transaction_tracks_phase",
+      "layer": "rust-unit",
+      "suite": "mail-proto::smtp",
+      "name": "ehlo_and_chunking_transaction_tracks_phase"
+    },
+    {
+      "id": "rust:mail-proto::tls_http::cert_exception_checks_host_port_expiry_and_constant_time_sha",
+      "layer": "rust-unit",
+      "suite": "mail-proto::tls_http",
+      "name": "cert_exception_checks_host_port_expiry_and_constant_time_sha"
+    },
+    {
+      "id": "rust:mail-proto::tls_http::http1_exchange_enforces_body_cap_and_rejects_non_identity_encoding",
+      "layer": "rust-unit",
+      "suite": "mail-proto::tls_http",
+      "name": "http1_exchange_enforces_body_cap_and_rejects_non_identity_encoding"
+    },
+    {
+      "id": "rust:mail-proto::tls_http::http1_exchange_handles_chunked_and_custom_caldav_method",
+      "layer": "rust-unit",
+      "suite": "mail-proto::tls_http",
+      "name": "http1_exchange_handles_chunked_and_custom_caldav_method"
+    },
+    {
+      "id": "rust:mail-proto::tls_http::redirect_guard_blocks_ssrf_and_scheme_downgrade",
+      "layer": "rust-unit",
+      "suite": "mail-proto::tls_http",
+      "name": "redirect_guard_blocks_ssrf_and_scheme_downgrade"
+    },
+    {
+      "id": "rust:mail-proto::vcard::marks_remote_photo_url_unusable_and_roundtrips_export_with_png",
+      "layer": "rust-unit",
+      "suite": "mail-proto::vcard",
+      "name": "marks_remote_photo_url_unusable_and_roundtrips_export_with_png"
+    },
+    {
+      "id": "rust:mail-proto::vcard::streams_vcard_with_photo_span_qp_and_unfolding",
+      "layer": "rust-unit",
+      "suite": "mail-proto::vcard",
+      "name": "streams_vcard_with_photo_span_qp_and_unfolding"
+    },
+    {
+      "id": "rust:mail-signals::phish_corpus::bench_computes_signals",
+      "layer": "rust-unit",
+      "suite": "mail-signals::phish_corpus",
+      "name": "bench_computes_signals"
+    },
+    {
+      "id": "rust:mail-signals::phish_corpus::computes_signals_for_every_phish_bench_fixture",
+      "layer": "rust-unit",
+      "suite": "mail-signals::phish_corpus",
+      "name": "computes_signals_for_every_phish_bench_fixture"
+    },
+    {
+      "id": "rust:mail-signals::tests::attachments_sniff_double_ext_mismatch_and_zip",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "attachments_sniff_double_ext_mismatch_and_zip"
+    },
+    {
+      "id": "rust:mail-signals::tests::bank_ids_validation_and_hashing",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "bank_ids_validation_and_hashing"
+    },
+    {
+      "id": "rust:mail-signals::tests::cues_language_rules_phones_and_password",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "cues_language_rules_phones_and_password"
+    },
+    {
+      "id": "rust:mail-signals::tests::html_text_hidden_styles_preheader_and_links",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "html_text_hidden_styles_preheader_and_links"
+    },
+    {
+      "id": "rust:mail-signals::tests::links_domain_tokenizer",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "links_domain_tokenizer"
+    },
+    {
+      "id": "rust:mail-signals::tests::norm_clean_host_words_and_clip",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "norm_clean_host_words_and_clip"
+    },
+    {
+      "id": "rust:mail-signals::tests::phish_check_list_builds_ordered_checks",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "phish_check_list_builds_ordered_checks"
+    },
+    {
+      "id": "rust:mail-signals::tests::provider_record_spamassassin_and_eop",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "provider_record_spamassassin_and_eop"
+    },
+    {
+      "id": "rust:mail-signals::tests::psl_rules_wildcards_and_exceptions",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "psl_rules_wildcards_and_exceptions"
+    },
+    {
+      "id": "rust:mail-signals::tests::sender_baseline_pack_apply_and_eviction",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "sender_baseline_pack_apply_and_eviction"
+    },
+    {
+      "id": "rust:mail-signals::tests::server_trust_custody_clear_and_judge",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "server_trust_custody_clear_and_judge"
+    },
+    {
+      "id": "rust:mail-signals::tests::signal_computer_end_to_end_and_helpers",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "signal_computer_end_to_end_and_helpers"
+    },
+    {
+      "id": "rust:mail-signals::tests::urls_parsing_and_ipv4_forms",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "urls_parsing_and_ipv4_forms"
     }
   ]
 }

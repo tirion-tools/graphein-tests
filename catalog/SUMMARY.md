@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2390`
-- **Catalog SHA-256 (`catalog_sha256`):** `f565b2f7b9e8763b6b4987cae657a8219079c6777ddf7923979ecafca36275c6`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `93d2e8617bd023ec4b0fe9c1de02c912002ef0bbec17b389e19e0830f9cf885b`
+- **Total tests:** `1916`
+- **Catalog SHA-256 (`catalog_sha256`):** `1bf0b6ab2673fc1c52ba6457b2d1996e429597768d02a28b2c6b1474b4cd0612`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `4a544d4b7a8246b2766e523d62dc2cfe8e6e4b4dd617a66bcab845ecd3faa4f9`
 
 ## Breakdown by layer
 
@@ -16,11 +16,10 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-e2e` | 45 |
 | `cpp-integration` | 120 |
 | `cpp-unit` | 1194 |
-| `csharp-unit` | 616 |
-| `fuzz` | 43 |
+| `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 157 |
+| `rust-unit` | 289 |
 
 ## Suites
 
@@ -338,98 +337,9 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `WinSandbox` | 2 |
 | `cpp-unit` | `WinServices` | 9 |
 | `cpp-unit` | `WinTransport` | 7 |
-| `csharp-unit` | `AccountCommandTests` | 8 |
-| `csharp-unit` | `AccountSetupTests` | 9 |
-| `csharp-unit` | `ApacheDkimCorpusTests` | 1 |
-| `csharp-unit` | `AuthEnvelopedTests` | 3 |
-| `csharp-unit` | `AuthRetryTestEnvTests` | 1 |
-| `csharp-unit` | `AutocryptKeyTests` | 7 |
-| `csharp-unit` | `BackupTests` | 9 |
-| `csharp-unit` | `BodySelectionTests` | 5 |
-| `csharp-unit` | `CalendarTests` | 3 |
-| `csharp-unit` | `CapsTestEnvTests` | 3 |
-| `csharp-unit` | `CapsTests` | 12 |
-| `csharp-unit` | `CertExceptionTestEnvTests` | 5 |
-| `csharp-unit` | `ChromeStringTests` | 3 |
-| `csharp-unit` | `ConformanceTests` | 2 |
-| `csharp-unit` | `ContactStoreTests` | 6 |
-| `csharp-unit` | `ConversationTests` | 13 |
-| `csharp-unit` | `CopyAndFolderMoveTestEnvTests` | 4 |
-| `csharp-unit` | `CrashLogTests` | 3 |
-| `csharp-unit` | `CryptoBoundarySerial` | 12 |
-| `csharp-unit` | `DeletedDataTests` | 8 |
-| `csharp-unit` | `DeliveryTimeSignalsTests` | 3 |
-| `csharp-unit` | `DesktopFailureTests` | 2 |
-| `csharp-unit` | `FamilyHelperStoreTests` | 1 |
-| `csharp-unit` | `FirstSyncAuthTestEnvTests` | 1 |
-| `csharp-unit` | `FolderOperationsTestEnvTests` | 3 |
-| `csharp-unit` | `FolderRoleTests` | 4 |
-| `csharp-unit` | `ImapBoundsTests` | 12 |
-| `csharp-unit` | `JmapTests` | 2 |
-| `csharp-unit` | `LargeBodyTestEnvTests` | 1 |
-| `csharp-unit` | `ListKeysTests` | 4 |
-| `csharp-unit` | `ListSink` | 20 |
-| `csharp-unit` | `ListSortTests` | 6 |
-| `csharp-unit` | `ListsTests` | 5 |
-| `csharp-unit` | `MailFrameTests` | 11 |
-| `csharp-unit` | `MailSecurityAuditTests` | 20 |
-| `csharp-unit` | `MailTestEnv` | 10 |
-| `csharp-unit` | `MboxTests` | 8 |
-| `csharp-unit` | `MigrationTests` | 13 |
-| `csharp-unit` | `OpenBodyTestEnvTests` | 2 |
-| `csharp-unit` | `OpenDraftTests` | 4 |
-| `csharp-unit` | `OutboxTests` | 20 |
-| `csharp-unit` | `PartBlobTests` | 6 |
-| `csharp-unit` | `PerfInvariantTests` | 4 |
-| `csharp-unit` | `PermanentDeleteTestEnvTests` | 2 |
-| `csharp-unit` | `PhishCountsTests` | 9 |
-| `csharp-unit` | `PhishMarksTests` | 4 |
-| `csharp-unit` | `ProfileFileTests` | 7 |
-| `csharp-unit` | `ProtectedPartBoundsTests` | 2 |
-| `csharp-unit` | `ProtectedSendTests` | 17 |
-| `csharp-unit` | `ProtectionCorpusTests` | 8 |
-| `csharp-unit` | `ProtectionEngineTests` | 4 |
-| `csharp-unit` | `ProtectionFuzzRegressionTests` | 3 |
-| `csharp-unit` | `ProtocolChaosTests` | 12 |
-| `csharp-unit` | `ProtocolExtensionsTests` | 4 |
-| `csharp-unit` | `PslVectorsTests` | 1 |
-| `csharp-unit` | `RefusedOperationTestEnvTests` | 1 |
-| `csharp-unit` | `RemindersAndRulesTests` | 6 |
-| `csharp-unit` | `ReplayTransientErrorTests` | 4 |
-| `csharp-unit` | `RevocationTests` | 12 |
-| `csharp-unit` | `RuleEngineTests` | 3 |
-| `csharp-unit` | `RuleWatchTests` | 14 |
-| `csharp-unit` | `RulesTestEnvTests` | 1 |
-| `csharp-unit` | `ScheduledSendTests` | 5 |
-| `csharp-unit` | `SchemaRuleTests` | 6 |
-| `csharp-unit` | `SealedBufferTests` | 4 |
-| `csharp-unit` | `SearchDeletedDataTests` | 1 |
-| `csharp-unit` | `SearchFeatureTests` | 4 |
-| `csharp-unit` | `SearchLinkTests` | 9 |
-| `csharp-unit` | `SearchTextTests` | 18 |
-| `csharp-unit` | `ServerTrustTestEnvTests` | 1 |
-| `csharp-unit` | `ServerTrustTests` | 24 |
-| `csharp-unit` | `SignalRetryTests` | 4 |
-| `csharp-unit` | `SignalsApacheTests` | 1 |
-| `csharp-unit` | `SignalsTests` | 23 |
-| `csharp-unit` | `StreamBodyTests` | 5 |
-| `csharp-unit` | `StreamSendTestEnvTests` | 2 |
-| `csharp-unit` | `StreamSendTests` | 10 |
-| `csharp-unit` | `StructureTests` | 13 |
-| `csharp-unit` | `SyncCommandTests` | 4 |
-| `csharp-unit` | `SyncTests` | 13 |
-| `csharp-unit` | `TnefBytes` | 7 |
-| `csharp-unit` | `VcardTests` | 5 |
-| `csharp-unit` | `for` | 4 |
-| `csharp-unit` | `go` | 13 |
-| `csharp-unit` | `is` | 13 |
-| `csharp-unit` | `length` | 1 |
-| `csharp-unit` | `version` | 16 |
-| `csharp-unit` | `warns` | 4 |
-| `csharp-unit` | `with` | 13 |
 | `fuzz` | `fuzz-c` | 1 |
 | `fuzz` | `fuzz-cc` | 31 |
-| `fuzz` | `fuzz-rs` | 11 |
+| `fuzz` | `fuzz-rs` | 21 |
 | `gui-xvfb` | `composer-gui` | 4 |
 | `gui-xvfb` | `desktop-gui` | 46 |
 | `gui-xvfb` | `e2e-gui` | 1 |
@@ -466,6 +376,26 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-indexer::codec` | 3 |
 | `rust-unit` | `graphein-indexer::confined` | 1 |
 | `rust-unit` | `graphein-indexer::reclaim` | 3 |
+| `rust-unit` | `graphein-mail-core::account_tests` | 2 |
+| `rust-unit` | `graphein-mail-core::calendar_store` | 1 |
+| `rust-unit` | `graphein-mail-core::command_log` | 1 |
+| `rust-unit` | `graphein-mail-core::extraction_service` | 1 |
+| `rust-unit` | `graphein-mail-core::family_helper_store` | 1 |
+| `rust-unit` | `graphein-mail-core::focus` | 1 |
+| `rust-unit` | `graphein-mail-core::indexer_link` | 1 |
+| `rust-unit` | `graphein-mail-core::list_keys` | 1 |
+| `rust-unit` | `graphein-mail-core::mbox_service` | 1 |
+| `rust-unit` | `graphein-mail-core::operations` | 1 |
+| `rust-unit` | `graphein-mail-core::phish_counts` | 2 |
+| `rust-unit` | `graphein-mail-core::policy` | 4 |
+| `rust-unit` | `graphein-mail-core::profile_backup` | 2 |
+| `rust-unit` | `graphein-mail-core::rule_engine` | 2 |
+| `rust-unit` | `graphein-mail-core::rule_store` | 1 |
+| `rust-unit` | `graphein-mail-core::search_docs` | 2 |
+| `rust-unit` | `graphein-mail-core::search_text` | 3 |
+| `rust-unit` | `graphein-mail-core::segmenter` | 4 |
+| `rust-unit` | `graphein-mail-core::thunderbird` | 1 |
+| `rust-unit` | `graphein-mail-core::watcher` | 3 |
 | `rust-unit` | `graphein-previewer::confined` | 4 |
 | `rust-unit` | `graphein-previewer::decode` | 7 |
 | `rust-unit` | `graphein-previewer::qr` | 3 |
@@ -474,3 +404,40 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-sanitizer::extract` | 1 |
 | `rust-unit` | `graphein-sanitizer::lib` | 7 |
 | `rust-unit` | `graphein-sanitizer::serve` | 7 |
+| `rust-unit` | `graphein-sqlite::lib` | 1 |
+| `rust-unit` | `mail-auth::ar` | 2 |
+| `rust-unit` | `mail-auth::dkim` | 3 |
+| `rust-unit` | `mail-auth::dns` | 2 |
+| `rust-unit` | `mail-auth::policy` | 2 |
+| `rust-unit` | `mail-auth::tags` | 2 |
+| `rust-unit` | `mail-auth::verdicts` | 1 |
+| `rust-unit` | `mail-jmap::client` | 2 |
+| `rust-unit` | `mail-mime::address` | 2 |
+| `rust-unit` | `mail-mime::asn1` | 5 |
+| `rust-unit` | `mail-mime::autocrypt` | 5 |
+| `rust-unit` | `mail-mime::compliance` | 2 |
+| `rust-unit` | `mail-mime::corpus` | 6 |
+| `rust-unit` | `mail-mime::lists` | 1 |
+| `rust-unit` | `mail-mime::mbox` | 1 |
+| `rust-unit` | `mail-mime::op` | 2 |
+| `rust-unit` | `mail-mime::parse` | 1 |
+| `rust-unit` | `mail-mime::pgp_packets` | 3 |
+| `rust-unit` | `mail-mime::pkcs12` | 4 |
+| `rust-unit` | `mail-mime::revocation` | 3 |
+| `rust-unit` | `mail-mime::summary` | 2 |
+| `rust-unit` | `mail-mime::text` | 1 |
+| `rust-unit` | `mail-mime::tnef` | 2 |
+| `rust-unit` | `mail-mime::verifier` | 2 |
+| `rust-unit` | `mail-mime::wire` | 1 |
+| `rust-unit` | `mail-proto::budget` | 2 |
+| `rust-unit` | `mail-proto::caldav` | 2 |
+| `rust-unit` | `mail-proto::ical` | 3 |
+| `rust-unit` | `mail-proto::imap` | 3 |
+| `rust-unit` | `mail-proto::sieve` | 1 |
+| `rust-unit` | `mail-proto::sieve_gen` | 1 |
+| `rust-unit` | `mail-proto::sieve_reader` | 5 |
+| `rust-unit` | `mail-proto::smtp` | 1 |
+| `rust-unit` | `mail-proto::tls_http` | 4 |
+| `rust-unit` | `mail-proto::vcard` | 2 |
+| `rust-unit` | `mail-signals::phish_corpus` | 2 |
+| `rust-unit` | `mail-signals::tests` | 13 |
