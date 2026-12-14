@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2003,
-  "catalog_sha256": "9baf0ec54c0e30e94c678062428b05df151fd9666b701f14768b0ef9ce6de292",
+  "total_tests": 2004,
+  "catalog_sha256": "8d346bcc48d343c079bf6198c300abfaff604662a170d921302a9b1d5e07f707",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 46,
     "cpp-integration": 120,
-    "cpp-unit": 1228,
+    "cpp-unit": 1229,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
@@ -4488,6 +4488,12 @@
       "layer": "cpp-unit",
       "suite": "LiteDocument",
       "name": "SuppliesAndRevokesPngResourcesAndBlocksExternalUrls"
+    },
+    {
+      "id": "cpp:LiteDocument.TableAlignCenterPositionsChildTableAndResetsInnerTextAlign",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "TableAlignCenterPositionsChildTableAndResetsInnerTextAlign"
     },
     {
       "id": "cpp:LiteDocument.WordBreakAnywhereShrinksAutoWidthEmailTableAndReflowsWider",
