@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `1998`
-- **Catalog SHA-256 (`catalog_sha256`):** `a1ca01673913fa90d9b2ef0acc474b3bf6b230b5ec41b1b643f8c76f52dbb557`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `294186e3ef173cf0713ac334b9541544830c6c5c8702f02e78baf89a18297821`
+- **Total tests:** `2000`
+- **Catalog SHA-256 (`catalog_sha256`):** `46f1a63c6ab1e24d4b46d7c4bb026cd7780f37c5a8ab5e40907eba1f409e2dc2`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `172e7b21c02bf44113942dfba559c763f2748f615ddf0266d73c30b9ffce1c06`
 
 ## Breakdown by layer
 
@@ -19,7 +19,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 338 |
+| `rust-unit` | 340 |
 
 ## Suites
 
@@ -395,11 +395,12 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::journal_chaos` | 3 |
 | `rust-unit` | `graphein-mail-core::list_keys` | 1 |
 | `rust-unit` | `graphein-mail-core::mbox_service` | 1 |
+| `rust-unit` | `graphein-mail-core::mod` | 1 |
 | `rust-unit` | `graphein-mail-core::operations` | 2 |
 | `rust-unit` | `graphein-mail-core::parse_guard` | 2 |
 | `rust-unit` | `graphein-mail-core::phish_counts` | 2 |
 | `rust-unit` | `graphein-mail-core::policy` | 4 |
-| `rust-unit` | `graphein-mail-core::profile_backup` | 2 |
+| `rust-unit` | `graphein-mail-core::profile_backup` | 3 |
 | `rust-unit` | `graphein-mail-core::replay_move_empty_trash` | 1 |
 | `rust-unit` | `graphein-mail-core::rule_engine` | 2 |
 | `rust-unit` | `graphein-mail-core::rule_store` | 1 |

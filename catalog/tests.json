@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "total_tests": 1998,
-  "catalog_sha256": "a1ca01673913fa90d9b2ef0acc474b3bf6b230b5ec41b1b643f8c76f52dbb557",
+  "total_tests": 2000,
+  "catalog_sha256": "46f1a63c6ab1e24d4b46d7c4bb026cd7780f37c5a8ab5e40907eba1f409e2dc2",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 46,
@@ -10,7 +10,7 @@
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
-    "rust-unit": 338
+    "rust-unit": 340
   },
   "tests": [
     {
@@ -10970,6 +10970,12 @@
       "name": "mozilla_status_parses_hex_header"
     },
     {
+      "id": "rust:graphein-mail-core::mod::uuid_v4_format_and_validation",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::mod",
+      "name": "uuid_v4_format_and_validation"
+    },
+    {
       "id": "rust:graphein-mail-core::operations::apply_folder_empty_journals_even_when_trash_only_has_optimistic_moves",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::operations",
@@ -11034,6 +11040,12 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::profile_backup",
       "name": "host_and_utf8_bound_validation"
+    },
+    {
+      "id": "rust:graphein-mail-core::profile_backup::parse_x509_subject_dn_formats_valid_cert_and_rejects_garbage",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::profile_backup",
+      "name": "parse_x509_subject_dn_formats_valid_cert_and_rejects_garbage"
     },
     {
       "id": "rust:graphein-mail-core::profile_backup::zip_writer_and_reader_round_trip",
