@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2000`
-- **Catalog SHA-256 (`catalog_sha256`):** `46f1a63c6ab1e24d4b46d7c4bb026cd7780f37c5a8ab5e40907eba1f409e2dc2`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `172e7b21c02bf44113942dfba559c763f2748f615ddf0266d73c30b9ffce1c06`
+- **Total tests:** `2001`
+- **Catalog SHA-256 (`catalog_sha256`):** `e2075f9067146a73131f5d5661a56fae33140c48a4c9d0952374188e8c86996d`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `c829bd07ef633afc32980914f0ab7eb7b809ff60b50e03368e0e7b381c72dc7c`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 46 |
 | `cpp-integration` | 120 |
-| `cpp-unit` | 1226 |
+| `cpp-unit` | 1227 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
@@ -292,7 +292,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ServerTrustEnvelope` | 1 |
 | `cpp-unit` | `ServerTrustRow` | 7 |
 | `cpp-unit` | `ServerTrustView` | 4 |
-| `cpp-unit` | `Session` | 21 |
+| `cpp-unit` | `Session` | 22 |
 | `cpp-unit` | `SetupOAuth` | 3 |
 | `cpp-unit` | `SidebarPerson` | 4 |
 | `cpp-unit` | `SignInController` | 3 |
