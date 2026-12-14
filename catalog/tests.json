@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2004,
-  "catalog_sha256": "8d346bcc48d343c079bf6198c300abfaff604662a170d921302a9b1d5e07f707",
+  "total_tests": 2007,
+  "catalog_sha256": "14a476f8263085b9467d51e7b69b4968efdeb31d7848c3e68abc15eeafb302cd",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 46,
     "cpp-integration": 120,
-    "cpp-unit": 1229,
+    "cpp-unit": 1230,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
-    "rust-unit": 341
+    "rust-unit": 343
   },
   "tests": [
     {
@@ -5328,6 +5328,12 @@
       "layer": "cpp-unit",
       "suite": "PhishScore",
       "name": "ManifestDedupKeysOnCanonicalUrlNotHost"
+    },
+    {
+      "id": "cpp:PhishScore.SoftSealRelaySpoofAndSpfOnlyProviderPassNeverSuppressWarnings",
+      "layer": "cpp-unit",
+      "suite": "PhishScore",
+      "name": "SoftSealRelaySpoofAndSpfOnlyProviderPassNeverSuppressWarnings"
     },
     {
       "id": "cpp:PhishScore.TrustedForwarderAndListSuppressP1",
@@ -11480,6 +11486,12 @@
       "name": "try_name_validates_strictly"
     },
     {
+      "id": "rust:mail-auth::evaluator::softseal_foreign_arc_seal_and_mismatched_originator_without_dkim_are_flagged",
+      "layer": "rust-unit",
+      "suite": "mail-auth::evaluator",
+      "name": "softseal_foreign_arc_seal_and_mismatched_originator_without_dkim_are_flagged"
+    },
+    {
       "id": "rust:mail-auth::policy::loads_shipped_sealer_signers",
       "layer": "rust-unit",
       "suite": "mail-auth::policy",
@@ -12012,6 +12024,12 @@
       "layer": "rust-unit",
       "suite": "mail-signals::tests",
       "name": "psl_rules_wildcards_and_exceptions"
+    },
+    {
+      "id": "rust:mail-signals::tests::sender_baseline_flags_missing_dkim_and_blocks_spf_only_learning",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "sender_baseline_flags_missing_dkim_and_blocks_spf_only_learning"
     },
     {
       "id": "rust:mail-signals::tests::sender_baseline_pack_apply_and_eviction",
