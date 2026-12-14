@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `1984`
-- **Catalog SHA-256 (`catalog_sha256`):** `b0df67089a873589d424fc4edf91ca0a4a7f077dd7eaf87d7e48f9c29899d716`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `f1cc20eedfa6d1e8853296e61f540a54bb2f4e91dcad3dee617128e17035e216`
+- **Total tests:** `1988`
+- **Catalog SHA-256 (`catalog_sha256`):** `b21d634b947f32d5b7e7ba78b789226f351e366d7c8507d95af3a69ea21fa6d2`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `e296907bbaf3bd8e48f6654ce934d22ac0ee7567ec7712fc18e3e1bfb349edaa`
 
 ## Breakdown by layer
 
@@ -19,7 +19,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 331 |
+| `rust-unit` | 335 |
 
 ## Suites
 
@@ -406,6 +406,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::search_docs` | 2 |
 | `rust-unit` | `graphein-mail-core::search_text` | 3 |
 | `rust-unit` | `graphein-mail-core::segmenter` | 4 |
+| `rust-unit` | `graphein-mail-core::sqlite_batch_optimizations` | 4 |
 | `rust-unit` | `graphein-mail-core::sqlite_writer_torture` | 2 |
 | `rust-unit` | `graphein-mail-core::sync_lifecycle_chaos` | 1 |
 | `rust-unit` | `graphein-mail-core::sync_progress_and_backfill` | 2 |

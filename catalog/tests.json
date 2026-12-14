@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "total_tests": 1984,
-  "catalog_sha256": "b0df67089a873589d424fc4edf91ca0a4a7f077dd7eaf87d7e48f9c29899d716",
+  "total_tests": 1988,
+  "catalog_sha256": "b21d634b947f32d5b7e7ba78b789226f351e366d7c8507d95af3a69ea21fa6d2",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 46,
@@ -10,7 +10,7 @@
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
-    "rust-unit": 331
+    "rust-unit": 335
   },
   "tests": [
     {
@@ -11058,6 +11058,30 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::segmenter",
       "name": "wrapped_and_localized_attribution"
+    },
+    {
+      "id": "rust:graphein-mail-core::sqlite_batch_optimizations::build_docs_batch_matches_build_doc_identically_across_rich_messages",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sqlite_batch_optimizations",
+      "name": "build_docs_batch_matches_build_doc_identically_across_rich_messages"
+    },
+    {
+      "id": "rust:graphein-mail-core::sqlite_batch_optimizations::bulk_due_snoozes_and_follow_ups_batch_per_account_with_single_journal_notify",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sqlite_batch_optimizations",
+      "name": "bulk_due_snoozes_and_follow_ups_batch_per_account_with_single_journal_notify"
+    },
+    {
+      "id": "rust:graphein-mail-core::sqlite_batch_optimizations::bulk_operations_1200_messages_preserve_deltas_journal_and_blob_refcounts",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sqlite_batch_optimizations",
+      "name": "bulk_operations_1200_messages_preserve_deltas_journal_and_blob_refcounts"
+    },
+    {
+      "id": "rust:graphein-mail-core::sqlite_batch_optimizations::save_flags_and_expunges_batches_1100_uids_accurately",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sqlite_batch_optimizations",
+      "name": "save_flags_and_expunges_batches_1100_uids_accurately"
     },
     {
       "id": "rust:graphein-mail-core::sqlite_writer_torture::sqlite_writer_queue_backpressure_unblocks_cleanly_on_drop",
