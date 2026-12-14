@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `1993`
-- **Catalog SHA-256 (`catalog_sha256`):** `fe1131801a3c0b85c769cca1ce69b835581842c2de7ae013cf838dddf8fdf36c`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `4e71a2266af2e0a6d879012c6156464366cb53b382a5e15a11b70924f7644f3f`
+- **Total tests:** `1998`
+- **Catalog SHA-256 (`catalog_sha256`):** `a1ca01673913fa90d9b2ef0acc474b3bf6b230b5ec41b1b643f8c76f52dbb557`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `294186e3ef173cf0713ac334b9541544830c6c5c8702f02e78baf89a18297821`
 
 ## Breakdown by layer
 
@@ -15,11 +15,11 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 46 |
 | `cpp-integration` | 120 |
-| `cpp-unit` | 1224 |
+| `cpp-unit` | 1226 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 335 |
+| `rust-unit` | 338 |
 
 ## Suites
 
@@ -145,10 +145,10 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `FeedStoreTest` | 8 |
 | `cpp-unit` | `FeedSweepTest` | 10 |
 | `cpp-unit` | `FetchCause` | 1 |
-| `cpp-unit` | `FetchMatrix` | 26 |
+| `cpp-unit` | `FetchMatrix` | 27 |
 | `cpp-unit` | `FetchPolicy` | 5 |
 | `cpp-unit` | `FetchReplyValidator` | 4 |
-| `cpp-unit` | `FetchSession` | 5 |
+| `cpp-unit` | `FetchSession` | 6 |
 | `cpp-unit` | `FetchSplit` | 2 |
 | `cpp-unit` | `FetcherEnvelope` | 3 |
 | `cpp-unit` | `FramePool` | 2 |
@@ -368,7 +368,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-fetcher::feed` | 5 |
 | `rust-unit` | `graphein-fetcher::feedparse` | 10 |
 | `rust-unit` | `graphein-fetcher::fetch` | 2 |
-| `rust-unit` | `graphein-fetcher::http1` | 4 |
+| `rust-unit` | `graphein-fetcher::http1` | 7 |
 | `rust-unit` | `graphein-fetcher::ico` | 4 |
 | `rust-unit` | `graphein-fetcher::psl` | 7 |
 | `rust-unit` | `graphein-fetcher::psl_libpsl` | 1 |

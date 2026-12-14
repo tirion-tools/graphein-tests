@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 1993,
-  "catalog_sha256": "fe1131801a3c0b85c769cca1ce69b835581842c2de7ae013cf838dddf8fdf36c",
+  "total_tests": 1998,
+  "catalog_sha256": "a1ca01673913fa90d9b2ef0acc474b3bf6b230b5ec41b1b643f8c76f52dbb557",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 46,
     "cpp-integration": 120,
-    "cpp-unit": 1224,
+    "cpp-unit": 1226,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
-    "rust-unit": 335
+    "rust-unit": 338
   },
   "tests": [
     {
@@ -3344,6 +3344,12 @@
       "name": "Formats"
     },
     {
+      "id": "cpp:FetchMatrix.KeepAliveReusesConnectionAndRecoversFromStaleClose",
+      "layer": "cpp-unit",
+      "suite": "FetchMatrix",
+      "name": "KeepAliveReusesConnectionAndRecoversFromStaleClose"
+    },
+    {
       "id": "cpp:FetchMatrix.Limits",
       "layer": "cpp-unit",
       "suite": "FetchMatrix",
@@ -3504,6 +3510,12 @@
       "layer": "cpp-unit",
       "suite": "FetchSession",
       "name": "Hop0MustMatchApprovedUrl"
+    },
+    {
+      "id": "cpp:FetchSession.KeepAliveReuseAndStaleFallback",
+      "layer": "cpp-unit",
+      "suite": "FetchSession",
+      "name": "KeepAliveReuseAndStaleFallback"
     },
     {
       "id": "cpp:FetchSession.OneRefusalPerUrlBeforeDns",
@@ -10416,6 +10428,24 @@
       "layer": "rust-unit",
       "suite": "graphein-fetcher::fetch",
       "name": "url_policy"
+    },
+    {
+      "id": "rust:graphein-fetcher::http1::keep_alive_eof_or_broken_pipe_before_head_is_stale_connection",
+      "layer": "rust-unit",
+      "suite": "graphein-fetcher::http1",
+      "name": "keep_alive_eof_or_broken_pipe_before_head_is_stale_connection"
+    },
+    {
+      "id": "rust:graphein-fetcher::http1::keep_alive_respects_connection_close_and_leftover_bytes",
+      "layer": "rust-unit",
+      "suite": "graphein-fetcher::http1",
+      "name": "keep_alive_respects_connection_close_and_leftover_bytes"
+    },
+    {
+      "id": "rust:graphein-fetcher::http1::keep_alive_reuses_stream_for_sequential_requests",
+      "layer": "rust-unit",
+      "suite": "graphein-fetcher::http1",
+      "name": "keep_alive_reuses_stream_for_sequential_requests"
     },
     {
       "id": "rust:graphein-fetcher::http1::revocation_crl_get_has_no_body",
