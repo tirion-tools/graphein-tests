@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "total_tests": 1963,
-  "catalog_sha256": "a2cbc55f2e35cfb8a9cc22f956690e714ae969c9678c53b27721c281c14706fc",
+  "total_tests": 1984,
+  "catalog_sha256": "b0df67089a873589d424fc4edf91ca0a4a7f077dd7eaf87d7e48f9c29899d716",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 46,
@@ -10,7 +10,7 @@
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
-    "rust-unit": 310
+    "rust-unit": 331
   },
   "tests": [
     {
@@ -10718,10 +10718,28 @@
       "name": "switch_removes_the_old_directory_once_the_reader_left_it"
     },
     {
+      "id": "rust:graphein-mail-core::account_session::can_skip_folder_from_status_enforces_all_safety_invariants",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::account_session",
+      "name": "can_skip_folder_from_status_enforces_all_safety_invariants"
+    },
+    {
       "id": "rust:graphein-mail-core::account_session::extend_pending_folder_empty_advances_through_bound_for_later_empty",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::account_session",
       "name": "extend_pending_folder_empty_advances_through_bound_for_later_empty"
+    },
+    {
+      "id": "rust:graphein-mail-core::account_session::format_uid_set_chunks_bounds_count_and_line_length",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::account_session",
+      "name": "format_uid_set_chunks_bounds_count_and_line_length"
+    },
+    {
+      "id": "rust:graphein-mail-core::account_session::gated_txt_transport_closes_on_broker_closed",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::account_session",
+      "name": "gated_txt_transport_closes_on_broker_closed"
     },
     {
       "id": "rust:graphein-mail-core::account_session::parse_copyuid_map_handles_ranges_lists_and_rejects_oversized",
@@ -10784,10 +10802,82 @@
       "name": "esp_bulk_checks_pass_and_alignment"
     },
     {
+      "id": "rust:graphein-mail-core::imap_batch_optimizations::batched_delete_server_drafts_collapses_into_one_store_and_expunge",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::imap_batch_optimizations",
+      "name": "batched_delete_server_drafts_collapses_into_one_store_and_expunge"
+    },
+    {
+      "id": "rust:graphein-mail-core::imap_batch_optimizations::batched_dns_txt_cache_reuses_resolver_across_fetch_body_batch",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::imap_batch_optimizations",
+      "name": "batched_dns_txt_cache_reuses_resolver_across_fetch_body_batch"
+    },
+    {
+      "id": "rust:graphein-mail-core::imap_batch_optimizations::batched_gmail_labels_and_all_mail_search_collapse_roundtrips",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::imap_batch_optimizations",
+      "name": "batched_gmail_labels_and_all_mail_search_collapse_roundtrips"
+    },
+    {
+      "id": "rust:graphein-mail-core::imap_batch_optimizations::batched_gmail_labels_emit_single_store_per_batch",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::imap_batch_optimizations",
+      "name": "batched_gmail_labels_emit_single_store_per_batch"
+    },
+    {
+      "id": "rust:graphein-mail-core::imap_batch_optimizations::batched_store_flags_tags_copy_and_delete_collapse_wire_roundtrips",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::imap_batch_optimizations",
+      "name": "batched_store_flags_tags_copy_and_delete_collapse_wire_roundtrips"
+    },
+    {
+      "id": "rust:graphein-mail-core::imap_batch_optimizations::list_status_skips_unchanged_examines_on_non_gmail_imap_and_syncs_changed_folders",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::imap_batch_optimizations",
+      "name": "list_status_skips_unchanged_examines_on_non_gmail_imap_and_syncs_changed_folders"
+    },
+    {
+      "id": "rust:graphein-mail-core::imap_batch_optimizations::warm_revocation_cache_hit_completes_synchronously_without_spawning_worker",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::imap_batch_optimizations",
+      "name": "warm_revocation_cache_hit_completes_synchronously_without_spawning_worker"
+    },
+    {
       "id": "rust:graphein-mail-core::indexer_link::decode_accepts_in_order_replies_and_rejects_violations",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::indexer_link",
       "name": "decode_accepts_in_order_replies_and_rejects_violations"
+    },
+    {
+      "id": "rust:graphein-mail-core::jmap_caldav_batching::caldav_ctag_short_circuit_and_sync_collection_with_412_fallback",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::jmap_caldav_batching",
+      "name": "caldav_ctag_short_circuit_and_sync_collection_with_412_fallback"
+    },
+    {
+      "id": "rust:graphein-mail-core::jmap_caldav_batching::caldav_without_sync_token_diffs_list_etags_deletes_vanished_and_multigets_only_changed",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::jmap_caldav_batching",
+      "name": "caldav_without_sync_token_diffs_list_etags_deletes_vanished_and_multigets_only_changed"
+    },
+    {
+      "id": "rust:graphein-mail-core::jmap_caldav_batching::http1_keep_alive_reuses_single_tcp_connection_and_recovers_on_close",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::jmap_caldav_batching",
+      "name": "http1_keep_alive_reuses_single_tcp_connection_and_recovers_on_close"
+    },
+    {
+      "id": "rust:graphein-mail-core::jmap_caldav_batching::jmap_replay_journal_batches_coalesces_handles_partial_errors_and_folder_ops",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::jmap_caldav_batching",
+      "name": "jmap_replay_journal_batches_coalesces_handles_partial_errors_and_folder_ops"
+    },
+    {
+      "id": "rust:graphein-mail-core::jmap_caldav_batching::jmap_sync_chains_mailbox_changes_and_get_in_one_post_and_gcs_destroyed_blobs",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::jmap_caldav_batching",
+      "name": "jmap_sync_chains_mailbox_changes_and_get_in_one_post_and_gcs_destroyed_blobs"
     },
     {
       "id": "rust:graphein-mail-core::journal_chaos::causal_journal_same_message_chains_and_empty_trash_preserve_replay_integrity",
@@ -10986,6 +11076,18 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::sync_lifecycle_chaos",
       "name": "rapid_offline_toggle_outbox_races_and_mid_sync_drop_stay_bounded_and_clean"
+    },
+    {
+      "id": "rust:graphein-mail-core::sync_progress_and_backfill::bounded_body_sync_completes_pass_promptly_and_drains_via_backfill",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sync_progress_and_backfill",
+      "name": "bounded_body_sync_completes_pass_promptly_and_drains_via_backfill"
+    },
+    {
+      "id": "rust:graphein-mail-core::sync_progress_and_backfill::poll_pass_emitting_sync_progress_always_emits_sync_done",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sync_progress_and_backfill",
+      "name": "poll_pass_emitting_sync_progress_always_emits_sync_done"
     },
     {
       "id": "rust:graphein-mail-core::thunderbird::plans_mbox_and_maildir_and_skips_non_mail",
@@ -11288,6 +11390,12 @@
       "name": "parses_spam_status_spamd_and_pairs"
     },
     {
+      "id": "rust:mail-jmap::client::call_batch_chains_multiple_methods_with_result_references",
+      "layer": "rust-unit",
+      "suite": "mail-jmap::client",
+      "name": "call_batch_chains_multiple_methods_with_result_references"
+    },
+    {
       "id": "rust:mail-jmap::client::listens_to_sse_state_events",
       "layer": "rust-unit",
       "suite": "mail-jmap::client",
@@ -11576,6 +11684,12 @@
       "name": "discovers_calendars_and_queries_and_syncs"
     },
     {
+      "id": "rust:mail-proto::caldav::list_etags_skips_collection_and_multiget_chunks_by_50",
+      "layer": "rust-unit",
+      "suite": "mail-proto::caldav",
+      "name": "list_etags_skips_collection_and_multiget_chunks_by_50"
+    },
+    {
       "id": "rust:mail-proto::caldav::rejects_xxe_doctype_and_cross_host_hrefs",
       "layer": "rust-unit",
       "suite": "mail-proto::caldav",
@@ -11664,6 +11778,18 @@
       "layer": "rust-unit",
       "suite": "mail-proto::smtp",
       "name": "ehlo_and_chunking_transaction_tracks_phase"
+    },
+    {
+      "id": "rust:mail-proto::tls_http::brokered_http_evicts_connection_past_idle_timeout",
+      "layer": "rust-unit",
+      "suite": "mail-proto::tls_http",
+      "name": "brokered_http_evicts_connection_past_idle_timeout"
+    },
+    {
+      "id": "rust:mail-proto::tls_http::brokered_http_reuses_keep_alive_tls_socket_and_recovers_on_server_close",
+      "layer": "rust-unit",
+      "suite": "mail-proto::tls_http",
+      "name": "brokered_http_reuses_keep_alive_tls_socket_and_recovers_on_server_close"
     },
     {
       "id": "rust:mail-proto::tls_http::cert_exception_checks_host_port_expiry_and_constant_time_sha",

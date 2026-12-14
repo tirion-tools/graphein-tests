@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `1963`
-- **Catalog SHA-256 (`catalog_sha256`):** `a2cbc55f2e35cfb8a9cc22f956690e714ae969c9678c53b27721c281c14706fc`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `8ed69dc3a6f853c43c1734d25ffbe6623f0e8a224c54f0451abf5e000460dc6e`
+- **Total tests:** `1984`
+- **Catalog SHA-256 (`catalog_sha256`):** `b0df67089a873589d424fc4edf91ca0a4a7f077dd7eaf87d7e48f9c29899d716`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `f1cc20eedfa6d1e8853296e61f540a54bb2f4e91dcad3dee617128e17035e216`
 
 ## Breakdown by layer
 
@@ -19,7 +19,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 310 |
+| `rust-unit` | 331 |
 
 ## Suites
 
@@ -381,7 +381,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-indexer::codec` | 3 |
 | `rust-unit` | `graphein-indexer::confined` | 1 |
 | `rust-unit` | `graphein-indexer::reclaim` | 3 |
-| `rust-unit` | `graphein-mail-core::account_session` | 2 |
+| `rust-unit` | `graphein-mail-core::account_session` | 5 |
 | `rust-unit` | `graphein-mail-core::account_tests` | 2 |
 | `rust-unit` | `graphein-mail-core::calendar_store` | 2 |
 | `rust-unit` | `graphein-mail-core::command_log` | 1 |
@@ -389,7 +389,9 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::extraction_service` | 1 |
 | `rust-unit` | `graphein-mail-core::family_helper_store` | 1 |
 | `rust-unit` | `graphein-mail-core::focus` | 1 |
+| `rust-unit` | `graphein-mail-core::imap_batch_optimizations` | 7 |
 | `rust-unit` | `graphein-mail-core::indexer_link` | 1 |
+| `rust-unit` | `graphein-mail-core::jmap_caldav_batching` | 5 |
 | `rust-unit` | `graphein-mail-core::journal_chaos` | 3 |
 | `rust-unit` | `graphein-mail-core::list_keys` | 1 |
 | `rust-unit` | `graphein-mail-core::mbox_service` | 1 |
@@ -406,6 +408,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::segmenter` | 4 |
 | `rust-unit` | `graphein-mail-core::sqlite_writer_torture` | 2 |
 | `rust-unit` | `graphein-mail-core::sync_lifecycle_chaos` | 1 |
+| `rust-unit` | `graphein-mail-core::sync_progress_and_backfill` | 2 |
 | `rust-unit` | `graphein-mail-core::thunderbird` | 1 |
 | `rust-unit` | `graphein-mail-core::watcher` | 3 |
 | `rust-unit` | `graphein-previewer::confined` | 4 |
@@ -423,7 +426,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `mail-auth::policy` | 2 |
 | `rust-unit` | `mail-auth::tags` | 2 |
 | `rust-unit` | `mail-auth::verdicts` | 1 |
-| `rust-unit` | `mail-jmap::client` | 2 |
+| `rust-unit` | `mail-jmap::client` | 3 |
 | `rust-unit` | `mail-mime::address` | 2 |
 | `rust-unit` | `mail-mime::asn1` | 5 |
 | `rust-unit` | `mail-mime::autocrypt` | 5 |
@@ -442,14 +445,14 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `mail-mime::verifier` | 2 |
 | `rust-unit` | `mail-mime::wire` | 1 |
 | `rust-unit` | `mail-proto::budget` | 2 |
-| `rust-unit` | `mail-proto::caldav` | 2 |
+| `rust-unit` | `mail-proto::caldav` | 3 |
 | `rust-unit` | `mail-proto::ical` | 3 |
 | `rust-unit` | `mail-proto::imap` | 3 |
 | `rust-unit` | `mail-proto::sieve` | 1 |
 | `rust-unit` | `mail-proto::sieve_gen` | 1 |
 | `rust-unit` | `mail-proto::sieve_reader` | 5 |
 | `rust-unit` | `mail-proto::smtp` | 1 |
-| `rust-unit` | `mail-proto::tls_http` | 4 |
+| `rust-unit` | `mail-proto::tls_http` | 6 |
 | `rust-unit` | `mail-proto::vcard` | 2 |
 | `rust-unit` | `mail-signals::phish_corpus` | 2 |
 | `rust-unit` | `mail-signals::tests` | 13 |
