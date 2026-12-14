@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `1988`
-- **Catalog SHA-256 (`catalog_sha256`):** `b21d634b947f32d5b7e7ba78b789226f351e366d7c8507d95af3a69ea21fa6d2`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `e296907bbaf3bd8e48f6654ce934d22ac0ee7567ec7712fc18e3e1bfb349edaa`
+- **Total tests:** `1993`
+- **Catalog SHA-256 (`catalog_sha256`):** `fe1131801a3c0b85c769cca1ce69b835581842c2de7ae013cf838dddf8fdf36c`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `4e71a2266af2e0a6d879012c6156464366cb53b382a5e15a11b70924f7644f3f`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 46 |
 | `cpp-integration` | 120 |
-| `cpp-unit` | 1219 |
+| `cpp-unit` | 1224 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
@@ -126,7 +126,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `DiscoveryNamePolicy` | 1 |
 | `cpp-unit` | `DiscoveryWire` | 4 |
 | `cpp-unit` | `DisplayText` | 3 |
-| `cpp-unit` | `Dnsbl` | 6 |
+| `cpp-unit` | `Dnsbl` | 7 |
 | `cpp-unit` | `DocscanE2E` | 3 |
 | `cpp-unit` | `DocscanUnit` | 2 |
 | `cpp-unit` | `DocumentLinks` | 4 |
@@ -154,7 +154,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `FramePool` | 2 |
 | `cpp-unit` | `FrameReader` | 2 |
 | `cpp-unit` | `FrameValidator` | 6 |
-| `cpp-unit` | `Gravatar` | 7 |
+| `cpp-unit` | `Gravatar` | 8 |
 | `cpp-unit` | `GtkMaps` | 3 |
 | `cpp-unit` | `HappyEyeballs` | 6 |
 | `cpp-unit` | `HelperResponses` | 2 |
@@ -235,14 +235,14 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `PreviewValidator` | 4 |
 | `cpp-unit` | `ProcCheckReal` | 1 |
 | `cpp-unit` | `ProcTree` | 12 |
-| `cpp-unit` | `Profile` | 37 |
+| `cpp-unit` | `Profile` | 38 |
 | `cpp-unit` | `ProfileFolder` | 7 |
 | `cpp-unit` | `ProtectedAttachment` | 11 |
 | `cpp-unit` | `ProtectedReader` | 10 |
 | `cpp-unit` | `ProtectionChip` | 1 |
 | `cpp-unit` | `Provider` | 3 |
 | `cpp-unit` | `QrLines` | 2 |
-| `cpp-unit` | `Queries` | 12 |
+| `cpp-unit` | `Queries` | 13 |
 | `cpp-unit` | `QueryWithDeadline` | 2 |
 | `cpp-unit` | `QueryWorker` | 7 |
 | `cpp-unit` | `QueryWorkerTrace` | 1 |
@@ -319,7 +319,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `TokenEndpoint` | 1 |
 | `cpp-unit` | `TokenManager` | 8 |
 | `cpp-unit` | `TokenResponse` | 6 |
-| `cpp-unit` | `ToolsFixture` | 16 |
+| `cpp-unit` | `ToolsFixture` | 17 |
 | `cpp-unit` | `TooltipState` | 4 |
 | `cpp-unit` | `TrackerHosts` | 3 |
 | `cpp-unit` | `Transport` | 8 |

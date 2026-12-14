@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 1988,
-  "catalog_sha256": "b21d634b947f32d5b7e7ba78b789226f351e366d7c8507d95af3a69ea21fa6d2",
+  "total_tests": 1993,
+  "catalog_sha256": "fe1131801a3c0b85c769cca1ce69b835581842c2de7ae013cf838dddf8fdf36c",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 46,
     "cpp-integration": 120,
-    "cpp-unit": 1219,
+    "cpp-unit": 1224,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
@@ -2672,6 +2672,12 @@
       "name": "ClassifiesDocumentedCodesAndErrorConditions"
     },
     {
+      "id": "cpp:Dnsbl.ConcurrentBatchLookupMatchesSerialAndRespectsCancellation",
+      "layer": "cpp-unit",
+      "suite": "Dnsbl",
+      "name": "ConcurrentBatchLookupMatchesSerialAndRespectsCancellation"
+    },
+    {
       "id": "cpp:Dnsbl.KeyShapeAndPreDnsDomainValidation",
       "layer": "cpp-unit",
       "suite": "Dnsbl",
@@ -3600,6 +3606,12 @@
       "layer": "cpp-unit",
       "suite": "FrameValidator",
       "name": "ResourceEpochBounds"
+    },
+    {
+      "id": "cpp:Gravatar.BatchesMultipleMissesIntoSingleFetchBatchAfterDebounce",
+      "layer": "cpp-unit",
+      "suite": "Gravatar",
+      "name": "BatchesMultipleMissesIntoSingleFetchBatchAfterDebounce"
     },
     {
       "id": "cpp:Gravatar.CacheFetchesOnceAndPersistsHitToDisk",
@@ -5816,6 +5828,12 @@
       "name": "FolderOpenAutoSelectMode"
     },
     {
+      "id": "cpp:Profile.FolderSelectAllShortCircuitsMarkReadAndEmptyTrash",
+      "layer": "cpp-unit",
+      "suite": "Profile",
+      "name": "FolderSelectAllShortCircuitsMarkReadAndEmptyTrash"
+    },
+    {
       "id": "cpp:Profile.FolderTreeOrderAndCollapse",
       "layer": "cpp-unit",
       "suite": "Profile",
@@ -6240,6 +6258,12 @@
       "layer": "cpp-unit",
       "suite": "Queries",
       "name": "ActingFolderFallsBackToLabelAndActingFoldersListsAllNonTrashCopies"
+    },
+    {
+      "id": "cpp:Queries.ActingFoldersOfMessagesMatchesPerIdAcrossMultipleChunks",
+      "layer": "cpp-unit",
+      "suite": "Queries",
+      "name": "ActingFoldersOfMessagesMatchesPerIdAcrossMultipleChunks"
     },
     {
       "id": "cpp:Queries.CountReceivedSinceAndIndexOf",
@@ -8568,6 +8592,12 @@
       "layer": "cpp-unit",
       "suite": "ToolsFixture",
       "name": "ThunderbirdReviewPlanThenSequentialImports"
+    },
+    {
+      "id": "cpp:ToolsFixture.TrashSubscriptionChunksOverMaxTargets",
+      "layer": "cpp-unit",
+      "suite": "ToolsFixture",
+      "name": "TrashSubscriptionChunksOverMaxTargets"
     },
     {
       "id": "cpp:ToolsFixture.UnsubscribeOffersAndMethods",
