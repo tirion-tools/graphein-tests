@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 1916,
-  "catalog_sha256": "1bf0b6ab2673fc1c52ba6457b2d1996e429597768d02a28b2c6b1474b4cd0612",
+  "total_tests": 1963,
+  "catalog_sha256": "a2cbc55f2e35cfb8a9cc22f956690e714ae969c9678c53b27721c281c14706fc",
   "counts_by_layer": {
     "conformance": 161,
-    "cpp-e2e": 45,
+    "cpp-e2e": 46,
     "cpp-integration": 120,
-    "cpp-unit": 1194,
+    "cpp-unit": 1219,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
-    "rust-unit": 289
+    "rust-unit": 310
   },
   "tests": [
     {
@@ -980,6 +980,30 @@
       "name": "UI-022"
     },
     {
+      "id": "cpp:AccountFavicon.CachePersistsHitAndRespectsOfflineAndTtl",
+      "layer": "cpp-unit",
+      "suite": "AccountFavicon",
+      "name": "CachePersistsHitAndRespectsOfflineAndTtl"
+    },
+    {
+      "id": "cpp:AccountFavicon.CandidateUrlsForKnownAndCustomDomains",
+      "layer": "cpp-unit",
+      "suite": "AccountFavicon",
+      "name": "CandidateUrlsForKnownAndCustomDomains"
+    },
+    {
+      "id": "cpp:AccountFavicon.DomainExtractionAndValidation",
+      "layer": "cpp-unit",
+      "suite": "AccountFavicon",
+      "name": "DomainExtractionAndValidation"
+    },
+    {
+      "id": "cpp:AccountFavicon.PixelsScalePreservesAspectRatioAndTransparency",
+      "layer": "cpp-unit",
+      "suite": "AccountFavicon",
+      "name": "PixelsScalePreservesAspectRatioAndTransparency"
+    },
+    {
       "id": "cpp:AccountRecord.FromWireMatchesWhatTheEngineStores",
       "layer": "cpp-unit",
       "suite": "AccountRecord",
@@ -1394,6 +1418,12 @@
       "name": "JunkBannerOffersVouchingAndNeverOnAuthFailures"
     },
     {
+      "id": "cpp:AutoJunk.ServerSpamGetsJunkBannerAndNeverOpensLinksSilently",
+      "layer": "cpp-unit",
+      "suite": "AutoJunk",
+      "name": "ServerSpamGetsJunkBannerAndNeverOpensLinksSilently"
+    },
+    {
       "id": "cpp:AutoUpdateStatus.CurrentShowsNothing",
       "layer": "cpp-unit",
       "suite": "AutoUpdateStatus",
@@ -1724,6 +1754,36 @@
       "name": "StructureLinesNameThePlace"
     },
     {
+      "id": "cpp:CleanUrl.ConditionalMarketoTokenPreservedOnUnsubscribe",
+      "layer": "cpp-unit",
+      "suite": "CleanUrl",
+      "name": "ConditionalMarketoTokenPreservedOnUnsubscribe"
+    },
+    {
+      "id": "cpp:CleanUrl.DomainScopedTrackers",
+      "layer": "cpp-unit",
+      "suite": "CleanUrl",
+      "name": "DomainScopedTrackers"
+    },
+    {
+      "id": "cpp:CleanUrl.LeavesNonHttpAndNoQueryUntouched",
+      "layer": "cpp-unit",
+      "suite": "CleanUrl",
+      "name": "LeavesNonHttpAndNoQueryUntouched"
+    },
+    {
+      "id": "cpp:CleanUrl.PreservesAuthAndFunctionalParams",
+      "layer": "cpp-unit",
+      "suite": "CleanUrl",
+      "name": "PreservesAuthAndFunctionalParams"
+    },
+    {
+      "id": "cpp:CleanUrl.StripsUniversalTrackersAndDropsEmptyQuery",
+      "layer": "cpp-unit",
+      "suite": "CleanUrl",
+      "name": "StripsUniversalTrackersAndDropsEmptyQuery"
+    },
+    {
       "id": "cpp:Codec.Base64UrlVectors",
       "layer": "cpp-unit",
       "suite": "Codec",
@@ -1800,6 +1860,12 @@
       "layer": "cpp-unit",
       "suite": "Compile",
       "name": "DateRanges"
+    },
+    {
+      "id": "cpp:Compile.ExactAddressFieldCompilesToAddressesBTreeIndex",
+      "layer": "cpp-unit",
+      "suite": "Compile",
+      "name": "ExactAddressFieldCompilesToAddressesBTreeIndex"
     },
     {
       "id": "cpp:Compile.FiltersAreParameterized",
@@ -2838,6 +2904,12 @@
       "layer": "cpp-unit",
       "suite": "Features",
       "name": "EngineThatKeepsFailingOffersTryAgain"
+    },
+    {
+      "id": "cpp:Features.FailedSyncOperationCanBeDismissedAndRetryAllParsesDispatchesEveryHold",
+      "layer": "cpp-unit",
+      "suite": "Features",
+      "name": "FailedSyncOperationCanBeDismissedAndRetryAllParsesDispatchesEveryHold"
     },
     {
       "id": "cpp:Features.FindDuplicatesMergesIntoTheKeeper",
@@ -4310,6 +4382,12 @@
       "name": "FindWheelScrollZoomAndA11yJson"
     },
     {
+      "id": "cpp:LiteDocument.LinkHoveredTracksMoveRightClickAndLeave",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "LinkHoveredTracksMoveRightClickAndLeave"
+    },
+    {
       "id": "cpp:LiteDocument.PerfDeepNestedFlexboxAndLongParagraphDoNotBlowUp",
       "layer": "cpp-unit",
       "suite": "LiteDocument",
@@ -4392,6 +4470,12 @@
       "layer": "cpp-unit",
       "suite": "LiteDocument",
       "name": "WordBreakAnywhereShrinksAutoWidthEmailTableAndReflowsWider"
+    },
+    {
+      "id": "cpp:LiteRendererE2E.RapidOpenTransitionsWithViewportChangeAvoidStaleFrames",
+      "layer": "cpp-e2e",
+      "suite": "LiteRendererE2E",
+      "name": "RapidOpenTransitionsWithViewportChangeAvoidStaleFrames"
     },
     {
       "id": "cpp:LiteRendererE2E.SandboxedBurstResourceSupplyAndViewportResizeNeverStalls",
@@ -6152,6 +6236,12 @@
       "name": "AccountsWithServersAndOutboxWaiting"
     },
     {
+      "id": "cpp:Queries.ActingFolderFallsBackToLabelAndActingFoldersListsAllNonTrashCopies",
+      "layer": "cpp-unit",
+      "suite": "Queries",
+      "name": "ActingFolderFallsBackToLabelAndActingFoldersListsAllNonTrashCopies"
+    },
+    {
       "id": "cpp:Queries.CountReceivedSinceAndIndexOf",
       "layer": "cpp-unit",
       "suite": "Queries",
@@ -6546,6 +6636,12 @@
       "layer": "cpp-unit",
       "suite": "RendererEnvelope",
       "name": "LinkFocusedBox"
+    },
+    {
+      "id": "cpp:RendererEnvelope.LinkHoveredBounds",
+      "layer": "cpp-unit",
+      "suite": "RendererEnvelope",
+      "name": "LinkHoveredBounds"
     },
     {
       "id": "cpp:RendererEnvelope.SetZoomPresetsOnly",
@@ -7676,6 +7772,18 @@
       "name": "PrefetchAtOpenAfterAReloadAndAtTheFirstEditOfATypingSession"
     },
     {
+      "id": "cpp:Session.QueryMatchesWalksAllBatchesPastReaderCap",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "QueryMatchesWalksAllBatchesPastReaderCap"
+    },
+    {
+      "id": "cpp:Session.RefreshPreservesLoadedPagesAcrossChangeSet",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "RefreshPreservesLoadedPagesAcrossChangeSet"
+    },
+    {
       "id": "cpp:Session.SnippetsFromSearchText",
       "layer": "cpp-unit",
       "suite": "Session",
@@ -8748,6 +8856,54 @@
       "layer": "cpp-unit",
       "suite": "UnsubscribeSession",
       "name": "RefusalsAndViolations"
+    },
+    {
+      "id": "cpp:UpdateCheckerTest.AsyncLifecycleAvailableUpToDateAndError",
+      "layer": "cpp-unit",
+      "suite": "UpdateCheckerTest",
+      "name": "AsyncLifecycleAvailableUpToDateAndError"
+    },
+    {
+      "id": "cpp:UpdateCheckerTest.CompareVersions",
+      "layer": "cpp-unit",
+      "suite": "UpdateCheckerTest",
+      "name": "CompareVersions"
+    },
+    {
+      "id": "cpp:UpdateCheckerTest.DismissedOperationsPersistAndDismissAllClearsBatch",
+      "layer": "cpp-unit",
+      "suite": "UpdateCheckerTest",
+      "name": "DismissedOperationsPersistAndDismissAllClearsBatch"
+    },
+    {
+      "id": "cpp:UpdateCheckerTest.LaunchCooldown",
+      "layer": "cpp-unit",
+      "suite": "UpdateCheckerTest",
+      "name": "LaunchCooldown"
+    },
+    {
+      "id": "cpp:UpdateCheckerTest.PrefsRoundTrip",
+      "layer": "cpp-unit",
+      "suite": "UpdateCheckerTest",
+      "name": "PrefsRoundTrip"
+    },
+    {
+      "id": "cpp:UpdateCheckerTest.RecentSearchesPersistRoundTripAndCap",
+      "layer": "cpp-unit",
+      "suite": "UpdateCheckerTest",
+      "name": "RecentSearchesPersistRoundTripAndCap"
+    },
+    {
+      "id": "cpp:UpdateCheckerTest.SearchCtrlADeleteByQueryResolvesUncappedAndRejectsStale",
+      "layer": "cpp-unit",
+      "suite": "UpdateCheckerTest",
+      "name": "SearchCtrlADeleteByQueryResolvesUncappedAndRejectsStale"
+    },
+    {
+      "id": "cpp:UpdateCheckerTest.SearchSelectAllAcrossPagesPreservedOnAppend",
+      "layer": "cpp-unit",
+      "suite": "UpdateCheckerTest",
+      "name": "SearchSelectAllAcrossPagesPreservedOnAppend"
     },
     {
       "id": "cpp:Validate.BlobRefMustMatchDigest",
@@ -10256,6 +10412,30 @@
       "name": "unsubscribe_post_is_exact_and_status_only"
     },
     {
+      "id": "rust:graphein-fetcher::ico::decodes_24bpp_dib_with_and_mask",
+      "layer": "rust-unit",
+      "suite": "graphein-fetcher::ico",
+      "name": "decodes_24bpp_dib_with_and_mask"
+    },
+    {
+      "id": "rust:graphein-fetcher::ico::decodes_32bpp_dib_bottom_up",
+      "layer": "rust-unit",
+      "suite": "graphein-fetcher::ico",
+      "name": "decodes_32bpp_dib_bottom_up"
+    },
+    {
+      "id": "rust:graphein-fetcher::ico::decodes_embedded_png_and_prefers_32px",
+      "layer": "rust-unit",
+      "suite": "graphein-fetcher::ico",
+      "name": "decodes_embedded_png_and_prefers_32px"
+    },
+    {
+      "id": "rust:graphein-fetcher::ico::refuses_truncated_or_bad_ico",
+      "layer": "rust-unit",
+      "suite": "graphein-fetcher::ico",
+      "name": "refuses_truncated_or_bad_ico"
+    },
+    {
       "id": "rust:graphein-fetcher::psl::deep_hosts_and_long_labels",
       "layer": "rust-unit",
       "suite": "graphein-fetcher::psl",
@@ -10302,6 +10482,24 @@
       "layer": "rust-unit",
       "suite": "graphein-fetcher::psl_libpsl",
       "name": "registrable_matches_libpsl_on_the_pinned_list"
+    },
+    {
+      "id": "rust:graphein-fetcher::release::parses_latest_release_object",
+      "layer": "rust-unit",
+      "suite": "graphein-fetcher::release",
+      "name": "parses_latest_release_object"
+    },
+    {
+      "id": "rust:graphein-fetcher::release::parses_release_array_skipping_drafts",
+      "layer": "rust-unit",
+      "suite": "graphein-fetcher::release",
+      "name": "parses_release_array_skipping_drafts"
+    },
+    {
+      "id": "rust:graphein-fetcher::release::rejects_wrong_repo_url_or_bad_tag_or_deep_json",
+      "layer": "rust-unit",
+      "suite": "graphein-fetcher::release",
+      "name": "rejects_wrong_repo_url_or_bad_tag_or_deep_json"
     },
     {
       "id": "rust:graphein-fetcher::revocation::a_malformed_certificate_is_refused",
@@ -10520,6 +10718,18 @@
       "name": "switch_removes_the_old_directory_once_the_reader_left_it"
     },
     {
+      "id": "rust:graphein-mail-core::account_session::extend_pending_folder_empty_advances_through_bound_for_later_empty",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::account_session",
+      "name": "extend_pending_folder_empty_advances_through_bound_for_later_empty"
+    },
+    {
+      "id": "rust:graphein-mail-core::account_session::parse_copyuid_map_handles_ranges_lists_and_rejects_oversized",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::account_session",
+      "name": "parse_copyuid_map_handles_ranges_lists_and_rejects_oversized"
+    },
+    {
       "id": "rust:graphein-mail-core::account_tests::five_stage_plaintext_run_emits_progress_and_infers_roles",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::account_tests",
@@ -10538,10 +10748,22 @@
       "name": "attendees_serialize_with_exact_keys"
     },
     {
+      "id": "rust:graphein-mail-core::calendar_store::upsert_calendar_and_save_event_emit_change_set",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::calendar_store",
+      "name": "upsert_calendar_and_save_event_emit_change_set"
+    },
+    {
       "id": "rust:graphein-mail-core::command_log::find_and_record_round_trip",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::command_log",
       "name": "find_and_record_round_trip"
+    },
+    {
+      "id": "rust:graphein-mail-core::engine::caldav_discovery_targets_cover_gmail_fastmail_and_imap",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::engine",
+      "name": "caldav_discovery_targets_cover_gmail_fastmail_and_imap"
     },
     {
       "id": "rust:graphein-mail-core::extraction_service::wire_kind_and_bounded_reader",
@@ -10568,6 +10790,24 @@
       "name": "decode_accepts_in_order_replies_and_rejects_violations"
     },
     {
+      "id": "rust:graphein-mail-core::journal_chaos::causal_journal_same_message_chains_and_empty_trash_preserve_replay_integrity",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::journal_chaos",
+      "name": "causal_journal_same_message_chains_and_empty_trash_preserve_replay_integrity"
+    },
+    {
+      "id": "rust:graphein-mail-core::journal_chaos::multi_folder_and_threaded_bulk_delete_leaves_zero_stragglers",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::journal_chaos",
+      "name": "multi_folder_and_threaded_bulk_delete_leaves_zero_stragglers"
+    },
+    {
+      "id": "rust:graphein-mail-core::journal_chaos::seeded_random_journal_mutation_chaos_maintains_invariants",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::journal_chaos",
+      "name": "seeded_random_journal_mutation_chaos_maintains_invariants"
+    },
+    {
       "id": "rust:graphein-mail-core::list_keys::store_and_backfill_compute_keys",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::list_keys",
@@ -10580,10 +10820,28 @@
       "name": "mozilla_status_parses_hex_header"
     },
     {
+      "id": "rust:graphein-mail-core::operations::apply_folder_empty_journals_even_when_trash_only_has_optimistic_moves",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::operations",
+      "name": "apply_folder_empty_journals_even_when_trash_only_has_optimistic_moves"
+    },
+    {
       "id": "rust:graphein-mail-core::operations::keyword_sanitizes_non_atom_chars",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::operations",
       "name": "keyword_sanitizes_non_atom_chars"
+    },
+    {
+      "id": "rust:graphein-mail-core::parse_guard::disarm_all_clears_active_slots_and_blocks_new_begins",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::parse_guard",
+      "name": "disarm_all_clears_active_slots_and_blocks_new_begins"
+    },
+    {
+      "id": "rust:graphein-mail-core::parse_guard::prune_stale_removes_already_parsed_and_deleted_keeps_unparsed_and_timeouts",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::parse_guard",
+      "name": "prune_stale_removes_already_parsed_and_deleted_keeps_unparsed_and_timeouts"
     },
     {
       "id": "rust:graphein-mail-core::phish_counts::add_and_prune_old_months",
@@ -10632,6 +10890,12 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::profile_backup",
       "name": "zip_writer_and_reader_round_trip"
+    },
+    {
+      "id": "rust:graphein-mail-core::replay_move_empty_trash::replay_set_flags_move_and_empty_trash_converges_over_mock_imap",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::replay_move_empty_trash",
+      "name": "replay_set_flags_move_and_empty_trash_converges_over_mock_imap"
     },
     {
       "id": "rust:graphein-mail-core::rule_engine::domain_match_handles_exact_and_subdomains",
@@ -10704,6 +10968,24 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::segmenter",
       "name": "wrapped_and_localized_attribution"
+    },
+    {
+      "id": "rust:graphein-mail-core::sqlite_writer_torture::sqlite_writer_queue_backpressure_unblocks_cleanly_on_drop",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sqlite_writer_torture",
+      "name": "sqlite_writer_queue_backpressure_unblocks_cleanly_on_drop"
+    },
+    {
+      "id": "rust:graphein-mail-core::sqlite_writer_torture::sqlite_writer_wal_contention_scrub_backup_and_clean_shutdown",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sqlite_writer_torture",
+      "name": "sqlite_writer_wal_contention_scrub_backup_and_clean_shutdown"
+    },
+    {
+      "id": "rust:graphein-mail-core::sync_lifecycle_chaos::rapid_offline_toggle_outbox_races_and_mid_sync_drop_stay_bounded_and_clean",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sync_lifecycle_chaos",
+      "name": "rapid_offline_toggle_outbox_races_and_mid_sync_drop_stay_bounded_and_clean"
     },
     {
       "id": "rust:graphein-mail-core::thunderbird::plans_mbox_and_maildir_and_skips_non_mail",

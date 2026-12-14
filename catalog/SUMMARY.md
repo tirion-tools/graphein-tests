@@ -4,22 +4,22 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `1916`
-- **Catalog SHA-256 (`catalog_sha256`):** `1bf0b6ab2673fc1c52ba6457b2d1996e429597768d02a28b2c6b1474b4cd0612`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `4a544d4b7a8246b2766e523d62dc2cfe8e6e4b4dd617a66bcab845ecd3faa4f9`
+- **Total tests:** `1963`
+- **Catalog SHA-256 (`catalog_sha256`):** `a2cbc55f2e35cfb8a9cc22f956690e714ae969c9678c53b27721c281c14706fc`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `8ed69dc3a6f853c43c1734d25ffbe6623f0e8a224c54f0451abf5e000460dc6e`
 
 ## Breakdown by layer
 
 | Layer | Test Count |
 | --- | ---: |
 | `conformance` | 161 |
-| `cpp-e2e` | 45 |
+| `cpp-e2e` | 46 |
 | `cpp-integration` | 120 |
-| `cpp-unit` | 1194 |
+| `cpp-unit` | 1219 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 289 |
+| `rust-unit` | 310 |
 
 ## Suites
 
@@ -41,7 +41,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-e2e` | `DenialMatrix` | 1 |
 | `cpp-e2e` | `DevSendE2E` | 1 |
 | `cpp-e2e` | `IndexerDenialMatrix` | 1 |
-| `cpp-e2e` | `LiteRendererE2E` | 4 |
+| `cpp-e2e` | `LiteRendererE2E` | 5 |
 | `cpp-e2e` | `MailEngineE2E` | 4 |
 | `cpp-e2e` | `SearchPipeline` | 4 |
 | `cpp-e2e` | `SetupCertE2E` | 1 |
@@ -69,6 +69,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-integration` | `Spelling` | 2 |
 | `cpp-integration` | `Templates` | 6 |
 | `cpp-integration` | `TextPdf` | 3 |
+| `cpp-unit` | `AccountFavicon` | 4 |
 | `cpp-unit` | `AccountRecord` | 4 |
 | `cpp-unit` | `AccountRecordStore` | 2 |
 | `cpp-unit` | `AccountSetup` | 28 |
@@ -77,7 +78,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `AttachmentLabel` | 1 |
 | `cpp-unit` | `AttachmentParts` | 2 |
 | `cpp-unit` | `AttachmentViewer` | 7 |
-| `cpp-unit` | `AutoJunk` | 5 |
+| `cpp-unit` | `AutoJunk` | 6 |
 | `cpp-unit` | `AutoUpdateStatus` | 12 |
 | `cpp-unit` | `BatchedQueries` | 2 |
 | `cpp-unit` | `BodyDownloads` | 1 |
@@ -93,9 +94,10 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `Check` | 1 |
 | `cpp-unit` | `ChecksProfile` | 4 |
 | `cpp-unit` | `ChecksSummary` | 7 |
+| `cpp-unit` | `CleanUrl` | 5 |
 | `cpp-unit` | `Codec` | 3 |
 | `cpp-unit` | `Command` | 7 |
-| `cpp-unit` | `Compile` | 13 |
+| `cpp-unit` | `Compile` | 14 |
 | `cpp-unit` | `ConformanceCorpus` | 1 |
 | `cpp-unit` | `Connection` | 7 |
 | `cpp-unit` | `ContactsCheck` | 1 |
@@ -134,7 +136,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `Families` | 1 |
 | `cpp-unit` | `FamilySafety` | 1 |
 | `cpp-unit` | `FamilySafetyApp` | 4 |
-| `cpp-unit` | `Features` | 24 |
+| `cpp-unit` | `Features` | 25 |
 | `cpp-unit` | `FeedMatcher` | 6 |
 | `cpp-unit` | `FeedSchedule` | 4 |
 | `cpp-unit` | `FeedSession` | 4 |
@@ -183,7 +185,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ListView` | 1 |
 | `cpp-unit` | `LiteComposerTest` | 10 |
 | `cpp-unit` | `LiteContainer` | 1 |
-| `cpp-unit` | `LiteDocument` | 19 |
+| `cpp-unit` | `LiteDocument` | 20 |
 | `cpp-unit` | `LogPump` | 6 |
 | `cpp-unit` | `LookupSession` | 2 |
 | `cpp-unit` | `Loopback` | 11 |
@@ -240,7 +242,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ProtectionChip` | 1 |
 | `cpp-unit` | `Provider` | 3 |
 | `cpp-unit` | `QrLines` | 2 |
-| `cpp-unit` | `Queries` | 11 |
+| `cpp-unit` | `Queries` | 12 |
 | `cpp-unit` | `QueryWithDeadline` | 2 |
 | `cpp-unit` | `QueryWorker` | 7 |
 | `cpp-unit` | `QueryWorkerTrace` | 1 |
@@ -254,7 +256,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `RedirectRequest` | 4 |
 | `cpp-unit` | `RemoteImagesStatus` | 3 |
 | `cpp-unit` | `RemoteImagesView` | 7 |
-| `cpp-unit` | `RendererEnvelope` | 6 |
+| `cpp-unit` | `RendererEnvelope` | 7 |
 | `cpp-unit` | `RendererMalformed` | 1 |
 | `cpp-unit` | `RendererService` | 21 |
 | `cpp-unit` | `ReportPhishing` | 1 |
@@ -290,7 +292,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ServerTrustEnvelope` | 1 |
 | `cpp-unit` | `ServerTrustRow` | 7 |
 | `cpp-unit` | `ServerTrustView` | 4 |
-| `cpp-unit` | `Session` | 19 |
+| `cpp-unit` | `Session` | 21 |
 | `cpp-unit` | `SetupOAuth` | 3 |
 | `cpp-unit` | `SidebarPerson` | 4 |
 | `cpp-unit` | `SignInController` | 3 |
@@ -329,6 +331,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `Unsubscribe` | 5 |
 | `cpp-unit` | `UnsubscribePolicy` | 1 |
 | `cpp-unit` | `UnsubscribeSession` | 2 |
+| `cpp-unit` | `UpdateCheckerTest` | 8 |
 | `cpp-unit` | `Validate` | 18 |
 | `cpp-unit` | `Vercmp` | 1 |
 | `cpp-unit` | `ViewState` | 3 |
@@ -366,8 +369,10 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-fetcher::feedparse` | 10 |
 | `rust-unit` | `graphein-fetcher::fetch` | 2 |
 | `rust-unit` | `graphein-fetcher::http1` | 4 |
+| `rust-unit` | `graphein-fetcher::ico` | 4 |
 | `rust-unit` | `graphein-fetcher::psl` | 7 |
 | `rust-unit` | `graphein-fetcher::psl_libpsl` | 1 |
+| `rust-unit` | `graphein-fetcher::release` | 3 |
 | `rust-unit` | `graphein-fetcher::revocation` | 7 |
 | `rust-unit` | `graphein-fetcher::snapshot` | 2 |
 | `rust-unit` | `graphein-fetcher::wire` | 7 |
@@ -376,24 +381,31 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-indexer::codec` | 3 |
 | `rust-unit` | `graphein-indexer::confined` | 1 |
 | `rust-unit` | `graphein-indexer::reclaim` | 3 |
+| `rust-unit` | `graphein-mail-core::account_session` | 2 |
 | `rust-unit` | `graphein-mail-core::account_tests` | 2 |
-| `rust-unit` | `graphein-mail-core::calendar_store` | 1 |
+| `rust-unit` | `graphein-mail-core::calendar_store` | 2 |
 | `rust-unit` | `graphein-mail-core::command_log` | 1 |
+| `rust-unit` | `graphein-mail-core::engine` | 1 |
 | `rust-unit` | `graphein-mail-core::extraction_service` | 1 |
 | `rust-unit` | `graphein-mail-core::family_helper_store` | 1 |
 | `rust-unit` | `graphein-mail-core::focus` | 1 |
 | `rust-unit` | `graphein-mail-core::indexer_link` | 1 |
+| `rust-unit` | `graphein-mail-core::journal_chaos` | 3 |
 | `rust-unit` | `graphein-mail-core::list_keys` | 1 |
 | `rust-unit` | `graphein-mail-core::mbox_service` | 1 |
-| `rust-unit` | `graphein-mail-core::operations` | 1 |
+| `rust-unit` | `graphein-mail-core::operations` | 2 |
+| `rust-unit` | `graphein-mail-core::parse_guard` | 2 |
 | `rust-unit` | `graphein-mail-core::phish_counts` | 2 |
 | `rust-unit` | `graphein-mail-core::policy` | 4 |
 | `rust-unit` | `graphein-mail-core::profile_backup` | 2 |
+| `rust-unit` | `graphein-mail-core::replay_move_empty_trash` | 1 |
 | `rust-unit` | `graphein-mail-core::rule_engine` | 2 |
 | `rust-unit` | `graphein-mail-core::rule_store` | 1 |
 | `rust-unit` | `graphein-mail-core::search_docs` | 2 |
 | `rust-unit` | `graphein-mail-core::search_text` | 3 |
 | `rust-unit` | `graphein-mail-core::segmenter` | 4 |
+| `rust-unit` | `graphein-mail-core::sqlite_writer_torture` | 2 |
+| `rust-unit` | `graphein-mail-core::sync_lifecycle_chaos` | 1 |
 | `rust-unit` | `graphein-mail-core::thunderbird` | 1 |
 | `rust-unit` | `graphein-mail-core::watcher` | 3 |
 | `rust-unit` | `graphein-previewer::confined` | 4 |
