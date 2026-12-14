@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2001`
-- **Catalog SHA-256 (`catalog_sha256`):** `e2075f9067146a73131f5d5661a56fae33140c48a4c9d0952374188e8c86996d`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `c829bd07ef633afc32980914f0ab7eb7b809ff60b50e03368e0e7b381c72dc7c`
+- **Total tests:** `2003`
+- **Catalog SHA-256 (`catalog_sha256`):** `9baf0ec54c0e30e94c678062428b05df151fd9666b701f14768b0ef9ce6de292`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `b140f058646e40c5476a816bd47ea36c987f3d41c5124f25e53ecfdc685325cf`
 
 ## Breakdown by layer
 
@@ -15,11 +15,11 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 46 |
 | `cpp-integration` | 120 |
-| `cpp-unit` | 1227 |
+| `cpp-unit` | 1228 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 340 |
+| `rust-unit` | 341 |
 
 ## Suites
 
@@ -235,7 +235,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `PreviewValidator` | 4 |
 | `cpp-unit` | `ProcCheckReal` | 1 |
 | `cpp-unit` | `ProcTree` | 12 |
-| `cpp-unit` | `Profile` | 38 |
+| `cpp-unit` | `Profile` | 39 |
 | `cpp-unit` | `ProfileFolder` | 7 |
 | `cpp-unit` | `ProtectedAttachment` | 11 |
 | `cpp-unit` | `ProtectedReader` | 10 |
@@ -407,7 +407,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::search_docs` | 2 |
 | `rust-unit` | `graphein-mail-core::search_text` | 3 |
 | `rust-unit` | `graphein-mail-core::segmenter` | 4 |
-| `rust-unit` | `graphein-mail-core::sqlite_batch_optimizations` | 4 |
+| `rust-unit` | `graphein-mail-core::sqlite_batch_optimizations` | 5 |
 | `rust-unit` | `graphein-mail-core::sqlite_writer_torture` | 2 |
 | `rust-unit` | `graphein-mail-core::sync_lifecycle_chaos` | 1 |
 | `rust-unit` | `graphein-mail-core::sync_progress_and_backfill` | 2 |

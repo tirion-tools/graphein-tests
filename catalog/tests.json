@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2001,
-  "catalog_sha256": "e2075f9067146a73131f5d5661a56fae33140c48a4c9d0952374188e8c86996d",
+  "total_tests": 2003,
+  "catalog_sha256": "9baf0ec54c0e30e94c678062428b05df151fd9666b701f14768b0ef9ce6de292",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 46,
     "cpp-integration": 120,
-    "cpp-unit": 1227,
+    "cpp-unit": 1228,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
-    "rust-unit": 340
+    "rust-unit": 341
   },
   "tests": [
     {
@@ -5828,6 +5828,12 @@
       "name": "DraftsListAndMime"
     },
     {
+      "id": "cpp:Profile.EmptyTrashShowsAccountStatusOperationsAndDisablesDuplicateTrigger",
+      "layer": "cpp-unit",
+      "suite": "Profile",
+      "name": "EmptyTrashShowsAccountStatusOperationsAndDisablesDuplicateTrigger"
+    },
+    {
       "id": "cpp:Profile.FocusTabsSplitInboxesAndSendOverrides",
       "layer": "cpp-unit",
       "suite": "Profile",
@@ -11154,6 +11160,12 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::sqlite_batch_optimizations",
       "name": "bulk_operations_1200_messages_preserve_deltas_journal_and_blob_refcounts"
+    },
+    {
+      "id": "rust:graphein-mail-core::sqlite_batch_optimizations::empty_trash_deferred_scrub_stages_immediately_and_prunes_only_deleted_baselines",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sqlite_batch_optimizations",
+      "name": "empty_trash_deferred_scrub_stages_immediately_and_prunes_only_deleted_baselines"
     },
     {
       "id": "rust:graphein-mail-core::sqlite_batch_optimizations::save_flags_and_expunges_batches_1100_uids_accurately",
