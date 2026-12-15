@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "total_tests": 2022,
-  "catalog_sha256": "51bacbd8da72089dd408d998acd7842e791f59c78241a5fb8853b7bbe81d93a9",
+  "total_tests": 2023,
+  "catalog_sha256": "49fc4e13be1a28b90c626893b3bed4b756dfafaf4f9753b10a1fec3f7f47a08c",
   "counts_by_layer": {
     "conformance": 161,
-    "cpp-e2e": 46,
+    "cpp-e2e": 47,
     "cpp-integration": 120,
     "cpp-unit": 1235,
     "fuzz": 53,
@@ -4506,6 +4506,12 @@
       "layer": "cpp-unit",
       "suite": "LiteDocument",
       "name": "WordBreakAnywhereShrinksAutoWidthEmailTableAndReflowsWider"
+    },
+    {
+      "id": "cpp:LiteRendererE2E.LargeNewsletterDocumentHandlesPointerAndWheelBurstWithoutStall",
+      "layer": "cpp-e2e",
+      "suite": "LiteRendererE2E",
+      "name": "LargeNewsletterDocumentHandlesPointerAndWheelBurstWithoutStall"
     },
     {
       "id": "cpp:LiteRendererE2E.RapidOpenTransitionsWithViewportChangeAvoidStaleFrames",

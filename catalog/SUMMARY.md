@@ -4,16 +4,16 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2022`
-- **Catalog SHA-256 (`catalog_sha256`):** `51bacbd8da72089dd408d998acd7842e791f59c78241a5fb8853b7bbe81d93a9`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `dce1e5efff0e3cedaf17e3de7431bfe3713da1fe55f06b92dbc2a282d2372679`
+- **Total tests:** `2023`
+- **Catalog SHA-256 (`catalog_sha256`):** `49fc4e13be1a28b90c626893b3bed4b756dfafaf4f9753b10a1fec3f7f47a08c`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `326237c6d23e9d8fc046dfcfc9497eec16e2e2b20d70ebd83463bd57d3cdd92a`
 
 ## Breakdown by layer
 
 | Layer | Test Count |
 | --- | ---: |
 | `conformance` | 161 |
-| `cpp-e2e` | 46 |
+| `cpp-e2e` | 47 |
 | `cpp-integration` | 120 |
 | `cpp-unit` | 1235 |
 | `fuzz` | 53 |
@@ -41,7 +41,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-e2e` | `DenialMatrix` | 1 |
 | `cpp-e2e` | `DevSendE2E` | 1 |
 | `cpp-e2e` | `IndexerDenialMatrix` | 1 |
-| `cpp-e2e` | `LiteRendererE2E` | 5 |
+| `cpp-e2e` | `LiteRendererE2E` | 6 |
 | `cpp-e2e` | `MailEngineE2E` | 4 |
 | `cpp-e2e` | `SearchPipeline` | 4 |
 | `cpp-e2e` | `SetupCertE2E` | 1 |
