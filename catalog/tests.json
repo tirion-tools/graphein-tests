@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2029,
-  "catalog_sha256": "4635ace6c450871ff0d51be21155085673b99a00be352e26fb0dfdcdd0048d93",
+  "total_tests": 2031,
+  "catalog_sha256": "9ae7cdc39ecfc48e9e84cf78dcbcfe5b4755027c73c61ab2b6761340fee25bf7",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 48,
     "cpp-integration": 120,
-    "cpp-unit": 1238,
+    "cpp-unit": 1239,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
-    "rust-unit": 355
+    "rust-unit": 356
   },
   "tests": [
     {
@@ -9002,6 +9002,12 @@
       "name": "DismissedOperationsPersistAndDismissAllClearsBatch"
     },
     {
+      "id": "cpp:UpdateCheckerTest.FormatsUpdateNoticeWithAndWithoutSecurityFixes",
+      "layer": "cpp-unit",
+      "suite": "UpdateCheckerTest",
+      "name": "FormatsUpdateNoticeWithAndWithoutSecurityFixes"
+    },
+    {
       "id": "cpp:UpdateCheckerTest.LaunchCooldown",
       "layer": "cpp-unit",
       "suite": "UpdateCheckerTest",
@@ -10626,6 +10632,12 @@
       "layer": "rust-unit",
       "suite": "graphein-fetcher::psl_libpsl",
       "name": "registrable_matches_libpsl_on_the_pinned_list"
+    },
+    {
+      "id": "rust:graphein-fetcher::release::extracts_security_fixes_from_heading_or_nested_bullets_and_caps",
+      "layer": "rust-unit",
+      "suite": "graphein-fetcher::release",
+      "name": "extracts_security_fixes_from_heading_or_nested_bullets_and_caps"
     },
     {
       "id": "rust:graphein-fetcher::release::parses_latest_release_object",

@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2029`
-- **Catalog SHA-256 (`catalog_sha256`):** `4635ace6c450871ff0d51be21155085673b99a00be352e26fb0dfdcdd0048d93`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `2e97b374f1e7cf30c9ecb8d42ccd37ea1719d94721aee85d1332ff76c13f4613`
+- **Total tests:** `2031`
+- **Catalog SHA-256 (`catalog_sha256`):** `9ae7cdc39ecfc48e9e84cf78dcbcfe5b4755027c73c61ab2b6761340fee25bf7`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `cd140cd36d22fe4a379ae79457812284c95d8ee0b31d36abe5cc7e413158ed55`
 
 ## Breakdown by layer
 
@@ -15,11 +15,11 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 48 |
 | `cpp-integration` | 120 |
-| `cpp-unit` | 1238 |
+| `cpp-unit` | 1239 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 355 |
+| `rust-unit` | 356 |
 
 ## Suites
 
@@ -332,7 +332,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `Unsubscribe` | 5 |
 | `cpp-unit` | `UnsubscribePolicy` | 1 |
 | `cpp-unit` | `UnsubscribeSession` | 2 |
-| `cpp-unit` | `UpdateCheckerTest` | 8 |
+| `cpp-unit` | `UpdateCheckerTest` | 9 |
 | `cpp-unit` | `Validate` | 18 |
 | `cpp-unit` | `Vercmp` | 1 |
 | `cpp-unit` | `ViewState` | 3 |
@@ -373,7 +373,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-fetcher::ico` | 4 |
 | `rust-unit` | `graphein-fetcher::psl` | 7 |
 | `rust-unit` | `graphein-fetcher::psl_libpsl` | 1 |
-| `rust-unit` | `graphein-fetcher::release` | 3 |
+| `rust-unit` | `graphein-fetcher::release` | 4 |
 | `rust-unit` | `graphein-fetcher::revocation` | 7 |
 | `rust-unit` | `graphein-fetcher::snapshot` | 2 |
 | `rust-unit` | `graphein-fetcher::wire` | 7 |
