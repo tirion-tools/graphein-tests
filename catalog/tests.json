@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2023,
-  "catalog_sha256": "49fc4e13be1a28b90c626893b3bed4b756dfafaf4f9753b10a1fec3f7f47a08c",
+  "total_tests": 2026,
+  "catalog_sha256": "545fc0264a83b9f8bad75c757db0d5e4c647883fb0717c43973f917827f12d27",
   "counts_by_layer": {
     "conformance": 161,
-    "cpp-e2e": 47,
+    "cpp-e2e": 48,
     "cpp-integration": 120,
-    "cpp-unit": 1235,
+    "cpp-unit": 1237,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
@@ -4322,6 +4322,12 @@
       "name": "ColorAndHighlightUndoRestoresCleanly"
     },
     {
+      "id": "cpp:LiteComposerTest.EmitsContentSizeAndScrollStateAndHandlesScrollTo",
+      "layer": "cpp-unit",
+      "suite": "LiteComposerTest",
+      "name": "EmitsContentSizeAndScrollStateAndHandlesScrollTo"
+    },
+    {
       "id": "cpp:LiteComposerTest.InlineFormattingToggleAndActiveFormats",
       "layer": "cpp-unit",
       "suite": "LiteComposerTest",
@@ -4436,6 +4442,12 @@
       "name": "RendersNestedTablesAndDisplayBlockTd"
     },
     {
+      "id": "cpp:LiteDocument.ScrollToAndWheelEmitSynchronizedScrollState",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "ScrollToAndWheelEmitSynchronizedScrollState"
+    },
+    {
       "id": "cpp:LiteDocument.SecurityA11yTruncatesMultibyteUtf8Cleanly",
       "layer": "cpp-unit",
       "suite": "LiteDocument",
@@ -4542,6 +4554,12 @@
       "layer": "cpp-e2e",
       "suite": "LiteRendererE2E",
       "name": "SandboxedRoundTripRenderLinkFindSelectA11y"
+    },
+    {
+      "id": "cpp:LiteRendererE2E.ScrollbarScrollToCoalescesAndRendersScrolledRegion",
+      "layer": "cpp-e2e",
+      "suite": "LiteRendererE2E",
+      "name": "ScrollbarScrollToCoalescesAndRendersScrolledRegion"
     },
     {
       "id": "cpp:LogPump.AFloodIsRateLimitedAndTheDropIsReported",
