@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2026,
-  "catalog_sha256": "545fc0264a83b9f8bad75c757db0d5e4c647883fb0717c43973f917827f12d27",
+  "total_tests": 2027,
+  "catalog_sha256": "3a0bc30b7eeb11337061566c5e5a5f531efb34301aa7b0dfbf4cc7b1167fdc1f",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 48,
     "cpp-integration": 120,
-    "cpp-unit": 1237,
+    "cpp-unit": 1238,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
@@ -5166,6 +5166,12 @@
       "layer": "cpp-unit",
       "suite": "NoticeSnooze",
       "name": "NotNowHidesForADay"
+    },
+    {
+      "id": "cpp:OutboxOperations.SentLocalCopyOffersDismissAndActiveBccSurvivesCompletedParent",
+      "layer": "cpp-unit",
+      "suite": "OutboxOperations",
+      "name": "SentLocalCopyOffersDismissAndActiveBccSurvivesCompletedParent"
     },
     {
       "id": "cpp:OutboxProfile.DecisionsBecomeResolveActionsAndRefusalsShowANotice",

@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2026`
-- **Catalog SHA-256 (`catalog_sha256`):** `545fc0264a83b9f8bad75c757db0d5e4c647883fb0717c43973f917827f12d27`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `fe2230ec68059438af2fd49f72e2dac80356e05c4a7cc32be8affaf4e4be58cc`
+- **Total tests:** `2027`
+- **Catalog SHA-256 (`catalog_sha256`):** `3a0bc30b7eeb11337061566c5e5a5f531efb34301aa7b0dfbf4cc7b1167fdc1f`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `6800f61361b4eb896a7e7ec1673960c6c5f3255540e50bb8c50b95c8fee38590`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 48 |
 | `cpp-integration` | 120 |
-| `cpp-unit` | 1237 |
+| `cpp-unit` | 1238 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
@@ -206,6 +206,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `NoCredentialStore` | 1 |
 | `cpp-unit` | `NoSecretService` | 1 |
 | `cpp-unit` | `NoticeSnooze` | 2 |
+| `cpp-unit` | `OutboxOperations` | 1 |
 | `cpp-unit` | `OutboxProfile` | 5 |
 | `cpp-unit` | `PartAssembler` | 3 |
 | `cpp-unit` | `PdfE2E` | 11 |
