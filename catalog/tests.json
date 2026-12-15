@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "total_tests": 2027,
-  "catalog_sha256": "3a0bc30b7eeb11337061566c5e5a5f531efb34301aa7b0dfbf4cc7b1167fdc1f",
+  "total_tests": 2029,
+  "catalog_sha256": "4635ace6c450871ff0d51be21155085673b99a00be352e26fb0dfdcdd0048d93",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 48,
@@ -10,7 +10,7 @@
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
-    "rust-unit": 353
+    "rust-unit": 355
   },
   "tests": [
     {
@@ -11138,6 +11138,12 @@
       "name": "zip_writer_and_reader_round_trip"
     },
     {
+      "id": "rust:graphein-mail-core::protection_evaluator::protected_from_rejects_lowercase_and_duplicate_from_spoofing",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::protection_evaluator",
+      "name": "protected_from_rejects_lowercase_and_duplicate_from_spoofing"
+    },
+    {
       "id": "rust:graphein-mail-core::replay_move_empty_trash::replay_set_flags_move_and_empty_trash_converges_over_mock_imap",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::replay_move_empty_trash",
@@ -11802,6 +11808,12 @@
       "layer": "rust-unit",
       "suite": "mail-mime::op",
       "name": "sign_validation_rejects_bad_inputs"
+    },
+    {
+      "id": "rust:mail-mime::parse::long_mime_boundary_stays_bounded_and_linear",
+      "layer": "rust-unit",
+      "suite": "mail-mime::parse",
+      "name": "long_mime_boundary_stays_bounded_and_linear"
     },
     {
       "id": "rust:mail-mime::parse::parses_multipart_and_enforces_limits",
