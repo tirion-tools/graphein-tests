@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2020,
-  "catalog_sha256": "08f6b4bc0ea7ef84957f75c658672f68f066680e04ccb82ae0d22b7501e4da10",
+  "total_tests": 2022,
+  "catalog_sha256": "51bacbd8da72089dd408d998acd7842e791f59c78241a5fb8853b7bbe81d93a9",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 46,
     "cpp-integration": 120,
-    "cpp-unit": 1233,
+    "cpp-unit": 1235,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
@@ -5942,6 +5942,12 @@
       "name": "LoadOriginalStripsControlsAndBidiInText"
     },
     {
+      "id": "cpp:Profile.MixedMultiSelectMarkAndFlagActions",
+      "layer": "cpp-unit",
+      "suite": "Profile",
+      "name": "MixedMultiSelectMarkAndFlagActions"
+    },
+    {
       "id": "cpp:Profile.MoveToJunkOffersUndo",
       "layer": "cpp-unit",
       "suite": "Profile",
@@ -6090,6 +6096,12 @@
       "layer": "cpp-unit",
       "suite": "Profile",
       "name": "UnifiedInboxesPagingAndCounts"
+    },
+    {
+      "id": "cpp:Profile.UnreadViewKeepsReadMessagesInSessionWithoutConveyorBelt",
+      "layer": "cpp-unit",
+      "suite": "Profile",
+      "name": "UnreadViewKeepsReadMessagesInSessionWithoutConveyorBelt"
     },
     {
       "id": "cpp:ProfileFolder.DefaultProfileIsAlwaysAccepted",
