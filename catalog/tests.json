@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2007,
-  "catalog_sha256": "14a476f8263085b9467d51e7b69b4968efdeb31d7848c3e68abc15eeafb302cd",
+  "total_tests": 2008,
+  "catalog_sha256": "c4a4a43486f6a638ab669524a3a4787a7c389cc03e31ed6438632c3c61dfdbd3",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 46,
     "cpp-integration": 120,
-    "cpp-unit": 1230,
+    "cpp-unit": 1231,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
@@ -5316,6 +5316,12 @@
       "layer": "cpp-unit",
       "suite": "PhishQr",
       "name": "QrLinkCautionFollowsTheSenderRule"
+    },
+    {
+      "id": "cpp:PhishScore.EstablishedVerifiedSenderCorrespondentCrmLinkStaysClickCaution",
+      "layer": "cpp-unit",
+      "suite": "PhishScore",
+      "name": "EstablishedVerifiedSenderCorrespondentCrmLinkStaysClickCaution"
     },
     {
       "id": "cpp:PhishScore.FakeBehalfSenderDoesNotOverrideAuthenticatedViaAndUnalignedDropsVerified",

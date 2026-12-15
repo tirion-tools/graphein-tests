@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2007`
-- **Catalog SHA-256 (`catalog_sha256`):** `14a476f8263085b9467d51e7b69b4968efdeb31d7848c3e68abc15eeafb302cd`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `ce90c1508ccaf6002b11792abe037fb44b24f01dde902c6532ae9fb4558d0fb9`
+- **Total tests:** `2008`
+- **Catalog SHA-256 (`catalog_sha256`):** `c4a4a43486f6a638ab669524a3a4787a7c389cc03e31ed6438632c3c61dfdbd3`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `c11e9ac28346e1533e5609f197e1b4efa97dc0f10bd0221ad70f22782d796f70`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 46 |
 | `cpp-integration` | 120 |
-| `cpp-unit` | 1230 |
+| `cpp-unit` | 1231 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
@@ -219,7 +219,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `PhishMemory` | 1 |
 | `cpp-unit` | `PhishPsl` | 1 |
 | `cpp-unit` | `PhishQr` | 1 |
-| `cpp-unit` | `PhishScore` | 5 |
+| `cpp-unit` | `PhishScore` | 6 |
 | `cpp-unit` | `PhishWire` | 1 |
 | `cpp-unit` | `Pkce` | 2 |
 | `cpp-unit` | `PlatformSanitize` | 2 |
