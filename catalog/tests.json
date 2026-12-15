@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2012,
-  "catalog_sha256": "462b759bac00c357b730230ab67cf0cb9baece34ced2e7514699d613bae0a22f",
+  "total_tests": 2019,
+  "catalog_sha256": "9d5bbd68aee62ff69a1a389a66b0d7c8d9d97c695fc5d5a581b16ea548e53715",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 46,
     "cpp-integration": 120,
-    "cpp-unit": 1231,
+    "cpp-unit": 1232,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
-    "rust-unit": 347
+    "rust-unit": 353
   },
   "tests": [
     {
@@ -1968,6 +1968,12 @@
       "layer": "cpp-unit",
       "suite": "Connection",
       "name": "BundledHardenedSqliteCompileOptions"
+    },
+    {
+      "id": "cpp:Connection.CorruptDatabaseTriggersCorruptionCallback",
+      "layer": "cpp-unit",
+      "suite": "Connection",
+      "name": "CorruptDatabaseTriggersCorruptionCallback"
     },
     {
       "id": "cpp:Connection.MissingFileFailsAndCreatesNothing",
@@ -11192,10 +11198,34 @@
       "name": "save_flags_and_expunges_batches_1100_uids_accurately"
     },
     {
+      "id": "rust:graphein-mail-core::sqlite_writer_torture::db_recovery_auto_repairs_corrupted_index_and_resets_sync_cursors",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sqlite_writer_torture",
+      "name": "db_recovery_auto_repairs_corrupted_index_and_resets_sync_cursors"
+    },
+    {
+      "id": "rust:graphein-mail-core::sqlite_writer_torture::db_recovery_handles_notadb_via_pre_upgrade_and_clean_reset",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sqlite_writer_torture",
+      "name": "db_recovery_handles_notadb_via_pre_upgrade_and_clean_reset"
+    },
+    {
+      "id": "rust:graphein-mail-core::sqlite_writer_torture::db_recovery_salvages_zeroed_table_leaf_prunes_fks_and_resets_cursors",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sqlite_writer_torture",
+      "name": "db_recovery_salvages_zeroed_table_leaf_prunes_fks_and_resets_cursors"
+    },
+    {
       "id": "rust:graphein-mail-core::sqlite_writer_torture::full_scrub_step_skips_range_scrub_on_partial_checkpoint",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::sqlite_writer_torture",
       "name": "full_scrub_step_skips_range_scrub_on_partial_checkpoint"
+    },
+    {
+      "id": "rust:graphein-mail-core::sqlite_writer_torture::page_scrub_rejects_corrupt_header_and_page1_freelist_without_panicking",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sqlite_writer_torture",
+      "name": "page_scrub_rejects_corrupt_header_and_page1_freelist_without_panicking"
     },
     {
       "id": "rust:graphein-mail-core::sqlite_writer_torture::sqlite_writer_queue_backpressure_unblocks_cleanly_on_drop",
@@ -11220,6 +11250,18 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::sqlite_writer_torture",
       "name": "wal_scrub_partial_checkpoint_does_not_zero_reallocated_freelist_pages"
+    },
+    {
+      "id": "rust:graphein-mail-core::sqlite_writer_torture::wal_scrub_rejects_truncate_mode_and_respects_disable_scrub",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sqlite_writer_torture",
+      "name": "wal_scrub_rejects_truncate_mode_and_respects_disable_scrub"
+    },
+    {
+      "id": "rust:graphein-mail-core::sqlite_writer_torture::writer_runtime_corrupt_detection_latches_and_emits_db_corrupt_once",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sqlite_writer_torture",
+      "name": "writer_runtime_corrupt_detection_latches_and_emits_db_corrupt_once"
     },
     {
       "id": "rust:graphein-mail-core::sync_lifecycle_chaos::rapid_offline_toggle_outbox_races_and_mid_sync_drop_stay_bounded_and_clean",

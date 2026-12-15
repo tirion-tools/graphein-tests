@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2012`
-- **Catalog SHA-256 (`catalog_sha256`):** `462b759bac00c357b730230ab67cf0cb9baece34ced2e7514699d613bae0a22f`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `475d42eb567ca94523dba953395029d64d096aba5b03e506b71dfbd0eada916b`
+- **Total tests:** `2019`
+- **Catalog SHA-256 (`catalog_sha256`):** `9d5bbd68aee62ff69a1a389a66b0d7c8d9d97c695fc5d5a581b16ea548e53715`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `1a16485e905e78dc40b4a14df120cab933fdc554ddfa16ec07f89f56795d8494`
 
 ## Breakdown by layer
 
@@ -15,11 +15,11 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 46 |
 | `cpp-integration` | 120 |
-| `cpp-unit` | 1231 |
+| `cpp-unit` | 1232 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 347 |
+| `rust-unit` | 353 |
 
 ## Suites
 
@@ -99,7 +99,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `Command` | 7 |
 | `cpp-unit` | `Compile` | 14 |
 | `cpp-unit` | `ConformanceCorpus` | 1 |
-| `cpp-unit` | `Connection` | 7 |
+| `cpp-unit` | `Connection` | 8 |
 | `cpp-unit` | `ContactsCheck` | 1 |
 | `cpp-unit` | `ContactsCommands` | 1 |
 | `cpp-unit` | `ContactsList` | 1 |
@@ -408,7 +408,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::search_text` | 3 |
 | `rust-unit` | `graphein-mail-core::segmenter` | 4 |
 | `rust-unit` | `graphein-mail-core::sqlite_batch_optimizations` | 5 |
-| `rust-unit` | `graphein-mail-core::sqlite_writer_torture` | 5 |
+| `rust-unit` | `graphein-mail-core::sqlite_writer_torture` | 11 |
 | `rust-unit` | `graphein-mail-core::sync_lifecycle_chaos` | 1 |
 | `rust-unit` | `graphein-mail-core::sync_progress_and_backfill` | 2 |
 | `rust-unit` | `graphein-mail-core::thunderbird` | 1 |
