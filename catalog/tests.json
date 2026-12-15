@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2019,
-  "catalog_sha256": "9d5bbd68aee62ff69a1a389a66b0d7c8d9d97c695fc5d5a581b16ea548e53715",
+  "total_tests": 2020,
+  "catalog_sha256": "08f6b4bc0ea7ef84957f75c658672f68f066680e04ccb82ae0d22b7501e4da10",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 46,
     "cpp-integration": 120,
-    "cpp-unit": 1232,
+    "cpp-unit": 1233,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
@@ -5850,6 +5850,12 @@
       "layer": "cpp-integration",
       "suite": "Profile",
       "name": "DraftsListAndMime"
+    },
+    {
+      "id": "cpp:Profile.EmptyFolderClearsOpenReaderInSyncAndAsyncRefresh",
+      "layer": "cpp-unit",
+      "suite": "Profile",
+      "name": "EmptyFolderClearsOpenReaderInSyncAndAsyncRefresh"
     },
     {
       "id": "cpp:Profile.EmptyTrashShowsAccountStatusOperationsAndDisablesDuplicateTrigger",
