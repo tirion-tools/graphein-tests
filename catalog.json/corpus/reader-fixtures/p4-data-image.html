@@ -1,0 +1,7 @@
+<!doctype html>
+<!-- P4 (docs/security-updates.md §6.6): the reader CSP has no data: in img-src, so a data: image that reached the
+     document anyway (the sanitizer never leaves one; this fixture skips it) is never decoded by Blink.
+     graphein-expect: color=#c0ffee max=0 -->
+<html><head><style>body { margin: 0; background: #fff; } div { width: 60px; height: 40px;
+background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAAoCAIAAAAt2Q6oAAAAQklEQVR4nO3OAQkAIBAAMfunMpEVNIb3MFiArX3POOv7QDpMWlo6QFpaOkBaWjpAWlo6QFpaOkBaWjpAWlo6YGT6AYp8F1jWCRLzAAAAAElFTkSuQmCC); }</style></head>
+<body><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAAoCAIAAAAt2Q6oAAAAQklEQVR4nO3OAQkAIBAAMfunMpEVNIb3MFiArX3POOv7QDpMWlo6QFpaOkBaWjpAWlo6QFpaOkBaWjpAWlo6YGT6AYp8F1jWCRLzAAAAAElFTkSuQmCC" width="60" height="40" alt=""><div></div><p>data: image fixture</p></body></html>

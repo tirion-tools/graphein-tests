@@ -1,0 +1,20 @@
+<!doctype html>
+<!-- P5 / M4 (docs/security-updates.md §6.2): web fonts and media stay off in the reader without the sanitizer's help.
+     The CSP (font-src 'none', media-src 'none') and remote_fonts=disabled must stop every load below before it is
+     requested: no renderer log line may name a p5- resource.
+     graphein-expect-no-request: p5- -->
+<html><head><style>
+@font-face { font-family: P5Remote; src: url(graphein-resource://p5-font-woff2/) format("woff2"),
+  url(https://fonts.example/p5-font-https.woff) format("woff"); }
+@font-face { font-family: P5Data; src: url(data:font/woff2;base64,d09GMgABAAAAAA) format("woff2"); }
+@import url(graphein-resource://p5-import-css/);
+body { margin: 0; background: #fff; font-family: P5Remote, P5Data, sans-serif; }
+</style></head>
+<body><p style="font-family: P5Remote">web font text</p>
+<video src="graphein-resource://p5-media-video/" autoplay muted width="80" height="40"></video>
+<audio src="graphein-resource://p5-media-audio/" autoplay></audio>
+<video width="80" height="40"><source src="graphein-resource://p5-media-source/" type="video/webm">
+<track kind="subtitles" src="graphein-resource://p5-media-track/" default></video>
+<object data="graphein-resource://p5-media-object/" type="video/mp4" width="10" height="10"></object>
+<embed src="graphein-resource://p5-media-embed/" type="audio/mpeg" width="10" height="10">
+</body></html>
