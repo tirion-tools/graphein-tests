@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "total_tests": 2008,
-  "catalog_sha256": "c4a4a43486f6a638ab669524a3a4787a7c389cc03e31ed6438632c3c61dfdbd3",
+  "total_tests": 2012,
+  "catalog_sha256": "462b759bac00c357b730230ab67cf0cb9baece34ced2e7514699d613bae0a22f",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 46,
@@ -10,7 +10,7 @@
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
-    "rust-unit": 343
+    "rust-unit": 347
   },
   "tests": [
     {
@@ -11192,6 +11192,12 @@
       "name": "save_flags_and_expunges_batches_1100_uids_accurately"
     },
     {
+      "id": "rust:graphein-mail-core::sqlite_writer_torture::full_scrub_step_skips_range_scrub_on_partial_checkpoint",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sqlite_writer_torture",
+      "name": "full_scrub_step_skips_range_scrub_on_partial_checkpoint"
+    },
+    {
       "id": "rust:graphein-mail-core::sqlite_writer_torture::sqlite_writer_queue_backpressure_unblocks_cleanly_on_drop",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::sqlite_writer_torture",
@@ -11202,6 +11208,18 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::sqlite_writer_torture",
       "name": "sqlite_writer_wal_contention_scrub_backup_and_clean_shutdown"
+    },
+    {
+      "id": "rust:graphein-mail-core::sqlite_writer_torture::wal_hook_auto_checkpoint_over_1000_frames_preserves_integrity_under_reader",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sqlite_writer_torture",
+      "name": "wal_hook_auto_checkpoint_over_1000_frames_preserves_integrity_under_reader"
+    },
+    {
+      "id": "rust:graphein-mail-core::sqlite_writer_torture::wal_scrub_partial_checkpoint_does_not_zero_reallocated_freelist_pages",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sqlite_writer_torture",
+      "name": "wal_scrub_partial_checkpoint_does_not_zero_reallocated_freelist_pages"
     },
     {
       "id": "rust:graphein-mail-core::sync_lifecycle_chaos::rapid_offline_toggle_outbox_races_and_mid_sync_drop_stay_bounded_and_clean",
@@ -11442,6 +11460,12 @@
       "layer": "rust-unit",
       "suite": "graphein-sanitizer::serve",
       "name": "text_request_round_trip"
+    },
+    {
+      "id": "rust:graphein-sqlite::lib::checkpoint_result_complete_requires_non_negative_full_backfill",
+      "layer": "rust-unit",
+      "suite": "graphein-sqlite::lib",
+      "name": "checkpoint_result_complete_requires_non_negative_full_backfill"
     },
     {
       "id": "rust:graphein-sqlite::lib::memory_roundtrip_and_hardening",

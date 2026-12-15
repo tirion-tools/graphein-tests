@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2008`
-- **Catalog SHA-256 (`catalog_sha256`):** `c4a4a43486f6a638ab669524a3a4787a7c389cc03e31ed6438632c3c61dfdbd3`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `c11e9ac28346e1533e5609f197e1b4efa97dc0f10bd0221ad70f22782d796f70`
+- **Total tests:** `2012`
+- **Catalog SHA-256 (`catalog_sha256`):** `462b759bac00c357b730230ab67cf0cb9baece34ced2e7514699d613bae0a22f`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `475d42eb567ca94523dba953395029d64d096aba5b03e506b71dfbd0eada916b`
 
 ## Breakdown by layer
 
@@ -19,7 +19,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 343 |
+| `rust-unit` | 347 |
 
 ## Suites
 
@@ -408,7 +408,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::search_text` | 3 |
 | `rust-unit` | `graphein-mail-core::segmenter` | 4 |
 | `rust-unit` | `graphein-mail-core::sqlite_batch_optimizations` | 5 |
-| `rust-unit` | `graphein-mail-core::sqlite_writer_torture` | 2 |
+| `rust-unit` | `graphein-mail-core::sqlite_writer_torture` | 5 |
 | `rust-unit` | `graphein-mail-core::sync_lifecycle_chaos` | 1 |
 | `rust-unit` | `graphein-mail-core::sync_progress_and_backfill` | 2 |
 | `rust-unit` | `graphein-mail-core::thunderbird` | 1 |
@@ -421,7 +421,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-sanitizer::extract` | 1 |
 | `rust-unit` | `graphein-sanitizer::lib` | 7 |
 | `rust-unit` | `graphein-sanitizer::serve` | 7 |
-| `rust-unit` | `graphein-sqlite::lib` | 1 |
+| `rust-unit` | `graphein-sqlite::lib` | 2 |
 | `rust-unit` | `mail-auth::ar` | 2 |
 | `rust-unit` | `mail-auth::dkim` | 3 |
 | `rust-unit` | `mail-auth::dns` | 2 |
