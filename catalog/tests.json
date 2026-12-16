@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2031,
-  "catalog_sha256": "9ae7cdc39ecfc48e9e84cf78dcbcfe5b4755027c73c61ab2b6761340fee25bf7",
+  "total_tests": 2034,
+  "catalog_sha256": "97fd3c16d5eec7a7c7ed648ea77deea0cb078159ecc6dbdf2c858f4dfd236a8a",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 48,
-    "cpp-integration": 120,
+    "cpp-integration": 121,
     "cpp-unit": 1239,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
-    "rust-unit": 356
+    "rust-unit": 358
   },
   "tests": [
     {
@@ -6050,6 +6050,12 @@
       "name": "RecipientSuggestions"
     },
     {
+      "id": "cpp:Profile.RecipientSuggestionsFallsBackToSentFolderWhenCorrespondentsEmpty",
+      "layer": "cpp-integration",
+      "suite": "Profile",
+      "name": "RecipientSuggestionsFallsBackToSentFolderWhenCorrespondentsEmpty"
+    },
+    {
       "id": "cpp:Profile.SearchResultsSelectionAndDelete",
       "layer": "cpp-unit",
       "suite": "Profile",
@@ -10932,6 +10938,18 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::command_log",
       "name": "find_and_record_round_trip"
+    },
+    {
+      "id": "rust:graphein-mail-core::correspondents::backfill_tracks_sent_and_answered_but_never_inbound_only_or_spoofed",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::correspondents",
+      "name": "backfill_tracks_sent_and_answered_but_never_inbound_only_or_spoofed"
+    },
+    {
+      "id": "rust:graphein-mail-core::correspondents::merge_names_dedupes_cleans_and_caps",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::correspondents",
+      "name": "merge_names_dedupes_cleans_and_caps"
     },
     {
       "id": "rust:graphein-mail-core::engine::caldav_discovery_targets_cover_gmail_fastmail_and_imap",

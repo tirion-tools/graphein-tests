@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2031`
-- **Catalog SHA-256 (`catalog_sha256`):** `9ae7cdc39ecfc48e9e84cf78dcbcfe5b4755027c73c61ab2b6761340fee25bf7`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `cd140cd36d22fe4a379ae79457812284c95d8ee0b31d36abe5cc7e413158ed55`
+- **Total tests:** `2034`
+- **Catalog SHA-256 (`catalog_sha256`):** `97fd3c16d5eec7a7c7ed648ea77deea0cb078159ecc6dbdf2c858f4dfd236a8a`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `8c11c549a89abcd59efa2003d883193b2bdb5089f5d9ca2d8c32befcf97fb806`
 
 ## Breakdown by layer
 
@@ -14,12 +14,12 @@ between the tests executed in Graphein's CI and this public repository.
 | --- | ---: |
 | `conformance` | 161 |
 | `cpp-e2e` | 48 |
-| `cpp-integration` | 120 |
+| `cpp-integration` | 121 |
 | `cpp-unit` | 1239 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 356 |
+| `rust-unit` | 358 |
 
 ## Suites
 
@@ -61,7 +61,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-integration` | `Portal` | 4 |
 | `cpp-integration` | `PrintDocument` | 9 |
 | `cpp-integration` | `PrintSavePdf` | 1 |
-| `cpp-integration` | `Profile` | 9 |
+| `cpp-integration` | `Profile` | 10 |
 | `cpp-integration` | `RasterPdf` | 6 |
 | `cpp-integration` | `Reply` | 15 |
 | `cpp-integration` | `SendChecks` | 15 |
@@ -386,6 +386,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::account_tests` | 2 |
 | `rust-unit` | `graphein-mail-core::calendar_store` | 2 |
 | `rust-unit` | `graphein-mail-core::command_log` | 1 |
+| `rust-unit` | `graphein-mail-core::correspondents` | 2 |
 | `rust-unit` | `graphein-mail-core::engine` | 1 |
 | `rust-unit` | `graphein-mail-core::extraction_service` | 1 |
 | `rust-unit` | `graphein-mail-core::family_helper_store` | 1 |
