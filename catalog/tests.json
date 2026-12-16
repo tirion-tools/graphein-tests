@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2034,
-  "catalog_sha256": "97fd3c16d5eec7a7c7ed648ea77deea0cb078159ecc6dbdf2c858f4dfd236a8a",
+  "total_tests": 2042,
+  "catalog_sha256": "60be7f4c296d1df0a02c14fc28cf26ae0bf5ba006b834a87bfbdca4f88d683fe",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 48,
     "cpp-integration": 121,
-    "cpp-unit": 1239,
+    "cpp-unit": 1243,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
-    "rust-unit": 358
+    "rust-unit": 362
   },
   "tests": [
     {
@@ -8258,6 +8258,30 @@
       "name": "TheSameFailureFiveTimesGivesUpUntilRetry"
     },
     {
+      "id": "cpp:SupervisorInProcess.DisabledInDefaultDesktopBuilds",
+      "layer": "cpp-unit",
+      "suite": "SupervisorInProcess",
+      "name": "DisabledInDefaultDesktopBuilds"
+    },
+    {
+      "id": "cpp:SupervisorInProcess.RefusesAlreadyLockedProfile",
+      "layer": "cpp-unit",
+      "suite": "SupervisorInProcess",
+      "name": "RefusesAlreadyLockedProfile"
+    },
+    {
+      "id": "cpp:SupervisorInProcess.SanitizerFfiStripsScriptsAndDecodesManifest",
+      "layer": "cpp-unit",
+      "suite": "SupervisorInProcess",
+      "name": "SanitizerFfiStripsScriptsAndDecodesManifest"
+    },
+    {
+      "id": "cpp:SupervisorInProcess.StartsImportsEmlAndStopsCleanly",
+      "layer": "cpp-unit",
+      "suite": "SupervisorInProcess",
+      "name": "StartsImportsEmlAndStopsCleanly"
+    },
+    {
       "id": "cpp:SyncAcceptance.Enron",
       "layer": "cpp-e2e",
       "suite": "SyncAcceptance",
@@ -11388,6 +11412,30 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::watcher",
       "name": "schedule_jitter_stays_within_bounds"
+    },
+    {
+      "id": "rust:graphein-mail-ffi::lib::broker_replies_unblock_waiting_threads_and_cancel_all_unblocks_shutdown",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-ffi::lib",
+      "name": "broker_replies_unblock_waiting_threads_and_cancel_all_unblocks_shutdown"
+    },
+    {
+      "id": "rust:graphein-mail-ffi::lib::null_and_invalid_inputs_return_error_without_panic",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-ffi::lib",
+      "name": "null_and_invalid_inputs_return_error_without_panic"
+    },
+    {
+      "id": "rust:graphein-mail-ffi::lib::open_emits_ready_imports_eml_and_closes_cleanly",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-ffi::lib",
+      "name": "open_emits_ready_imports_eml_and_closes_cleanly"
+    },
+    {
+      "id": "rust:graphein-mail-ffi::lib::sanitize_html_and_text_ffi_strip_scripts_and_return_manifest",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-ffi::lib",
+      "name": "sanitize_html_and_text_ffi_strip_scripts_and_return_manifest"
     },
     {
       "id": "rust:graphein-previewer::confined::fail_closed_cases",

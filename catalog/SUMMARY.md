@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2034`
-- **Catalog SHA-256 (`catalog_sha256`):** `97fd3c16d5eec7a7c7ed648ea77deea0cb078159ecc6dbdf2c858f4dfd236a8a`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `8c11c549a89abcd59efa2003d883193b2bdb5089f5d9ca2d8c32befcf97fb806`
+- **Total tests:** `2042`
+- **Catalog SHA-256 (`catalog_sha256`):** `60be7f4c296d1df0a02c14fc28cf26ae0bf5ba006b834a87bfbdca4f88d683fe`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `db26f3eadbec6433f62804e2560b0500b2f1d8d848269a0dc496a9dbbc7741ca`
 
 ## Breakdown by layer
 
@@ -15,11 +15,11 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 48 |
 | `cpp-integration` | 121 |
-| `cpp-unit` | 1239 |
+| `cpp-unit` | 1243 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 358 |
+| `rust-unit` | 362 |
 
 ## Suites
 
@@ -307,6 +307,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `StructureFacts` | 4 |
 | `cpp-unit` | `Summarise` | 4 |
 | `cpp-unit` | `Supervisor` | 8 |
+| `cpp-unit` | `SupervisorInProcess` | 4 |
 | `cpp-unit` | `SyncDb` | 1 |
 | `cpp-unit` | `TargetSize` | 2 |
 | `cpp-unit` | `Testenv` | 1 |
@@ -416,6 +417,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::sync_progress_and_backfill` | 2 |
 | `rust-unit` | `graphein-mail-core::thunderbird` | 1 |
 | `rust-unit` | `graphein-mail-core::watcher` | 3 |
+| `rust-unit` | `graphein-mail-ffi::lib` | 4 |
 | `rust-unit` | `graphein-previewer::confined` | 4 |
 | `rust-unit` | `graphein-previewer::decode` | 7 |
 | `rust-unit` | `graphein-previewer::qr` | 3 |
