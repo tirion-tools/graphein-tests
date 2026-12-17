@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2043,
-  "catalog_sha256": "047fe6fa011e387ba80d3e01d4f924f4763969e6128d5d909e43503c9306f140",
+  "total_tests": 2047,
+  "catalog_sha256": "bd388968bfcf21a4b26144e1ba976d886bc78f3825bc306e1991601f02571ec4",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 48,
     "cpp-integration": 121,
-    "cpp-unit": 1244,
+    "cpp-unit": 1247,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
-    "rust-unit": 362
+    "rust-unit": 363
   },
   "tests": [
     {
@@ -2064,6 +2064,24 @@
       "layer": "cpp-unit",
       "suite": "ContactsVcard",
       "name": "Summary"
+    },
+    {
+      "id": "cpp:ContentInProcess.PreviewServiceDecodesAndTranscodesWithoutSubprocess",
+      "layer": "cpp-unit",
+      "suite": "ContentInProcess",
+      "name": "PreviewServiceDecodesAndTranscodesWithoutSubprocess"
+    },
+    {
+      "id": "cpp:ContentInProcess.RendererServiceRendersHtmlAndComposerInProcessWithZeroSubprocesses",
+      "layer": "cpp-unit",
+      "suite": "ContentInProcess",
+      "name": "RendererServiceRendersHtmlAndComposerInProcessWithZeroSubprocesses"
+    },
+    {
+      "id": "cpp:ContentInProcess.SanitizerPoolRunsHtmlTextAndExtractWithoutSubprocess",
+      "layer": "cpp-unit",
+      "suite": "ContentInProcess",
+      "name": "SanitizerPoolRunsHtmlTextAndExtractWithoutSubprocess"
     },
     {
       "id": "cpp:ContentMemfd.AllHelperMemfdsEnforceNoExecSeal",
@@ -11424,6 +11442,12 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-ffi::lib",
       "name": "broker_replies_unblock_waiting_threads_and_cancel_all_unblocks_shutdown"
+    },
+    {
+      "id": "rust:graphein-mail-ffi::lib::extract_text_and_preview_ffi_handle_valid_and_invalid_inputs",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-ffi::lib",
+      "name": "extract_text_and_preview_ffi_handle_valid_and_invalid_inputs"
     },
     {
       "id": "rust:graphein-mail-ffi::lib::null_and_invalid_inputs_return_error_without_panic",

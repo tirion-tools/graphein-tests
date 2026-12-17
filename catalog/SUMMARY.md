@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2043`
-- **Catalog SHA-256 (`catalog_sha256`):** `047fe6fa011e387ba80d3e01d4f924f4763969e6128d5d909e43503c9306f140`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `459b2b98ea70440b5ecb342fc1fc2647c5a2cf90625a3cb9330ccecff1cab083`
+- **Total tests:** `2047`
+- **Catalog SHA-256 (`catalog_sha256`):** `bd388968bfcf21a4b26144e1ba976d886bc78f3825bc306e1991601f02571ec4`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `5023085b11fd29fb1341c1d29b76622515c740b889d9f2ea41f1b64b9de86110`
 
 ## Breakdown by layer
 
@@ -15,11 +15,11 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 48 |
 | `cpp-integration` | 121 |
-| `cpp-unit` | 1244 |
+| `cpp-unit` | 1247 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 362 |
+| `rust-unit` | 363 |
 
 ## Suites
 
@@ -106,6 +106,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ContactsOffer` | 1 |
 | `cpp-unit` | `ContactsPhoto` | 1 |
 | `cpp-unit` | `ContactsVcard` | 4 |
+| `cpp-unit` | `ContentInProcess` | 3 |
 | `cpp-unit` | `ContentMemfd` | 1 |
 | `cpp-unit` | `Controller` | 6 |
 | `cpp-unit` | `Conversation` | 1 |
@@ -417,7 +418,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::sync_progress_and_backfill` | 2 |
 | `rust-unit` | `graphein-mail-core::thunderbird` | 1 |
 | `rust-unit` | `graphein-mail-core::watcher` | 3 |
-| `rust-unit` | `graphein-mail-ffi::lib` | 4 |
+| `rust-unit` | `graphein-mail-ffi::lib` | 5 |
 | `rust-unit` | `graphein-previewer::confined` | 4 |
 | `rust-unit` | `graphein-previewer::decode` | 7 |
 | `rust-unit` | `graphein-previewer::qr` | 3 |
