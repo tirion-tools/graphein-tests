@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "total_tests": 2047,
-  "catalog_sha256": "bd388968bfcf21a4b26144e1ba976d886bc78f3825bc306e1991601f02571ec4",
+  "total_tests": 2053,
+  "catalog_sha256": "26639d8ef4e8a60840b7979c9413225693b96c6dac9dc14328af96cb3cd31fed",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 48,
     "cpp-integration": 121,
-    "cpp-unit": 1247,
+    "cpp-unit": 1252,
     "fuzz": 53,
-    "gui-xvfb": 53,
+    "gui-xvfb": 54,
     "integration-e2e": 1,
     "rust-unit": 363
   },
@@ -8786,6 +8786,36 @@
       "name": "PointerHoverStaysOpenOverTooltipAndHidesWhenLeft"
     },
     {
+      "id": "cpp:TouchPhysics.GestureRouterDisambiguatesTapScrollSwipeAndEdgeBack",
+      "layer": "cpp-unit",
+      "suite": "TouchPhysics",
+      "name": "GestureRouterDisambiguatesTapScrollSwipeAndEdgeBack"
+    },
+    {
+      "id": "cpp:TouchPhysics.KineticScrollFlingDeceleratesCleanlyToIdle",
+      "layer": "cpp-unit",
+      "suite": "TouchPhysics",
+      "name": "KineticScrollFlingDeceleratesCleanlyToIdle"
+    },
+    {
+      "id": "cpp:TouchPhysics.RubberBandOverscrollDampensAndSpringsBackToBounds",
+      "layer": "cpp-unit",
+      "suite": "TouchPhysics",
+      "name": "RubberBandOverscrollDampensAndSpringsBackToBounds"
+    },
+    {
+      "id": "cpp:TouchPhysics.SafeAreaParserValidatesBoundsAndFormat",
+      "layer": "cpp-unit",
+      "suite": "TouchPhysics",
+      "name": "SafeAreaParserValidatesBoundsAndFormat"
+    },
+    {
+      "id": "cpp:TouchPhysics.TouchModeEnforces44PxTargetsWhileKeepingAnimationsEnabled",
+      "layer": "cpp-unit",
+      "suite": "TouchPhysics",
+      "name": "TouchModeEnforces44PxTargetsWhileKeepingAnimationsEnabled"
+    },
+    {
       "id": "cpp:TrackerHosts.BothSourcesAreCompiledIn",
       "layer": "cpp-unit",
       "suite": "TrackerHosts",
@@ -9972,6 +10002,12 @@
       "layer": "gui-xvfb",
       "suite": "desktop-gui",
       "name": "mitigations_check"
+    },
+    {
+      "id": "gui:desktop-gui/mobile_touch_check",
+      "layer": "gui-xvfb",
+      "suite": "desktop-gui",
+      "name": "mobile_touch_check"
     },
     {
       "id": "gui:desktop-gui/modal_check",

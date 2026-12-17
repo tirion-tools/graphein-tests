@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2047`
-- **Catalog SHA-256 (`catalog_sha256`):** `bd388968bfcf21a4b26144e1ba976d886bc78f3825bc306e1991601f02571ec4`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `5023085b11fd29fb1341c1d29b76622515c740b889d9f2ea41f1b64b9de86110`
+- **Total tests:** `2053`
+- **Catalog SHA-256 (`catalog_sha256`):** `26639d8ef4e8a60840b7979c9413225693b96c6dac9dc14328af96cb3cd31fed`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `d591d5f548834eb73ff1c2008675bd55ac91591a4dbaf44dc26860b5af949045`
 
 ## Breakdown by layer
 
@@ -15,9 +15,9 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 48 |
 | `cpp-integration` | 121 |
-| `cpp-unit` | 1247 |
+| `cpp-unit` | 1252 |
 | `fuzz` | 53 |
-| `gui-xvfb` | 53 |
+| `gui-xvfb` | 54 |
 | `integration-e2e` | 1 |
 | `rust-unit` | 363 |
 
@@ -324,6 +324,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `TokenResponse` | 6 |
 | `cpp-unit` | `ToolsFixture` | 17 |
 | `cpp-unit` | `TooltipState` | 4 |
+| `cpp-unit` | `TouchPhysics` | 5 |
 | `cpp-unit` | `TrackerHosts` | 3 |
 | `cpp-unit` | `Transport` | 8 |
 | `cpp-unit` | `TrustedAccountSource` | 1 |
@@ -347,7 +348,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `fuzz` | `fuzz-cc` | 31 |
 | `fuzz` | `fuzz-rs` | 21 |
 | `gui-xvfb` | `composer-gui` | 4 |
-| `gui-xvfb` | `desktop-gui` | 46 |
+| `gui-xvfb` | `desktop-gui` | 47 |
 | `gui-xvfb` | `e2e-gui` | 1 |
 | `gui-xvfb` | `reader-gui` | 2 |
 | `integration-e2e` | `rulewatch` | 1 |
