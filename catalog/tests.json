@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2053,
-  "catalog_sha256": "26639d8ef4e8a60840b7979c9413225693b96c6dac9dc14328af96cb3cd31fed",
+  "total_tests": 2057,
+  "catalog_sha256": "8a76b9af3a3d11230aed1c280c7571deb9dc843e5fb5e0ac0147a5fc6b0ece1b",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 48,
     "cpp-integration": 121,
-    "cpp-unit": 1252,
+    "cpp-unit": 1256,
     "fuzz": 53,
     "gui-xvfb": 54,
     "integration-e2e": 1,
@@ -1548,6 +1548,30 @@
       "layer": "cpp-unit",
       "suite": "BodyText",
       "name": "TruncatesAtTheCapOnACharacterBoundary"
+    },
+    {
+      "id": "cpp:BorderlessMaximize.ClampsToPrimaryMonitorWorkAreaAboveTaskbar",
+      "layer": "cpp-unit",
+      "suite": "BorderlessMaximize",
+      "name": "ClampsToPrimaryMonitorWorkAreaAboveTaskbar"
+    },
+    {
+      "id": "cpp:BorderlessMaximize.HonorsTopAndLeftTaskbars",
+      "layer": "cpp-unit",
+      "suite": "BorderlessMaximize",
+      "name": "HonorsTopAndLeftTaskbars"
+    },
+    {
+      "id": "cpp:BorderlessMaximize.InsetsAutoHideTaskbarEdgeByOnePixelToAvoidFullscreenTakeover",
+      "layer": "cpp-unit",
+      "suite": "BorderlessMaximize",
+      "name": "InsetsAutoHideTaskbarEdgeByOnePixelToAvoidFullscreenTakeover"
+    },
+    {
+      "id": "cpp:BorderlessMaximize.UsesSecondaryMonitorRelativeWorkOrigin",
+      "layer": "cpp-unit",
+      "suite": "BorderlessMaximize",
+      "name": "UsesSecondaryMonitorRelativeWorkOrigin"
     },
     {
       "id": "cpp:CaBundle.FirstExistingCandidate",

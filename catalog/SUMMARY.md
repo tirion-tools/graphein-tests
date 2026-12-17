@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2053`
-- **Catalog SHA-256 (`catalog_sha256`):** `26639d8ef4e8a60840b7979c9413225693b96c6dac9dc14328af96cb3cd31fed`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `d591d5f548834eb73ff1c2008675bd55ac91591a4dbaf44dc26860b5af949045`
+- **Total tests:** `2057`
+- **Catalog SHA-256 (`catalog_sha256`):** `8a76b9af3a3d11230aed1c280c7571deb9dc843e5fb5e0ac0147a5fc6b0ece1b`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `fe440f22aadf01068f26ec03cfee1dfcf5326b7a0e02e806b32b4f6096dc08ce`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 48 |
 | `cpp-integration` | 121 |
-| `cpp-unit` | 1252 |
+| `cpp-unit` | 1256 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 54 |
 | `integration-e2e` | 1 |
@@ -83,6 +83,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `BatchedQueries` | 2 |
 | `cpp-unit` | `BodyDownloads` | 1 |
 | `cpp-unit` | `BodyText` | 6 |
+| `cpp-unit` | `BorderlessMaximize` | 4 |
 | `cpp-unit` | `CaBundle` | 3 |
 | `cpp-unit` | `Calendar` | 4 |
 | `cpp-unit` | `CertDecisionController` | 5 |
