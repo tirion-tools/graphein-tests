@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2042`
-- **Catalog SHA-256 (`catalog_sha256`):** `60be7f4c296d1df0a02c14fc28cf26ae0bf5ba006b834a87bfbdca4f88d683fe`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `db26f3eadbec6433f62804e2560b0500b2f1d8d848269a0dc496a9dbbc7741ca`
+- **Total tests:** `2043`
+- **Catalog SHA-256 (`catalog_sha256`):** `047fe6fa011e387ba80d3e01d4f924f4763969e6128d5d909e43503c9306f140`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `459b2b98ea70440b5ecb342fc1fc2647c5a2cf90625a3cb9330ccecff1cab083`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 161 |
 | `cpp-e2e` | 48 |
 | `cpp-integration` | 121 |
-| `cpp-unit` | 1243 |
+| `cpp-unit` | 1244 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 53 |
 | `integration-e2e` | 1 |
@@ -341,7 +341,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `WinKeyring` | 7 |
 | `cpp-unit` | `WinSandbox` | 2 |
 | `cpp-unit` | `WinServices` | 9 |
-| `cpp-unit` | `WinTransport` | 7 |
+| `cpp-unit` | `WinTransport` | 8 |
 | `fuzz` | `fuzz-c` | 1 |
 | `fuzz` | `fuzz-cc` | 31 |
 | `fuzz` | `fuzz-rs` | 21 |

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2042,
-  "catalog_sha256": "60be7f4c296d1df0a02c14fc28cf26ae0bf5ba006b834a87bfbdca4f88d683fe",
+  "total_tests": 2043,
+  "catalog_sha256": "047fe6fa011e387ba80d3e01d4f924f4763969e6128d5d909e43503c9306f140",
   "counts_by_layer": {
     "conformance": 161,
     "cpp-e2e": 48,
     "cpp-integration": 121,
-    "cpp-unit": 1243,
+    "cpp-unit": 1244,
     "fuzz": 53,
     "gui-xvfb": 53,
     "integration-e2e": 1,
@@ -9444,6 +9444,12 @@
       "layer": "cpp-unit",
       "suite": "WinTransport",
       "name": "SealedBufferRefusesWritableMapping"
+    },
+    {
+      "id": "cpp:WinTransport.SealedResponseBufferRepacksForWire",
+      "layer": "cpp-unit",
+      "suite": "WinTransport",
+      "name": "SealedResponseBufferRepacksForWire"
     },
     {
       "id": "cpp:WinTransport.WinPollWakesOnPipeAndWakeEvent",
