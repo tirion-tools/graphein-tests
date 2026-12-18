@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mixed Media: Inline SVG, CID, Data PNG, and Blocked Remote Images</title>
+  <style>
+    body { margin: 0; padding: 20px; background: #f1f5f9; font-family: Arial, Helvetica, sans-serif; color: #1e293b; }
+    .box { max-width: 600px; margin: 0 auto; background: #ffffff; border: 1px solid #cbd5e1; padding: 24px; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <table width="100%" cellpadding="0" cellspacing="0" role="presentation">
+      <tr>
+        <td style="padding-bottom:16px;border-bottom:1px solid #e2e8f0;">
+          <img src="cid:header-logo@mail.example" width="48" height="48" alt="Header CID Logo" style="vertical-align:middle;margin-right:10px;" />
+          <strong style="font-size:20px;vertical-align:middle;">Example Media Digest</strong>
+        </td>
+      </tr>
+      <tr>
+        <td style="padding:16px 0;">
+          <p style="margin:0 0 12px;">Inline SVG badge below must be stripped cleanly by the sanitizer without dropping adjacent HTML:</p>
+          <svg xmlns="http://www.w3.org/2000/svg" width="80" height="24" viewBox="0 0 80 24">
+            <rect width="80" height="24" rx="4" fill="#2563eb"/>
+            <text x="10" y="16" fill="#ffffff" font-size="12">SVG BADGE</text>
+          </svg>
+          <p style="margin:12px 0;">Inline 1x1 PNG data URI (transcoded as <code>dat-0</code>):</p>
+          <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==" width="32" height="32" alt="Inline Red Pixel" />
+          <p style="margin:12px 0;">Blocked remote HTTPS hero image &amp; 1x1 tracking pixel:</p>
+          <img src="https://cdn.shop.example/banners/spring-2026.png" width="520" height="140" alt="Spring Campaign Banner" style="display:block;max-width:100%;height:auto;" />
+          <img src="https://tracker.shop.example/pixel/open.gif" width="1" height="1" alt="" />
+          <p style="margin:12px 0;">Broken/disallowed image sources (empty src and inline vector data URI):</p>
+          <img src="" width="24" height="24" alt="Empty Source" />
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjwvc3ZnPg==" width="24" height="24" alt="Data SVG" />
+        </td>
+      </tr>
+      <tr>
+        <td style="padding-top:12px;border-top:1px solid #e2e8f0;font-size:13px;color:#475569;">
+          Read full digest at <a href="https://news.mail.example/media-digest">news.mail.example/media-digest</a>.
+        </td>
+      </tr>
+    </table>
+  </div>
+</body>
+</html>

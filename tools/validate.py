@@ -18,6 +18,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CORPUS_FILES = [
     "corpus/phishing/cases.json",
     "corpus/html-sanitizer/cases.json",
+    "corpus/html-render-torture/cases.json",
     "corpus/redteam-security/cases.json",
     "corpus/threading/cases.json",
     "corpus/mime/cases.json",
@@ -26,6 +27,7 @@ CORPUS_FILES = [
     "specs/imap-sync.json",
     "specs/performance-invariants.json",
     "specs/accessibility-invariants.json",
+    "specs/cross-os-parity.json",
 ]
 
 ID_RE = re.compile(r"^[A-Z0-9]+-\d{3}$")
@@ -130,6 +132,13 @@ def main():
                 else:
                     with open(eml_path, encoding="utf-8") as efh:
                         check_text_privacy(os.path.relpath(eml_path, ROOT), efh.read(), problems)
+            if "file" in case:
+                fp = os.path.join(os.path.dirname(full), case["file"])
+                if not os.path.isfile(fp):
+                    problems.append(f"{rel}: {cid} references missing file '{case['file']}'")
+                else:
+                    with open(fp, encoding="utf-8") as ffh:
+                        check_text_privacy(os.path.relpath(fp, ROOT), ffh.read(), problems)
             total_cases += 1
 
     # Verify MANIFEST.sha256 matches every file in corpus/, specs/, and catalog/tests.json byte-for-byte.

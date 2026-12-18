@@ -74,6 +74,36 @@
       "title": "JMAP Email/set partial failures (notUpdated/notDestroyed) reconcile per-item without corrupting local state",
       "source_ref": "stalwartlabs/jmap-client",
       "expect": "Succeeded mutations commit while only failed items retry or surface to the user."
+    },
+    {
+      "id": "SYNC-013",
+      "title": "Multi-line IMAP ESEARCH responses merge all untagged lines and cross-check against EXISTS via chunked FETCH (UID)",
+      "expect": "All * ESEARCH untagged lines are merged (ALL, MIN, MAX, COUNT, MODSEQ); if fewer UIDs are returned than EXISTS (or SEARCH/ESEARCH exceeds line caps), sync falls back to chunked FETCH <seq> (UID) and downloads every message in the mailbox.",
+      "graphein_test": "mail-proto (uid_esearch_merges_multiple_untagged_lines, fetch_uids_by_seq_extracts_all_uids) + graphein-mail-core (imap_completeness_and_idle::sync_falls_back_to_seq_fetch_when_esearch_truncates_uids)"
+    },
+    {
+      "id": "SYNC-014",
+      "title": "Already-complete folders with fewer local messages than EXISTS self-heal missing older UIDs (including under QRESYNC)",
+      "expect": "When sync_from_days == 0 and a sync_complete=1 folder reports EXISTS greater than local+new+pending_out (even with QRESYNC enabled and unchanged UIDNEXT/HIGHESTMODSEQ), sync enumerates server UIDs and downloads all missing historical messages.",
+      "graphein_test": "graphein-mail-core (imap_completeness_and_idle::sync_self_heals_missing_older_uids_when_already_marked_complete)"
+    },
+    {
+      "id": "SYNC-015",
+      "title": "IMAP IDLE wakes promptly on IDLE_SLICE read timeout for on-demand open_body, journal replay, and BACKFILL",
+      "expect": "set_read_timeout(IDLE_SLICE) returns TimedOut on idle streams (including Windows DuplexPipeStream anonymous pipes) so IDLE exits with DONE promptly to service open_body() and BACKFILL batches without stalling until restart.",
+      "graphein_test": "graphein-mail-core (imap_completeness_and_idle::idle_wakes_promptly_for_open_body_and_backfill) + graphein-mail (broker::win_tests::duplex_pipe_read_timeout_returns_timed_out_promptly)"
+    },
+    {
+      "id": "SYNC-016",
+      "title": "Confined graphein-mail completes live loopback TLS Connect inside real OS sandbox (Linux seccomp/Landlock & Windows LPAC AppContainer) without crashing and surfaces certificate decision",
+      "expect": "Running TestAccount against a loopback implicit-TLS IMAP (:993) server with an untrusted self-signed leaf certificate causes zero engine crashes or restarts (no 0xC0000005/SIGSYS/kDown), returns STATUS_CERTIFICATE_DECISION at TEST_STAGE_CERTIFICATE with the exact 32-byte server leaf SHA-256 fingerprint, releases zero secrets before trust, and shuts down cleanly.",
+      "graphein_test": "sandbox_tls_connect_e2e (SandboxTlsConnectE2E.ConnectsThroughRealSandboxAndSurfacesCertificateDecision)"
+    },
+    {
+      "id": "SYNC-017",
+      "title": "Pinned leaf certificate completes real sandboxed TLS IMAP greeting, CAPABILITY, NeedSecret auth, LIST, and SMTP EHLO/AUTH without engine crash or restart",
+      "expect": "With matching host:port leaf CertExceptions installed in MailBroker, confined graphein-mail verifies the pin inside the real OS sandbox (Linux & Windows AppContainer), parses the live TLS IMAP greeting and CAPABILITY response, emits NeedSecret bound to the exact pinned leaf SHA-256, completes IMAP AUTH/LIST and SMTP EHLO/AUTH/MAIL FROM/RSET with STATUS_PASSED, and exits cleanly with zero engine restarts.",
+      "graphein_test": "sandbox_tls_connect_e2e (SandboxTlsConnectE2E.PinnedLeafCompletesImapGreetingAndAuthStageWithoutCrash)"
     }
   ]
 }

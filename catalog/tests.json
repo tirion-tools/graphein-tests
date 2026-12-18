@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2057,
-  "catalog_sha256": "8a76b9af3a3d11230aed1c280c7571deb9dc843e5fb5e0ac0147a5fc6b0ece1b",
+  "total_tests": 2133,
+  "catalog_sha256": "0db3fb874676cccee6597ca3b34d6daec09129752a74bbe4f25fc19f974a3f47",
   "counts_by_layer": {
-    "conformance": 161,
-    "cpp-e2e": 48,
+    "conformance": 219,
+    "cpp-e2e": 50,
     "cpp-integration": 121,
-    "cpp-unit": 1256,
+    "cpp-unit": 1266,
     "fuzz": 53,
     "gui-xvfb": 54,
     "integration-e2e": 1,
-    "rust-unit": 363
+    "rust-unit": 369
   },
   "tests": [
     {
@@ -368,6 +368,126 @@
       "name": "HTML-021"
     },
     {
+      "id": "conformance:HTMLT-001",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-001"
+    },
+    {
+      "id": "conformance:HTMLT-002",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-002"
+    },
+    {
+      "id": "conformance:HTMLT-003",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-003"
+    },
+    {
+      "id": "conformance:HTMLT-004",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-004"
+    },
+    {
+      "id": "conformance:HTMLT-005",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-005"
+    },
+    {
+      "id": "conformance:HTMLT-006",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-006"
+    },
+    {
+      "id": "conformance:HTMLT-007",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-007"
+    },
+    {
+      "id": "conformance:HTMLT-008",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-008"
+    },
+    {
+      "id": "conformance:HTMLT-009",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-009"
+    },
+    {
+      "id": "conformance:HTMLT-010",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-010"
+    },
+    {
+      "id": "conformance:HTMLT-011",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-011"
+    },
+    {
+      "id": "conformance:HTMLT-012",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-012"
+    },
+    {
+      "id": "conformance:HTMLT-013",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-013"
+    },
+    {
+      "id": "conformance:HTMLT-014",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-014"
+    },
+    {
+      "id": "conformance:HTMLT-015",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-015"
+    },
+    {
+      "id": "conformance:HTMLT-016",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-016"
+    },
+    {
+      "id": "conformance:HTMLT-017",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-017"
+    },
+    {
+      "id": "conformance:HTMLT-018",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-018"
+    },
+    {
+      "id": "conformance:HTMLT-019",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-019"
+    },
+    {
+      "id": "conformance:HTMLT-020",
+      "layer": "conformance",
+      "suite": "html-torture",
+      "name": "HTMLT-020"
+    },
+    {
       "id": "conformance:MIME-001",
       "layer": "conformance",
       "suite": "mime",
@@ -468,6 +588,192 @@
       "layer": "conformance",
       "suite": "mime",
       "name": "MIME-017"
+    },
+    {
+      "id": "conformance:PARITY-001",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-001"
+    },
+    {
+      "id": "conformance:PARITY-002",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-002"
+    },
+    {
+      "id": "conformance:PARITY-003",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-003"
+    },
+    {
+      "id": "conformance:PARITY-004",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-004"
+    },
+    {
+      "id": "conformance:PARITY-005",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-005"
+    },
+    {
+      "id": "conformance:PARITY-006",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-006"
+    },
+    {
+      "id": "conformance:PARITY-007",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-007"
+    },
+    {
+      "id": "conformance:PARITY-008",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-008"
+    },
+    {
+      "id": "conformance:PARITY-009",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-009"
+    },
+    {
+      "id": "conformance:PARITY-010",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-010"
+    },
+    {
+      "id": "conformance:PARITY-011",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-011"
+    },
+    {
+      "id": "conformance:PARITY-012",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-012"
+    },
+    {
+      "id": "conformance:PARITY-013",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-013"
+    },
+    {
+      "id": "conformance:PARITY-014",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-014"
+    },
+    {
+      "id": "conformance:PARITY-015",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-015"
+    },
+    {
+      "id": "conformance:PARITY-016",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-016"
+    },
+    {
+      "id": "conformance:PARITY-017",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-017"
+    },
+    {
+      "id": "conformance:PARITY-018",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-018"
+    },
+    {
+      "id": "conformance:PARITY-019",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-019"
+    },
+    {
+      "id": "conformance:PARITY-020",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-020"
+    },
+    {
+      "id": "conformance:PARITY-021",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-021"
+    },
+    {
+      "id": "conformance:PARITY-022",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-022"
+    },
+    {
+      "id": "conformance:PARITY-023",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-023"
+    },
+    {
+      "id": "conformance:PARITY-024",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-024"
+    },
+    {
+      "id": "conformance:PARITY-025",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-025"
+    },
+    {
+      "id": "conformance:PARITY-026",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-026"
+    },
+    {
+      "id": "conformance:PARITY-027",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-027"
+    },
+    {
+      "id": "conformance:PARITY-028",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-028"
+    },
+    {
+      "id": "conformance:PARITY-029",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-029"
+    },
+    {
+      "id": "conformance:PARITY-030",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-030"
+    },
+    {
+      "id": "conformance:PARITY-031",
+      "layer": "conformance",
+      "suite": "cross-os-parity",
+      "name": "PARITY-031"
     },
     {
       "id": "conformance:PERF-001",
@@ -800,6 +1106,36 @@
       "name": "SYNC-012"
     },
     {
+      "id": "conformance:SYNC-013",
+      "layer": "conformance",
+      "suite": "imap-sync",
+      "name": "SYNC-013"
+    },
+    {
+      "id": "conformance:SYNC-014",
+      "layer": "conformance",
+      "suite": "imap-sync",
+      "name": "SYNC-014"
+    },
+    {
+      "id": "conformance:SYNC-015",
+      "layer": "conformance",
+      "suite": "imap-sync",
+      "name": "SYNC-015"
+    },
+    {
+      "id": "conformance:SYNC-016",
+      "layer": "conformance",
+      "suite": "imap-sync",
+      "name": "SYNC-016"
+    },
+    {
+      "id": "conformance:SYNC-017",
+      "layer": "conformance",
+      "suite": "imap-sync",
+      "name": "SYNC-017"
+    },
+    {
       "id": "conformance:THREAD-001",
       "layer": "conformance",
       "suite": "threading",
@@ -978,6 +1314,18 @@
       "layer": "conformance",
       "suite": "ui-invariants",
       "name": "UI-022"
+    },
+    {
+      "id": "conformance:UI-023",
+      "layer": "conformance",
+      "suite": "ui-invariants",
+      "name": "UI-023"
+    },
+    {
+      "id": "conformance:UI-024",
+      "layer": "conformance",
+      "suite": "ui-invariants",
+      "name": "UI-024"
     },
     {
       "id": "cpp:AccountFavicon.CachePersistsHitAndRespectsOfflineAndTtl",
@@ -4430,6 +4778,30 @@
       "name": "ParseResourceIdAllowlist"
     },
     {
+      "id": "cpp:LiteCorpusTorture.Tier1CorpusManifestAndAll20SpecimensPresent",
+      "layer": "cpp-unit",
+      "suite": "LiteCorpusTorture",
+      "name": "Tier1CorpusManifestAndAll20SpecimensPresent"
+    },
+    {
+      "id": "cpp:LiteCorpusTorture.Tier1DirectLiteDocumentDesktopAndMobileViewports",
+      "layer": "cpp-unit",
+      "suite": "LiteCorpusTorture",
+      "name": "Tier1DirectLiteDocumentDesktopAndMobileViewports"
+    },
+    {
+      "id": "cpp:LiteCorpusTorture.Tier1RealSanitizerPlusLiteDocumentLightAndDarkThemes",
+      "layer": "cpp-unit",
+      "suite": "LiteCorpusTorture",
+      "name": "Tier1RealSanitizerPlusLiteDocumentLightAndDarkThemes"
+    },
+    {
+      "id": "cpp:LiteCorpusTorture.Tier1RealSanitizerPlusSandboxedRendererLiteE2E",
+      "layer": "cpp-unit",
+      "suite": "LiteCorpusTorture",
+      "name": "Tier1RealSanitizerPlusSandboxedRendererLiteE2E"
+    },
+    {
       "id": "cpp:LiteDocument.A11yCoalescesWordsAndPropagatesLang",
       "layer": "cpp-unit",
       "suite": "LiteDocument",
@@ -4608,6 +4980,12 @@
       "layer": "cpp-unit",
       "suite": "LogPump",
       "name": "AFloodIsRateLimitedAndTheDropIsReported"
+    },
+    {
+      "id": "cpp:LogPump.BoundedFileMirrorEscapesAndRotates",
+      "layer": "cpp-unit",
+      "suite": "LogPump",
+      "name": "BoundedFileMirrorEscapesAndRotates"
     },
     {
       "id": "cpp:LogPump.KindIsTheLauncherKind",
@@ -7274,6 +7652,18 @@
       "name": "StoredDefinitionRoundTripAndRefusal"
     },
     {
+      "id": "cpp:SandboxTlsConnectE2E.ConnectsThroughRealSandboxAndSurfacesCertificateDecision",
+      "layer": "cpp-e2e",
+      "suite": "SandboxTlsConnectE2E",
+      "name": "ConnectsThroughRealSandboxAndSurfacesCertificateDecision"
+    },
+    {
+      "id": "cpp:SandboxTlsConnectE2E.PinnedLeafCompletesImapGreetingAndAuthStageWithoutCrash",
+      "layer": "cpp-e2e",
+      "suite": "SandboxTlsConnectE2E",
+      "name": "PinnedLeafCompletesImapGreetingAndAuthStageWithoutCrash"
+    },
+    {
       "id": "cpp:SanitizerCorpus.ConfinedOutputIsByteIdenticalToTheUnconfinedReference",
       "layer": "cpp-unit",
       "suite": "SanitizerCorpus",
@@ -9024,6 +9414,36 @@
       "layer": "cpp-unit",
       "suite": "TxtWire",
       "name": "ParsesRecordsAndJoinsStrings"
+    },
+    {
+      "id": "cpp:UiFocusState.BlurShellEditsClearsAllCompetingFields",
+      "layer": "cpp-unit",
+      "suite": "UiFocusState",
+      "name": "BlurShellEditsClearsAllCompetingFields"
+    },
+    {
+      "id": "cpp:UiFocusState.FilterFoldersBlursSearchBoxAndTakesFocus",
+      "layer": "cpp-unit",
+      "suite": "UiFocusState",
+      "name": "FilterFoldersBlursSearchBoxAndTakesFocus"
+    },
+    {
+      "id": "cpp:UiFocusState.ModalOpenersBlurActiveShellEdits",
+      "layer": "cpp-unit",
+      "suite": "UiFocusState",
+      "name": "ModalOpenersBlurActiveShellEdits"
+    },
+    {
+      "id": "cpp:UiFocusState.OpenOperationsBlursActiveShellEditsAndReturnsFocusOnClose",
+      "layer": "cpp-unit",
+      "suite": "UiFocusState",
+      "name": "OpenOperationsBlursActiveShellEditsAndReturnsFocusOnClose"
+    },
+    {
+      "id": "cpp:UiFocusState.RandomizedStateMachineNeverHasTwoFocusedEdits",
+      "layer": "cpp-unit",
+      "suite": "UiFocusState",
+      "name": "RandomizedStateMachineNeverHasTwoFocusedEdits"
     },
     {
       "id": "cpp:UiTrace.DisabledIsNoOpAndEnabledRecordsContentFreeStats",
@@ -11126,6 +11546,24 @@
       "name": "warm_revocation_cache_hit_completes_synchronously_without_spawning_worker"
     },
     {
+      "id": "rust:graphein-mail-core::imap_completeness_and_idle::idle_wakes_promptly_for_open_body_and_backfill",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::imap_completeness_and_idle",
+      "name": "idle_wakes_promptly_for_open_body_and_backfill"
+    },
+    {
+      "id": "rust:graphein-mail-core::imap_completeness_and_idle::sync_falls_back_to_seq_fetch_when_esearch_truncates_uids",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::imap_completeness_and_idle",
+      "name": "sync_falls_back_to_seq_fetch_when_esearch_truncates_uids"
+    },
+    {
+      "id": "rust:graphein-mail-core::imap_completeness_and_idle::sync_self_heals_missing_older_uids_when_already_marked_complete",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::imap_completeness_and_idle",
+      "name": "sync_self_heals_missing_older_uids_when_already_marked_complete"
+    },
+    {
       "id": "rust:graphein-mail-core::indexer_link::decode_accepts_in_order_replies_and_rejects_violations",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::indexer_link",
@@ -11526,6 +11964,12 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-ffi::lib",
       "name": "sanitize_html_and_text_ffi_strip_scripts_and_return_manifest"
+    },
+    {
+      "id": "rust:graphein-mail::broker::duplex_pipe_read_timeout_returns_timed_out_promptly",
+      "layer": "rust-unit",
+      "suite": "graphein-mail::broker",
+      "name": "duplex_pipe_read_timeout_returns_timed_out_promptly"
     },
     {
       "id": "rust:graphein-previewer::confined::fail_closed_cases",
@@ -12146,6 +12590,12 @@
       "name": "unfolds_parses_vtimezone_vevent_valarm_and_roundtrips"
     },
     {
+      "id": "rust:mail-proto::imap::fetch_uids_by_seq_extracts_all_uids",
+      "layer": "rust-unit",
+      "suite": "mail-proto::imap",
+      "name": "fetch_uids_by_seq_extracts_all_uids"
+    },
+    {
       "id": "rust:mail-proto::imap::parses_caps_ignores_compress_and_selects_qresync",
       "layer": "rust-unit",
       "suite": "mail-proto::imap",
@@ -12162,6 +12612,12 @@
       "layer": "rust-unit",
       "suite": "mail-proto::imap",
       "name": "supports_idle_esearch_list_status_quota_expunge_and_mailbox_ops"
+    },
+    {
+      "id": "rust:mail-proto::imap::uid_esearch_merges_multiple_untagged_lines",
+      "layer": "rust-unit",
+      "suite": "mail-proto::imap",
+      "name": "uid_esearch_merges_multiple_untagged_lines"
     },
     {
       "id": "rust:mail-proto::sieve::parses_greeting_list_and_literal_script",

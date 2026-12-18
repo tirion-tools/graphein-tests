@@ -264,6 +264,29 @@
       ],
       "expect": "Users pick Responsive or Manual in Welcome and Settings -> Mail; Junk never auto-opens in either mode; Manual leaves the reader empty on folder switch.",
       "graphein_test": "desktop_app_test"
+    },
+    {
+      "id": "UI-023",
+      "category": "focus_invariants",
+      "title": "At most one shell text input is focused at any time across Search, Filter folders, Find in message, Save search, New folder, and Sidebar filter",
+      "steps": [
+        "Focus Search mail (Ctrl+F), then invoke Filter folders, Find in message, Save search, New folder, or Sidebar filter in any order",
+        "Run 1,500 deterministic randomized focus/panel/modal/Escape transitions and check AT-SPI focused text entries after every live GUI chaos step"
+      ],
+      "expect": "Every transition leaves at most one shell LineEdit focused (never simultaneous focused text inputs), and focusing a shell field closes an active Operations focus state.",
+      "graphein_test": "desktop_ui_focus_state_test + desktop_gui_chaos"
+    },
+    {
+      "id": "UI-024",
+      "category": "focus_invariants",
+      "title": "Opening Operations, Settings, or Keyboard shortcuts blurs active shell text fields so Escape closes the panel or dialog on the first press",
+      "steps": [
+        "Focus Search mail or Filter folders so a shell LineEdit owns keyboard focus",
+        "Open Operations (Ctrl+Shift+O), Settings (Ctrl+,), or Keyboard shortcuts (Ctrl+?/F1)",
+        "Press Escape and verify the panel or modal closes immediately and returns focus cleanly"
+      ],
+      "expect": "Zero shell LineEdits remain focused while Operations, Settings, or Keyboard shortcuts is open, preventing stale text fields from swallowing Escape.",
+      "graphein_test": "desktop_ui_focus_state_test"
     }
   ]
 }

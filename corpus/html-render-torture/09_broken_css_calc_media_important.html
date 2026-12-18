@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Broken CSS, calc(), @media, and !important Storm</title>
+  <style>
+    :root { --accent: #1d4ed8; --pad: 16px; }
+    body {
+      margin: 0 !important;
+      padding: calc(10px + 6px) !important;
+      background-color: #f8fafc !important;
+      color: #0f172a !important;
+      font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+      -moz-osx-font-smoothing: grayscale;
+      invalid-prop: ???;
+      color: ;
+    }
+    @keyframes pulse { 0% { opacity: 0.4; } 100% { opacity: 1.0; } }
+    @-webkit-keyframes spin { to { transform: rotate(360deg); } }
+    .escape-test { font-family: "\3c/style\3e\3cscript\3e alert(1)\3c/script\3e", sans-serif; }
+    .card {
+      width: calc(100% - 24px) !important;
+      max-width: 620px !important;
+      margin: 0 auto !important;
+      padding: var(--pad, 16px) !important;
+      background: #ffffff !important;
+      border: 1px solid #cbd5e1 !important;
+      animation: pulse 2s infinite;
+      transition: all 0.5s ease;
+    }
+    @supports (display: grid) {
+      .grid-box { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    }
+    @media only screen and (max-width: 600px) {
+      .card { width: 100% !important; padding: 10px !important; }
+      @media (prefers-color-scheme: dark) {
+        .card { background: #1e293b !important; color: #f8fafc !important; }
+      }
+    }
+    /* Deliberately unclosed rule at end of stylesheet */
+    .dangling { border: 1px solid #94a3b8; background: rgb(255, 255, 255
+  </style>
+</head>
+<body>
+  <div class="card escape-test" style="border-radius: 6px; width: calc(100% - 4px); bad-decl: ; color: #0f172a !important;">
+    <h1 style="margin: 0 0 10px; font-size: 20px; color: var(--accent, #1d4ed8) !important;">CSS Parser Torture Report</h1>
+    <p style="margin: 0 0 12px; font-size: 14px; line-height: 1.5 !important;">
+      This email contains malformed declarations, nested <code>@media</code> queries, <code>calc()</code> expressions, CSS custom properties, stripped motion rules, CSS closing-tag escape sequences, and an unclosed trailing CSS block.
+    </p>
+    <div class="grid-box" style="margin-top: 12px;">
+      <div style="padding: 10px; background: #eff6ff; border: 1px solid #bfdbfe;">
+        <strong>Status:</strong> Sanitizer and LiteHTML must survive cleanly.
+      </div>
+      <div style="padding: 10px; background: #f0fdf4; border: 1px solid #bbf7d0;">
+        <strong>Link:</strong> <a href="https://status.mail.example/css-report" style="color: #15803d !important;">Inspect build status</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

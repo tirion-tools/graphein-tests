@@ -4,22 +4,22 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2057`
-- **Catalog SHA-256 (`catalog_sha256`):** `8a76b9af3a3d11230aed1c280c7571deb9dc843e5fb5e0ac0147a5fc6b0ece1b`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `fe440f22aadf01068f26ec03cfee1dfcf5326b7a0e02e806b32b4f6096dc08ce`
+- **Total tests:** `2133`
+- **Catalog SHA-256 (`catalog_sha256`):** `0db3fb874676cccee6597ca3b34d6daec09129752a74bbe4f25fc19f974a3f47`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `326fa408f07e1cab255347a42a6f3af2bf8fb87ba8b784df9e9f127917278c1a`
 
 ## Breakdown by layer
 
 | Layer | Test Count |
 | --- | ---: |
-| `conformance` | 161 |
-| `cpp-e2e` | 48 |
+| `conformance` | 219 |
+| `cpp-e2e` | 50 |
 | `cpp-integration` | 121 |
-| `cpp-unit` | 1256 |
+| `cpp-unit` | 1266 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 54 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 363 |
+| `rust-unit` | 369 |
 
 ## Suites
 
@@ -27,14 +27,16 @@ between the tests executed in Graphein's CI and this public repository.
 | --- | --- | ---: |
 | `conformance` | `accessibility-invariants` | 10 |
 | `conformance` | `composer-editing` | 28 |
+| `conformance` | `cross-os-parity` | 31 |
 | `conformance` | `html-sanitizer` | 21 |
-| `conformance` | `imap-sync` | 12 |
+| `conformance` | `html-torture` | 20 |
+| `conformance` | `imap-sync` | 17 |
 | `conformance` | `mime` | 17 |
 | `conformance` | `performance-invariants` | 8 |
 | `conformance` | `phishing` | 12 |
 | `conformance` | `redteam-security` | 23 |
 | `conformance` | `threading` | 8 |
-| `conformance` | `ui-invariants` | 22 |
+| `conformance` | `ui-invariants` | 24 |
 | `cpp-e2e` | `CertExceptionE2E` | 1 |
 | `cpp-e2e` | `CryptoDenialMatrix` | 1 |
 | `cpp-e2e` | `CryptoE2E` | 8 |
@@ -43,6 +45,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-e2e` | `IndexerDenialMatrix` | 1 |
 | `cpp-e2e` | `LiteRendererE2E` | 7 |
 | `cpp-e2e` | `MailEngineE2E` | 4 |
+| `cpp-e2e` | `SandboxTlsConnectE2E` | 2 |
 | `cpp-e2e` | `SearchPipeline` | 4 |
 | `cpp-e2e` | `SetupCertE2E` | 1 |
 | `cpp-e2e` | `SyncAcceptance` | 3 |
@@ -187,8 +190,9 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ListView` | 1 |
 | `cpp-unit` | `LiteComposerTest` | 11 |
 | `cpp-unit` | `LiteContainer` | 1 |
+| `cpp-unit` | `LiteCorpusTorture` | 4 |
 | `cpp-unit` | `LiteDocument` | 22 |
-| `cpp-unit` | `LogPump` | 6 |
+| `cpp-unit` | `LogPump` | 7 |
 | `cpp-unit` | `LookupSession` | 2 |
 | `cpp-unit` | `Loopback` | 11 |
 | `cpp-unit` | `MailAddressPolicy` | 2 |
@@ -332,6 +336,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `TxtBroker` | 12 |
 | `cpp-unit` | `TxtNamePolicy` | 3 |
 | `cpp-unit` | `TxtWire` | 4 |
+| `cpp-unit` | `UiFocusState` | 5 |
 | `cpp-unit` | `UiTrace` | 2 |
 | `cpp-unit` | `Unsubscribe` | 5 |
 | `cpp-unit` | `UnsubscribePolicy` | 1 |
@@ -396,6 +401,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::family_helper_store` | 1 |
 | `rust-unit` | `graphein-mail-core::focus` | 1 |
 | `rust-unit` | `graphein-mail-core::imap_batch_optimizations` | 7 |
+| `rust-unit` | `graphein-mail-core::imap_completeness_and_idle` | 3 |
 | `rust-unit` | `graphein-mail-core::indexer_link` | 1 |
 | `rust-unit` | `graphein-mail-core::jmap_caldav_batching` | 5 |
 | `rust-unit` | `graphein-mail-core::journal_chaos` | 3 |
@@ -421,6 +427,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::thunderbird` | 1 |
 | `rust-unit` | `graphein-mail-core::watcher` | 3 |
 | `rust-unit` | `graphein-mail-ffi::lib` | 5 |
+| `rust-unit` | `graphein-mail::broker` | 1 |
 | `rust-unit` | `graphein-previewer::confined` | 4 |
 | `rust-unit` | `graphein-previewer::decode` | 7 |
 | `rust-unit` | `graphein-previewer::qr` | 3 |
@@ -458,7 +465,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `mail-proto::budget` | 2 |
 | `rust-unit` | `mail-proto::caldav` | 3 |
 | `rust-unit` | `mail-proto::ical` | 3 |
-| `rust-unit` | `mail-proto::imap` | 3 |
+| `rust-unit` | `mail-proto::imap` | 5 |
 | `rust-unit` | `mail-proto::sieve` | 1 |
 | `rust-unit` | `mail-proto::sieve_gen` | 1 |
 | `rust-unit` | `mail-proto::sieve_reader` | 5 |

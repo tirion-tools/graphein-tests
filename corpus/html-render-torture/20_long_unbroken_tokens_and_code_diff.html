@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>[example/graphein] CI Diff &amp; Unbroken Token Wrapping (#4021)</title>
+  <style>
+    body { margin: 0; padding: 18px; background: #ffffff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 14px; color: #1f2328; }
+    .container { max-width: 680px; margin: 0 auto; }
+    .diff-table { width: 100%; border-collapse: collapse; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; border: 1px solid #d0d7de; }
+    .diff-table td { padding: 3px 8px; vertical-align: top; white-space: pre-wrap; word-break: break-word; }
+    .ln { width: 38px; color: #656d76; text-align: right; background: #f6f8fa; border-right: 1px solid #d0d7de; }
+    .del { background: #ffebe9; color: #82071e; }
+    .add { background: #dafbe1; color: #116329; }
+    .meta { background: #ddf4ff; color: #0969da; font-weight: 600; }
+    .token-cell { max-width: 320px; border: 1px solid #d0d7de; padding: 8px; font-family: monospace; font-size: 12px; overflow-wrap: anywhere; word-break: break-all; background: #f6f8fa; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 style="margin:0 0 8px;font-size:18px;">Pull Request #4021: Harden HTML Corpus Torture Harness</h1>
+    <p style="margin:0 0 14px;color:#656d76;">Author: <code>alice@code.example</code> &middot; Commit: <code>0123456789abcdef0123456789abcdef01234567</code></p>
+    <table class="diff-table">
+      <tr><td class="ln">..</td><td class="meta">@@ -142,4 +142,6 @@ bool LiteDocument::open(uint64_t generation, const std::string&amp; html)</td></tr>
+      <tr><td class="ln">142</td><td>  const std::string clamped = clamp_html_depth(html, kMaxDomDepth);</td></tr>
+      <tr><td class="ln">143</td><td class="del">-  if (clamped.empty()) return false;</td></tr>
+      <tr><td class="ln">143</td><td class="add">+  // Empty documents still render a clean viewport frame instead of failing open().</td></tr>
+      <tr><td class="ln">144</td><td class="add">+  const std::string safe_html = clamped.empty() ? "&lt;!doctype html&gt;&lt;html&gt;&lt;body&gt;&lt;/body&gt;&lt;/html&gt;" : clamped;</td></tr>
+      <tr><td class="ln">145</td><td>  doc_ = litehtml::document::createFromString(safe_html, &amp;container_, reader_master_css());</td></tr>
+    </table>
+    <h2 style="margin:18px 0 8px;font-size:15px;">Build Artifact Checksums &amp; Unbroken URLs</h2>
+    <table width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;">
+      <tr>
+        <td class="token-cell">
+          Artifact URL: https://artifacts.code.example/builds/2026/04/14/release-linux-x86_64/graphein_0.6.0_synthetic_checksum_0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef.tar.zst
+        </td>
+      </tr>
+      <tr>
+        <td class="token-cell" style="border-top:none;">
+          SHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+        </td>
+      </tr>
+    </table>
+    <p style="margin:14px 0 0;font-size:12px;color:#656d76;">
+      Reply directly or view on <a href="https://code.example/graphein/pull/4021">code.example/graphein/pull/4021</a>.
+    </p>
+  </div>
+</body>
+</html>

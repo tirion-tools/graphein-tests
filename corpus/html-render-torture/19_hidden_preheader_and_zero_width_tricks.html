@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Preheader Spacer Flood &amp; Hidden Text Accounting</title>
+  <style>
+    body { margin: 0; padding: 20px; background: #f8fafc; font-family: Arial, Helvetica, sans-serif; color: #0f172a; }
+    .hidden-preheader { display: none; max-height: 0px; max-width: 0px; opacity: 0; overflow: hidden; mso-hide: all; font-size: 1px; line-height: 1px; color: #ffffff; }
+    .clipped-note { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); }
+    .card { max-width: 600px; margin: 0 auto; background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 24px; }
+  </style>
+</head>
+<body>
+  <div class="hidden-preheader">
+    Preview text: Spring release summary is now live for all workspace accounts.
+    &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+    &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+    &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+    &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+  </div>
+  <span style="visibility:hidden;font-size:1px;">Visibility hidden canary text</span>
+  <span style="opacity:0;">Opacity zero canary text</span>
+  <div class="clipped-note">Clipped 1x1 offscreen canary text</div>
+  <div class="card">
+    <h1 style="margin:0 0 12px;font-size:22px;color:#0f172a;">Spring Release Summary</h1>
+    <p style="margin:0 0 12px;font-size:15px;line-height:1.6;">
+      Marketing senders frequently stuff 40+ zero-width non-joiners (<code>&amp;zwnj;&amp;nbsp;</code>) and multiple hidden preheader layers before the visible body.
+    </p>
+    <p style="margin:0 0 16px;font-size:15px;line-height:1.6;">
+      The sanitizer must record hidden-text signals in the manifest while keeping the visible newsletter crisp and readable.
+    </p>
+    <a href="https://news.mail.example/spring-2026" style="display:inline-block;background:#0f766e;color:#ffffff;padding:10px 18px;border-radius:4px;text-decoration:none;font-weight:700;">Read Release Highlights</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,410 @@
+{
+  "schema_version": 1,
+  "suite": "cross-os-parity",
+  "description": "Automated Linux (Xvfb + AccessKit AT-SPI2) vs. Windows 11 (WinSta0 + AccessKit UIA + D3D11) behavior, accessibility, compositor, stateful interaction, and perceptual visual render parity release gate (generated from tools/parity/spec.json).",
+  "source_spec": "tools/parity/spec.json",
+  "source_schema_version": 2,
+  "cases": [
+    {
+      "id": "PARITY-001",
+      "category": "mail",
+      "checkpoint_id": "01_mail_dark",
+      "title": "Mail workspace (dark, restored) (01_mail_dark)",
+      "required_nodes": [
+        "Toolbar",
+        "Folders",
+        "Messages",
+        "Calendar"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Toolbar', 'Folders', 'Messages', 'Calendar'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0, plus 4-pane SSIM >= 0.50.",
+      "graphein_test": "tools/release/parity-gate.sh",
+      "compare_panes": true
+    },
+    {
+      "id": "PARITY-002",
+      "category": "mail",
+      "checkpoint_id": "02_reader_phishing_dark",
+      "title": "Message reader — caution warning & sender checks (dark) (02_reader_phishing_dark)",
+      "required_nodes": [
+        "Toolbar",
+        "Folders",
+        "Messages"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Toolbar', 'Folders', 'Messages'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0, plus 4-pane SSIM >= 0.50.",
+      "graphein_test": "tools/release/parity-gate.sh",
+      "compare_panes": true
+    },
+    {
+      "id": "PARITY-003",
+      "category": "mail",
+      "checkpoint_id": "03_reader_normal_dark",
+      "title": "Message reader — regular message selected (dark) (03_reader_normal_dark)",
+      "required_nodes": [
+        "Toolbar",
+        "Folders",
+        "Messages"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Toolbar', 'Folders', 'Messages'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0, plus 4-pane SSIM >= 0.50.",
+      "graphein_test": "tools/release/parity-gate.sh",
+      "compare_panes": true
+    },
+    {
+      "id": "PARITY-004",
+      "category": "mail",
+      "checkpoint_id": "04_search_results_dark",
+      "title": "Search results active for 'project' (dark) (04_search_results_dark)",
+      "required_nodes": [
+        "Toolbar",
+        "Folders"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Toolbar', 'Folders'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-005",
+      "category": "mail",
+      "checkpoint_id": "05_search_tips_dark",
+      "title": "Search tips & filters help open (dark) (05_search_tips_dark)",
+      "required_nodes": [
+        "Toolbar",
+        "Folders"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Toolbar', 'Folders'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-006",
+      "category": "mail",
+      "checkpoint_id": "06_folder_filter_dark",
+      "title": "Folder filter active in sidebar (dark) (06_folder_filter_dark)",
+      "required_nodes": [
+        "Toolbar",
+        "Folders"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Toolbar', 'Folders'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-007",
+      "category": "composer",
+      "checkpoint_id": "07_composer_open_dark",
+      "title": "Composer window open (dark) (07_composer_open_dark)",
+      "required_nodes": [
+        "Send",
+        "Discard"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Send', 'Discard'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-008",
+      "category": "composer",
+      "checkpoint_id": "08_composer_typed_dark",
+      "title": "Composer with To lookup & Subject typed (dark) (08_composer_typed_dark)",
+      "required_nodes": [
+        "Send",
+        "Discard"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Send', 'Discard'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-009",
+      "category": "dialogs",
+      "checkpoint_id": "09_main_menu_dark",
+      "title": "Main menu popup open (dark) (09_main_menu_dark)",
+      "required_nodes": [
+        "Settings…",
+        "About Graphein"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Settings…', 'About Graphein'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-010",
+      "category": "dialogs",
+      "checkpoint_id": "10_add_account_dark",
+      "title": "Add account dialog (dark) (10_add_account_dark)",
+      "required_nodes": [
+        "Continue"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Continue'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-011",
+      "category": "dialogs",
+      "checkpoint_id": "11_contacts_dark",
+      "title": "Contacts dialog (dark) (11_contacts_dark)",
+      "required_nodes": [
+        "Contacts"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Contacts'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-012",
+      "category": "dialogs",
+      "checkpoint_id": "12_operations_dark",
+      "title": "Operations panel (dark) (12_operations_dark)",
+      "required_nodes": [
+        "Operations"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Operations'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-013",
+      "category": "dialogs",
+      "checkpoint_id": "13_shortcuts_dark",
+      "title": "Keyboard shortcuts cheat-sheet (dark) (13_shortcuts_dark)",
+      "required_nodes": [
+        "Keyboard shortcuts"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Keyboard shortcuts'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-014",
+      "category": "dialogs",
+      "checkpoint_id": "14_about_dark",
+      "title": "About Graphein page (dark) (14_about_dark)",
+      "required_nodes": [
+        "Settings",
+        "About"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Settings', 'About'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-015",
+      "category": "settings",
+      "checkpoint_id": "15_settings_general_dark",
+      "title": "Settings — General (dark) (15_settings_general_dark)",
+      "required_nodes": [
+        "Settings",
+        "General"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Settings', 'General'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-016",
+      "category": "settings",
+      "checkpoint_id": "16_settings_appearance_dark",
+      "title": "Settings — Appearance (dark) (16_settings_appearance_dark)",
+      "required_nodes": [
+        "Settings",
+        "Appearance"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Settings', 'Appearance'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0 (vertical wrap-tolerant).",
+      "graphein_test": "tools/release/parity-gate.sh",
+      "wrap_tolerant": true
+    },
+    {
+      "id": "PARITY-017",
+      "category": "settings",
+      "checkpoint_id": "17_settings_accounts_dark",
+      "title": "Settings — Accounts (dark) (17_settings_accounts_dark)",
+      "required_nodes": [
+        "Settings",
+        "Accounts"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Settings', 'Accounts'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-018",
+      "category": "settings",
+      "checkpoint_id": "18_settings_security_dark",
+      "title": "Settings — Security (dark) (18_settings_security_dark)",
+      "required_nodes": [
+        "Settings",
+        "Security"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Settings', 'Security'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-019",
+      "category": "settings",
+      "checkpoint_id": "19_settings_encryption_dark",
+      "title": "Settings — Encryption (dark) (19_settings_encryption_dark)",
+      "required_nodes": [
+        "Settings",
+        "Encryption"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Settings', 'Encryption'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-020",
+      "category": "settings",
+      "checkpoint_id": "20_settings_family_safety_dark",
+      "title": "Settings — Family safety (dark) (20_settings_family_safety_dark)",
+      "required_nodes": [
+        "Settings",
+        "Family safety"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Settings', 'Family safety'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-021",
+      "category": "calendar",
+      "checkpoint_id": "21_calendar_dark",
+      "title": "Calendar workspace (dark) (21_calendar_dark)",
+      "required_nodes": [
+        "New event",
+        "Mail"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['New event', 'Mail'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-022",
+      "category": "calendar",
+      "checkpoint_id": "22_calendar_new_event_dark",
+      "title": "Calendar — New event dialog (dark) (22_calendar_new_event_dark)",
+      "required_nodes": [
+        "Save"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Save'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-023",
+      "category": "wm",
+      "checkpoint_id": "23_maximized_cycle2_dark",
+      "title": "Maximized after restore cycle + taskbar check (dark) (23_maximized_cycle2_dark)",
+      "required_nodes": [
+        "Toolbar",
+        "Folders",
+        "Messages",
+        "Calendar"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Toolbar', 'Folders', 'Messages', 'Calendar'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0, plus 4-pane SSIM >= 0.50; Windows 11 taskbar strip below rcWork.bottom stays unobstructed (luma >= 20.0, stddev >= 4.0) and restored HWND keeps WS_CAPTION|WS_SYSMENU.",
+      "graphein_test": "tools/release/parity-gate.sh",
+      "compare_panes": true,
+      "check_taskbar": true
+    },
+    {
+      "id": "PARITY-024",
+      "category": "layouts_themes",
+      "checkpoint_id": "24_layout_bottom_dark",
+      "title": "Reading pane bottom layout (dark) (24_layout_bottom_dark)",
+      "required_nodes": [
+        "Toolbar",
+        "Folders",
+        "Messages",
+        "Calendar"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Toolbar', 'Folders', 'Messages', 'Calendar'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-025",
+      "category": "layouts_themes",
+      "checkpoint_id": "25_contact_sidebar_expanded_dark",
+      "title": "Contact sidebar expanded (dark) (25_contact_sidebar_expanded_dark)",
+      "required_nodes": [
+        "Toolbar",
+        "Folders",
+        "Messages",
+        "Contact"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Toolbar', 'Folders', 'Messages', 'Contact'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-026",
+      "category": "layouts_themes",
+      "checkpoint_id": "26_mail_light",
+      "title": "Mail workspace — Tirion Light theme (26_mail_light)",
+      "required_nodes": [
+        "Toolbar",
+        "Folders",
+        "Messages",
+        "Calendar"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Toolbar', 'Folders', 'Messages', 'Calendar'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0, plus 4-pane SSIM >= 0.50.",
+      "graphein_test": "tools/release/parity-gate.sh",
+      "compare_panes": true
+    },
+    {
+      "id": "PARITY-027",
+      "category": "layouts_themes",
+      "checkpoint_id": "27_high_contrast_dark",
+      "title": "Mail workspace — High Contrast Dark theme (27_high_contrast_dark)",
+      "required_nodes": [
+        "Toolbar",
+        "Folders",
+        "Messages",
+        "Calendar"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Toolbar', 'Folders', 'Messages', 'Calendar'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0, plus 4-pane SSIM >= 0.50.",
+      "graphein_test": "tools/release/parity-gate.sh",
+      "compare_panes": true
+    },
+    {
+      "id": "PARITY-028",
+      "category": "layouts_themes",
+      "checkpoint_id": "28_simple_mode_light",
+      "title": "Mail workspace — Family Safety Simple Mode (light) (28_simple_mode_light)",
+      "required_nodes": [
+        "Toolbar",
+        "Folders",
+        "Messages",
+        "Calendar"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Toolbar', 'Folders', 'Messages', 'Calendar'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0 (vertical wrap-tolerant).",
+      "graphein_test": "tools/release/parity-gate.sh",
+      "wrap_tolerant": true
+    },
+    {
+      "id": "PARITY-029",
+      "category": "stateful",
+      "checkpoint_id": "29_mark_unread_toggle_dark",
+      "title": "Stateful — Mark read/unread toggle & restore (dark) (29_mark_unread_toggle_dark)",
+      "required_nodes": [
+        "Toolbar",
+        "Folders",
+        "Messages",
+        "Mark"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Toolbar', 'Folders', 'Messages', 'Mark'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0, plus 4-pane SSIM >= 0.50.",
+      "graphein_test": "tools/release/parity-gate.sh",
+      "compare_panes": true
+    },
+    {
+      "id": "PARITY-030",
+      "category": "stateful",
+      "checkpoint_id": "30_junk_with_undo_banner_dark",
+      "title": "Stateful — Move to Junk transient Undo notice & Undo restore (dark) (30_junk_with_undo_banner_dark)",
+      "required_nodes": [
+        "Toolbar",
+        "Folders",
+        "Messages",
+        "Undo",
+        "Moved to Junk."
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Toolbar', 'Folders', 'Messages', 'Undo', 'Moved to Junk.'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0.",
+      "graphein_test": "tools/release/parity-gate.sh"
+    },
+    {
+      "id": "PARITY-031",
+      "category": "stateful",
+      "checkpoint_id": "31_folder_switch_sent_dark",
+      "title": "Stateful — Folder switch to Sent & restore to Inbox (dark) (31_folder_switch_sent_dark)",
+      "required_nodes": [
+        "Toolbar",
+        "Folders",
+        "Messages",
+        "Sent"
+      ],
+      "expect": "Behavior and AccessKit tree match across Linux (AT-SPI2) and Windows 11 (UIA) with required nodes ['Toolbar', 'Folders', 'Messages', 'Sent'] and zero crash/error banners; full-frame SSIM >= 0.65 and mean RGB delta <= 32.0, plus 4-pane SSIM >= 0.50.",
+      "graphein_test": "tools/release/parity-gate.sh",
+      "compare_panes": true
+    }
+  ]
+}

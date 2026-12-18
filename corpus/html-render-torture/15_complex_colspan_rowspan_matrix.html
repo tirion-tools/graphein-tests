@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Complex Colspan &amp; Rowspan Financial Matrix</title>
+  <style>
+    body { margin: 0; padding: 20px; background: #ffffff; font-family: Arial, sans-serif; color: #0f172a; font-size: 13px; }
+    table.matrix { width: 100%; max-width: 720px; margin: 0 auto; border-collapse: collapse; }
+    table.matrix th, table.matrix td { border: 1px solid #cbd5e1; padding: 8px 10px; }
+    table.matrix thead th { background: #1e293b; color: #ffffff; font-weight: 700; }
+    table.matrix tfoot td { background: #f1f5f9; font-weight: 700; }
+    .zebra { background: #f8fafc; }
+    .num { text-align: right; font-family: monospace; }
+  </style>
+</head>
+<body>
+  <h1 style="max-width:720px;margin:0 auto 14px;font-size:20px;">Q1 Regional Allocation &amp; Schedule Matrix</h1>
+  <table class="matrix">
+    <colgroup>
+      <col style="width:18%">
+      <col style="width:22%">
+      <col style="width:15%">
+      <col style="width:15%">
+      <col style="width:15%">
+      <col style="width:15%">
+    </colgroup>
+    <thead>
+      <tr>
+        <th rowspan="2">Region</th>
+        <th rowspan="2">Cost Center</th>
+        <th colspan="3">Monthly Spend (USD)</th>
+        <th rowspan="2">Quarter Total</th>
+      </tr>
+      <tr>
+        <th>Jan</th>
+        <th>Feb</th>
+        <th>Mar</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td rowspan="3" style="background:#eff6ff;font-weight:700;">North America</td>
+        <td>Compute Clusters</td>
+        <td class="num">$12,400</td>
+        <td class="num">$13,100</td>
+        <td class="num">$12,950</td>
+        <td class="num">$38,450</td>
+      </tr>
+      <tr class="zebra">
+        <td>Object Storage</td>
+        <td class="num">$3,200</td>
+        <td class="num">$3,450</td>
+        <td class="num">$3,600</td>
+        <td class="num">$10,250</td>
+      </tr>
+      <tr>
+        <td>Network Egress</td>
+        <td class="num">$1,850</td>
+        <td class="num">$1,920</td>
+        <td class="num">$2,010</td>
+        <td class="num">$5,780</td>
+      </tr>
+      <tr>
+        <td rowspan="2" style="background:#f0fdf4;font-weight:700;">Europe</td>
+        <td>Compute Clusters</td>
+        <td class="num">$9,100</td>
+        <td class="num">$9,400</td>
+        <td class="num">$9,800</td>
+        <td class="num">$28,300</td>
+      </tr>
+      <tr class="zebra">
+        <td>Backup Vaults</td>
+        <td class="num">$2,100</td>
+        <td class="num">$2,150</td>
+        <td class="num">$2,200</td>
+        <td class="num">$6,450</td>
+      </tr>
+      <tr>
+        <td colspan="2"><strong>Edge Span Torture Row</strong></td>
+        <td colspan="0" class="num">$0</td>
+        <td colspan="2" class="num">Audit Verified</td>
+        <td rowspan="999" class="num">$89,230</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <td colspan="2">Grand Total</td>
+        <td class="num">$28,650</td>
+        <td class="num">$30,020</td>
+        <td class="num">$30,560</td>
+        <td class="num">$89,230</td>
+      </tr>
+    </tfoot>
+  </table>
+  <p style="max-width:720px;margin:14px auto 0;color:#475569;">
+    Full workbook available at <a href="https://finance.team.example/q1-matrix">finance.team.example/q1-matrix</a>.
+  </p>
+</body>
+</html>

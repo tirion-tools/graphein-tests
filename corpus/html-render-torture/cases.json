@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "suite": "html-torture",
+  "description": "Tier 1 offline, MIT-clean, zero-PII HTML/CSS email rendering torture suite covering transactional receipts, MJML 10-level ghost tables, React-Email SaaS/rideshare/store receipts, Outlook VML buttons, malformed tag soup, broken CSS, Exchange RTF-HTML, RTL/CJK/emoji, inline SVG/cid/data/remote images, dark-mode contrast traps, 100+ KB multi-column newsletters, complex colspan/rowspan tables, deep reply chains, flexbox/grid cards, hostile XSS mixed with valid mail, preheader hacks, and code diffs.",
+  "cases": [
+    {
+      "id": "HTMLT-001",
+      "category": "transactional_receipt",
+      "title": "Postmark-style responsive transactional receipt with preheader and media queries",
+      "file": "01_postmark_transactional_receipt.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["PM-2026-4401", "$48.00"]
+      }
+    },
+    {
+      "id": "HTMLT-002",
+      "category": "transactional_alert",
+      "title": "Mailgun-style security alert with display:block !important td and unbroken verification URL",
+      "file": "02_mailgun_alert_notification.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["Security Alert", "Confirm Sign-In"]
+      }
+    },
+    {
+      "id": "HTMLT-003",
+      "category": "mjml_ghost_tables",
+      "title": "MJML 10-level Outlook conditional ghost tables with responsive two-column grid",
+      "file": "03_mjml_10level_ghost_tables.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["MJML Weekly Release Roundup", "Engine Updates"]
+      }
+    },
+    {
+      "id": "HTMLT-004",
+      "category": "rideshare_receipt",
+      "title": "React-Email rideshare trip receipt with route map, timeline, and prefers-color-scheme",
+      "file": "04_react_email_rideshare_receipt.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["MetroRide", "$23.45", "MR-2026-0414-8821"]
+      }
+    },
+    {
+      "id": "HTMLT-005",
+      "category": "payment_invoice",
+      "title": "React-Email SaaS payment invoice with box-shadow, pill badge, and tax breakdown",
+      "file": "05_react_email_payment_invoice.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["LedgerPay Billing", "INV-2026-9012", "$129.95"]
+      }
+    },
+    {
+      "id": "HTMLT-006",
+      "category": "store_receipt",
+      "title": "React-Email digital store order confirmation with mix-blend-mode product thumbnail",
+      "file": "06_react_email_store_order_confirmation.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["Example Digital Store", "ST-98014", "$39.99"]
+      }
+    },
+    {
+      "id": "HTMLT-007",
+      "category": "outlook_vml",
+      "title": "Outlook VML v:roundrect buttons and v:rect hero banner with MSO conditionals",
+      "file": "07_outlook_vml_roundrect_buttons.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["Annual Security Checkup", "Start Security Checkup"]
+      }
+    },
+    {
+      "id": "HTMLT-008",
+      "category": "malformed_html",
+      "title": "Malformed tag soup with unclosed tags, overlapping formatting, abrupt comments, and stray closers",
+      "file": "08_malformed_unclosed_tags_soup.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["Quarterly Inventory Notice", "SKU-1001", "CSV Export"]
+      }
+    },
+    {
+      "id": "HTMLT-009",
+      "category": "broken_css",
+      "title": "Broken CSS with calc(), nested @media, @supports, !important storm, keyframes, and unclosed rules",
+      "file": "09_broken_css_calc_media_important.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["CSS Parser Torture Report"],
+        "must_not_contain_sanitized": ["<script", "@keyframes", "animation:", "transition:"]
+      }
+    },
+    {
+      "id": "HTMLT-010",
+      "category": "rtf_html",
+      "title": "Microsoft Exchange winmail.dat RTF-to-HTML style markup with WordSection1 and o:p elements",
+      "file": "10_winmail_rtf_html_outlook.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["Q2 milestone schedule", "April 21, 2026"]
+      }
+    },
+    {
+      "id": "HTMLT-011",
+      "category": "i18n_bidi_emoji",
+      "title": "Multilingual RTL Arabic, Hebrew, CJK, ZWJ emoji, and mixed LTR/RTL bidi isolates",
+      "file": "11_rtl_arabic_hebrew_cjk_emoji.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["EX-2026-RTL-9041", "#IL-7720"]
+      }
+    },
+    {
+      "id": "HTMLT-012",
+      "category": "mixed_images_svg",
+      "title": "Inline SVG stripped cleanly alongside cid:, data:image/png, blocked remote https:, and broken images",
+      "file": "12_inline_svg_cid_data_remote_images.html",
+      "cid_ids": ["header-logo@mail.example"],
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["Example Media Digest"],
+        "must_not_contain_sanitized": ["<svg", "data:image/svg", "cdn.shop.example", "tracker.shop.example"]
+      }
+    },
+    {
+      "id": "HTMLT-013",
+      "category": "dark_mode_contrast",
+      "title": "Dark-mode contrast traps with pure-black text, white cards, dark header, and low-contrast footnote",
+      "file": "13_dark_mode_contrast_traps.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["Account Statement Ready", "$1,240.00"]
+      }
+    },
+    {
+      "id": "HTMLT-014",
+      "category": "large_newsletter",
+      "title": "Large 145 KB three-column digest newsletter with 135 cards stressing layout and sanitize throughput",
+      "file": "14_large_100kb_multicolumn_newsletter.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 3000,
+        "must_contain_text": ["Example Engineering Weekly Digest", "Story #001"]
+      }
+    },
+    {
+      "id": "HTMLT-015",
+      "category": "complex_table",
+      "title": "Complex colspan and rowspan financial matrix with colgroup, tfoot, and edge span attributes",
+      "file": "15_complex_colspan_rowspan_matrix.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["Q1 Regional Allocation", "$89,230"]
+      }
+    },
+    {
+      "id": "HTMLT-016",
+      "category": "deep_reply_chain",
+      "title": "Deep 18-level nested blockquote Gmail and Apple Mail reply chain with embedded preformatted code",
+      "file": "16_deep_blockquote_reply_chain.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["Level 1:", "Level 18 (Origin)"]
+      }
+    },
+    {
+      "id": "HTMLT-017",
+      "category": "flexbox_grid",
+      "title": "Modern Flexbox KPI strip, CSS Grid cards, gradient header, transform badge, and ellipsis truncation",
+      "file": "17_flexbox_grid_modern_card_layout.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["Telemetry & Reliability Digest", "99.98%"]
+      }
+    },
+    {
+      "id": "HTMLT-018",
+      "category": "hostile_mixed_valid",
+      "title": "Hostile XSS, iframe, form, CSS exfiltration, and file:// probes mixed into a valid billing notice",
+      "file": "18_hostile_xss_css_exfil_mixed_valid.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["Monthly Service Statement", "$19.00 USD"],
+        "must_not_contain_sanitized": [
+          "<script",
+          "<iframe",
+          "<object",
+          "<embed",
+          "<form",
+          "<base",
+          "javascript:",
+          "vbscript:",
+          "file://",
+          "evil.example",
+          "onload=",
+          "onerror=",
+          "onclick=",
+          "@import",
+          "@font-face"
+        ]
+      }
+    },
+    {
+      "id": "HTMLT-019",
+      "category": "hidden_preheader",
+      "title": "Hidden preheader zero-width spacer flood with display:none, opacity:0, visibility:hidden, and clip",
+      "file": "19_hidden_preheader_and_zero_width_tricks.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["Spring Release Summary"]
+      }
+    },
+    {
+      "id": "HTMLT-020",
+      "category": "code_diff_tokens",
+      "title": "Code diff table and 160-char unbroken artifact URLs and SHA-256 tokens inside narrow table cells",
+      "file": "20_long_unbroken_tokens_and_code_diff.html",
+      "expect": {
+        "sanitizer_accepts": true,
+        "renders_non_blank": true,
+        "max_render_ms": 2000,
+        "must_contain_text": ["Pull Request #4021", "Build Artifact Checksums"]
+      }
+    }
+  ]
+}
