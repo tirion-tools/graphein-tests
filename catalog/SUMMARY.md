@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2133`
-- **Catalog SHA-256 (`catalog_sha256`):** `0db3fb874676cccee6597ca3b34d6daec09129752a74bbe4f25fc19f974a3f47`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `326fa408f07e1cab255347a42a6f3af2bf8fb87ba8b784df9e9f127917278c1a`
+- **Total tests:** `2141`
+- **Catalog SHA-256 (`catalog_sha256`):** `1c0a64242bedd7dd6b97b7f70a770df0daa724010e502eef649d63e74e2d2b8a`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `cd394f3a1628caf5d3fd7fca196895d068bedb350e58bd4d2543dd240b947b7a`
 
 ## Breakdown by layer
 
@@ -19,7 +19,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `fuzz` | 53 |
 | `gui-xvfb` | 54 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 369 |
+| `rust-unit` | 377 |
 
 ## Suites
 
@@ -393,9 +393,11 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-indexer::reclaim` | 3 |
 | `rust-unit` | `graphein-mail-core::account_session` | 5 |
 | `rust-unit` | `graphein-mail-core::account_tests` | 2 |
+| `rust-unit` | `graphein-mail-core::blob_store` | 1 |
 | `rust-unit` | `graphein-mail-core::calendar_store` | 2 |
 | `rust-unit` | `graphein-mail-core::command_log` | 1 |
-| `rust-unit` | `graphein-mail-core::correspondents` | 2 |
+| `rust-unit` | `graphein-mail-core::conversations` | 2 |
+| `rust-unit` | `graphein-mail-core::correspondents` | 4 |
 | `rust-unit` | `graphein-mail-core::engine` | 1 |
 | `rust-unit` | `graphein-mail-core::extraction_service` | 1 |
 | `rust-unit` | `graphein-mail-core::family_helper_store` | 1 |
@@ -424,8 +426,10 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::sqlite_writer_torture` | 11 |
 | `rust-unit` | `graphein-mail-core::sync_lifecycle_chaos` | 1 |
 | `rust-unit` | `graphein-mail-core::sync_progress_and_backfill` | 2 |
+| `rust-unit` | `graphein-mail-core::sync_store` | 1 |
 | `rust-unit` | `graphein-mail-core::thunderbird` | 1 |
 | `rust-unit` | `graphein-mail-core::watcher` | 3 |
+| `rust-unit` | `graphein-mail-core::writer` | 1 |
 | `rust-unit` | `graphein-mail-ffi::lib` | 5 |
 | `rust-unit` | `graphein-mail::broker` | 1 |
 | `rust-unit` | `graphein-previewer::confined` | 4 |
@@ -473,4 +477,4 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `mail-proto::tls_http` | 6 |
 | `rust-unit` | `mail-proto::vcard` | 2 |
 | `rust-unit` | `mail-signals::phish_corpus` | 2 |
-| `rust-unit` | `mail-signals::tests` | 14 |
+| `rust-unit` | `mail-signals::tests` | 15 |

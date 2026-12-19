@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "total_tests": 2133,
-  "catalog_sha256": "0db3fb874676cccee6597ca3b34d6daec09129752a74bbe4f25fc19f974a3f47",
+  "total_tests": 2141,
+  "catalog_sha256": "1c0a64242bedd7dd6b97b7f70a770df0daa724010e502eef649d63e74e2d2b8a",
   "counts_by_layer": {
     "conformance": 219,
     "cpp-e2e": 50,
@@ -10,7 +10,7 @@
     "fuzz": 53,
     "gui-xvfb": 54,
     "integration-e2e": 1,
-    "rust-unit": 369
+    "rust-unit": 377
   },
   "tests": [
     {
@@ -11450,6 +11450,12 @@
       "name": "scrubs_raw_base64_sasl_and_truncated_jwt_echoes"
     },
     {
+      "id": "rust:graphein-mail-core::blob_store::reconcile_bucketed_finds_orphans_and_missing_across_buckets",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::blob_store",
+      "name": "reconcile_bucketed_finds_orphans_and_missing_across_buckets"
+    },
+    {
       "id": "rust:graphein-mail-core::calendar_store::attendees_serialize_with_exact_keys",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::calendar_store",
@@ -11466,6 +11472,30 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::command_log",
       "name": "find_and_record_round_trip"
+    },
+    {
+      "id": "rust:graphein-mail-core::conversations::backfill_after_advances_cursor_in_bounded_batches_and_threads_all",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::conversations",
+      "name": "backfill_after_advances_cursor_in_bounded_batches_and_threads_all"
+    },
+    {
+      "id": "rust:graphein-mail-core::conversations::subject_fallback_skips_mass_identical_subject_buckets_but_keeps_header_replies",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::conversations",
+      "name": "subject_fallback_skips_mass_identical_subject_buckets_but_keeps_header_replies"
+    },
+    {
+      "id": "rust:graphein-mail-core::correspondents::backfill_answered_query_plan_drives_from_messages_first",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::correspondents",
+      "name": "backfill_answered_query_plan_drives_from_messages_first"
+    },
+    {
+      "id": "rust:graphein-mail-core::correspondents::backfill_sent_chunk_steps_across_windows",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::correspondents",
+      "name": "backfill_sent_chunk_steps_across_windows"
     },
     {
       "id": "rust:graphein-mail-core::correspondents::backfill_tracks_sent_and_answered_but_never_inbound_only_or_spoofed",
@@ -11912,6 +11942,12 @@
       "name": "poll_pass_emitting_sync_progress_always_emits_sync_done"
     },
     {
+      "id": "rust:graphein-mail-core::sync_store::backfill_part_blobs_query_plan_avoids_full_mime_parts_scan",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::sync_store",
+      "name": "backfill_part_blobs_query_plan_avoids_full_mime_parts_scan"
+    },
+    {
       "id": "rust:graphein-mail-core::thunderbird::plans_mbox_and_maildir_and_skips_non_mail",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::thunderbird",
@@ -11934,6 +11970,12 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::watcher",
       "name": "schedule_jitter_stays_within_bounds"
+    },
+    {
+      "id": "rust:graphein-mail-core::writer::writer_telemetry_ranks_slowest_kinds_and_stays_content_free",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::writer",
+      "name": "writer_telemetry_ranks_slowest_kinds_and_stays_content_free"
     },
     {
       "id": "rust:graphein-mail-ffi::lib::broker_replies_unblock_waiting_threads_and_cancel_all_unblocks_shutdown",
@@ -12744,6 +12786,12 @@
       "layer": "rust-unit",
       "suite": "mail-signals::tests",
       "name": "cues_language_rules_phones_and_password"
+    },
+    {
+      "id": "rust:mail-signals::tests::embedded_cues_all_languages_compile_and_detect",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "embedded_cues_all_languages_compile_and_detect"
     },
     {
       "id": "rust:mail-signals::tests::html_text_hidden_styles_preheader_and_links",
