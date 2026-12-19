@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2144,
-  "catalog_sha256": "699a911d307780bd66284d9fd12f0b878954ed1277a09271e3e4d1436a0d243e",
+  "total_tests": 2148,
+  "catalog_sha256": "af6fe4b0d24de8c8c3e9be098f6882d7e64c8b895d585a5226c2e8a801a3f7f9",
   "counts_by_layer": {
     "conformance": 219,
     "cpp-e2e": 50,
     "cpp-integration": 121,
-    "cpp-unit": 1267,
+    "cpp-unit": 1268,
     "fuzz": 53,
     "gui-xvfb": 54,
     "integration-e2e": 1,
-    "rust-unit": 379
+    "rust-unit": 382
   },
   "tests": [
     {
@@ -5796,6 +5796,12 @@
       "layer": "cpp-unit",
       "suite": "PhishScore",
       "name": "ManifestDedupKeysOnCanonicalUrlNotHost"
+    },
+    {
+      "id": "cpp:PhishScore.MinukiCommandLureCues",
+      "layer": "cpp-unit",
+      "suite": "PhishScore",
+      "name": "MinukiCommandLureCues"
     },
     {
       "id": "cpp:PhishScore.SoftSealRelaySpoofAndSpfOnlyProviderPassNeverSuppressWarnings",
@@ -12822,6 +12828,24 @@
       "layer": "rust-unit",
       "suite": "mail-signals::tests",
       "name": "links_domain_tokenizer"
+    },
+    {
+      "id": "rust:mail-signals::tests::minuki_detects_obfuscated_clickfix_and_keeps_benign_emails_quiet",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "minuki_detects_obfuscated_clickfix_and_keeps_benign_emails_quiet"
+    },
+    {
+      "id": "rust:mail-signals::tests::minuki_prefilter_has_full_recall_on_redteam_corpus",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "minuki_prefilter_has_full_recall_on_redteam_corpus"
+    },
+    {
+      "id": "rust:mail-signals::tests::minuki_resists_prefilter_evasion_and_max_hits_crowding",
+      "layer": "rust-unit",
+      "suite": "mail-signals::tests",
+      "name": "minuki_resists_prefilter_evasion_and_max_hits_crowding"
     },
     {
       "id": "rust:mail-signals::tests::norm_clean_host_words_and_clip",

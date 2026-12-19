@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2144`
-- **Catalog SHA-256 (`catalog_sha256`):** `699a911d307780bd66284d9fd12f0b878954ed1277a09271e3e4d1436a0d243e`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `10b734a6d0e47e5360081962953b1df52f47ef3d12592755d2faaf977431f133`
+- **Total tests:** `2148`
+- **Catalog SHA-256 (`catalog_sha256`):** `af6fe4b0d24de8c8c3e9be098f6882d7e64c8b895d585a5226c2e8a801a3f7f9`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `684086c6edcb78d835f6ec5122244425795c016257e131a458b9b44bcd2a1713`
 
 ## Breakdown by layer
 
@@ -15,11 +15,11 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 219 |
 | `cpp-e2e` | 50 |
 | `cpp-integration` | 121 |
-| `cpp-unit` | 1267 |
+| `cpp-unit` | 1268 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 54 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 379 |
+| `rust-unit` | 382 |
 
 ## Suites
 
@@ -226,7 +226,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `PhishMemory` | 1 |
 | `cpp-unit` | `PhishPsl` | 1 |
 | `cpp-unit` | `PhishQr` | 1 |
-| `cpp-unit` | `PhishScore` | 6 |
+| `cpp-unit` | `PhishScore` | 7 |
 | `cpp-unit` | `PhishWire` | 1 |
 | `cpp-unit` | `Pkce` | 2 |
 | `cpp-unit` | `PlatformSanitize` | 2 |
@@ -478,4 +478,4 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `mail-proto::tls_http` | 6 |
 | `rust-unit` | `mail-proto::vcard` | 2 |
 | `rust-unit` | `mail-signals::phish_corpus` | 2 |
-| `rust-unit` | `mail-signals::tests` | 15 |
+| `rust-unit` | `mail-signals::tests` | 18 |
