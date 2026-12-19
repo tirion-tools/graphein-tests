@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2141`
-- **Catalog SHA-256 (`catalog_sha256`):** `1c0a64242bedd7dd6b97b7f70a770df0daa724010e502eef649d63e74e2d2b8a`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `cd394f3a1628caf5d3fd7fca196895d068bedb350e58bd4d2543dd240b947b7a`
+- **Total tests:** `2144`
+- **Catalog SHA-256 (`catalog_sha256`):** `699a911d307780bd66284d9fd12f0b878954ed1277a09271e3e4d1436a0d243e`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `10b734a6d0e47e5360081962953b1df52f47ef3d12592755d2faaf977431f133`
 
 ## Breakdown by layer
 
@@ -15,11 +15,11 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 219 |
 | `cpp-e2e` | 50 |
 | `cpp-integration` | 121 |
-| `cpp-unit` | 1266 |
+| `cpp-unit` | 1267 |
 | `fuzz` | 53 |
 | `gui-xvfb` | 54 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 377 |
+| `rust-unit` | 379 |
 
 ## Suites
 
@@ -221,7 +221,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `PhishCatalogue` | 1 |
 | `cpp-unit` | `PhishFalsePositives` | 1 |
 | `cpp-unit` | `PhishFixtures` | 2 |
-| `cpp-unit` | `PhishHistoryTest` | 1 |
+| `cpp-unit` | `PhishHistoryTest` | 2 |
 | `cpp-unit` | `PhishManifest` | 1 |
 | `cpp-unit` | `PhishMemory` | 1 |
 | `cpp-unit` | `PhishPsl` | 1 |
@@ -392,7 +392,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-indexer::confined` | 1 |
 | `rust-unit` | `graphein-indexer::reclaim` | 3 |
 | `rust-unit` | `graphein-mail-core::account_session` | 5 |
-| `rust-unit` | `graphein-mail-core::account_tests` | 2 |
+| `rust-unit` | `graphein-mail-core::account_tests` | 3 |
 | `rust-unit` | `graphein-mail-core::blob_store` | 1 |
 | `rust-unit` | `graphein-mail-core::calendar_store` | 2 |
 | `rust-unit` | `graphein-mail-core::command_log` | 1 |
@@ -413,6 +413,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::operations` | 2 |
 | `rust-unit` | `graphein-mail-core::parse_guard` | 2 |
 | `rust-unit` | `graphein-mail-core::phish_counts` | 2 |
+| `rust-unit` | `graphein-mail-core::phish_marks` | 1 |
 | `rust-unit` | `graphein-mail-core::policy` | 4 |
 | `rust-unit` | `graphein-mail-core::profile_backup` | 3 |
 | `rust-unit` | `graphein-mail-core::protection_evaluator` | 1 |

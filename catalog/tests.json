@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2141,
-  "catalog_sha256": "1c0a64242bedd7dd6b97b7f70a770df0daa724010e502eef649d63e74e2d2b8a",
+  "total_tests": 2144,
+  "catalog_sha256": "699a911d307780bd66284d9fd12f0b878954ed1277a09271e3e4d1436a0d243e",
   "counts_by_layer": {
     "conformance": 219,
     "cpp-e2e": 50,
     "cpp-integration": 121,
-    "cpp-unit": 1266,
+    "cpp-unit": 1267,
     "fuzz": 53,
     "gui-xvfb": 54,
     "integration-e2e": 1,
-    "rust-unit": 377
+    "rust-unit": 379
   },
   "tests": [
     {
@@ -5750,6 +5750,12 @@
       "name": "FailureAfterPassingHistorySaysSo"
     },
     {
+      "id": "cpp:PhishHistoryTest.SentAndDraftCopiesSkipInboundAuthWhileInboxSelfSpoofStillWarns",
+      "layer": "cpp-unit",
+      "suite": "PhishHistoryTest",
+      "name": "SentAndDraftCopiesSkipInboundAuthWhileInboxSelfSpoofStillWarns"
+    },
+    {
       "id": "cpp:PhishManifest.LinkTextMismatchFromTheSanitizerManifest",
       "layer": "cpp-unit",
       "suite": "PhishManifest",
@@ -11450,6 +11456,12 @@
       "name": "scrubs_raw_base64_sasl_and_truncated_jwt_echoes"
     },
     {
+      "id": "rust:graphein-mail-core::account_tests::slow_smtp_greeting_survives_greetpause_beyond_connect_deadline",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::account_tests",
+      "name": "slow_smtp_greeting_survives_greetpause_beyond_connect_deadline"
+    },
+    {
       "id": "rust:graphein-mail-core::blob_store::reconcile_bucketed_finds_orphans_and_missing_across_buckets",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::blob_store",
@@ -11700,6 +11712,12 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::phish_counts",
       "name": "month_and_retention_window"
+    },
+    {
+      "id": "rust:graphein-mail-core::phish_marks::clears_stale_sent_p1_marks_without_touching_inbox_or_non_p1",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::phish_marks",
+      "name": "clears_stale_sent_p1_marks_without_touching_inbox_or_non_p1"
     },
     {
       "id": "rust:graphein-mail-core::policy::classifies_forward_delete_skip_and_disabled",
