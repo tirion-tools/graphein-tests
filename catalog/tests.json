@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2148,
-  "catalog_sha256": "af6fe4b0d24de8c8c3e9be098f6882d7e64c8b895d585a5226c2e8a801a3f7f9",
+  "total_tests": 2151,
+  "catalog_sha256": "5889fccd82520d86391b504d6b46112ab7ed4896f2a26b07fb35006ef2ee60dc",
   "counts_by_layer": {
     "conformance": 219,
     "cpp-e2e": 50,
     "cpp-integration": 121,
-    "cpp-unit": 1268,
+    "cpp-unit": 1271,
     "fuzz": 53,
     "gui-xvfb": 54,
     "integration-e2e": 1,
@@ -9212,6 +9212,18 @@
       "name": "PointerHoverStaysOpenOverTooltipAndHidesWhenLeft"
     },
     {
+      "id": "cpp:TouchPhysics.DoubleTapDetectorRecognizesQuickNearbyTapsAndRejectsSlowOrFarTaps",
+      "layer": "cpp-unit",
+      "suite": "TouchPhysics",
+      "name": "DoubleTapDetectorRecognizesQuickNearbyTapsAndRejectsSlowOrFarTaps"
+    },
+    {
+      "id": "cpp:TouchPhysics.EffectiveBottomInsetTakesMaxOfSafeAreaAndKeyboard",
+      "layer": "cpp-unit",
+      "suite": "TouchPhysics",
+      "name": "EffectiveBottomInsetTakesMaxOfSafeAreaAndKeyboard"
+    },
+    {
       "id": "cpp:TouchPhysics.GestureRouterDisambiguatesTapScrollSwipeAndEdgeBack",
       "layer": "cpp-unit",
       "suite": "TouchPhysics",
@@ -9222,6 +9234,12 @@
       "layer": "cpp-unit",
       "suite": "TouchPhysics",
       "name": "KineticScrollFlingDeceleratesCleanlyToIdle"
+    },
+    {
+      "id": "cpp:TouchPhysics.PinchZoomEmitsZoomStepsOnSpreadAndPinch",
+      "layer": "cpp-unit",
+      "suite": "TouchPhysics",
+      "name": "PinchZoomEmitsZoomStepsOnSpreadAndPinch"
     },
     {
       "id": "cpp:TouchPhysics.RubberBandOverscrollDampensAndSpringsBackToBounds",
