@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2151,
-  "catalog_sha256": "5889fccd82520d86391b504d6b46112ab7ed4896f2a26b07fb35006ef2ee60dc",
+  "total_tests": 2208,
+  "catalog_sha256": "b68bd32b57cb39352ba3a6b7c0ba90713a406d46d54cd63a85dff8e8a6875d77",
   "counts_by_layer": {
     "conformance": 219,
     "cpp-e2e": 50,
     "cpp-integration": 121,
-    "cpp-unit": 1271,
-    "fuzz": 53,
+    "cpp-unit": 1283,
+    "fuzz": 52,
     "gui-xvfb": 54,
     "integration-e2e": 1,
-    "rust-unit": 382
+    "rust-unit": 428
   },
   "tests": [
     {
@@ -1898,10 +1898,34 @@
       "name": "TruncatesAtTheCapOnACharacterBoundary"
     },
     {
+      "id": "cpp:BorderlessHitTest.CombinedDisplayZoomTextScaleAndDensityMetricsStayAligned",
+      "layer": "cpp-unit",
+      "suite": "BorderlessHitTest",
+      "name": "CombinedDisplayZoomTextScaleAndDensityMetricsStayAligned"
+    },
+    {
+      "id": "cpp:BorderlessHitTest.HandlesMixedDpiMultiMonitorAndLiveOverrides",
+      "layer": "cpp-unit",
+      "suite": "BorderlessHitTest",
+      "name": "HandlesMixedDpiMultiMonitorAndLiveOverrides"
+    },
+    {
+      "id": "cpp:BorderlessHitTest.ScalesWindowsHiDpiCoordinatesForHeaderDragAndControls",
+      "layer": "cpp-unit",
+      "suite": "BorderlessHitTest",
+      "name": "ScalesWindowsHiDpiCoordinatesForHeaderDragAndControls"
+    },
+    {
       "id": "cpp:BorderlessMaximize.ClampsToPrimaryMonitorWorkAreaAboveTaskbar",
       "layer": "cpp-unit",
       "suite": "BorderlessMaximize",
       "name": "ClampsToPrimaryMonitorWorkAreaAboveTaskbar"
+    },
+    {
+      "id": "cpp:BorderlessMaximize.DetectsWin11CaptionTopGapAfterMinimizeRestore",
+      "layer": "cpp-unit",
+      "suite": "BorderlessMaximize",
+      "name": "DetectsWin11CaptionTopGapAfterMinimizeRestore"
     },
     {
       "id": "cpp:BorderlessMaximize.HonorsTopAndLeftTaskbars",
@@ -1962,6 +1986,12 @@
       "layer": "cpp-unit",
       "suite": "Calendar",
       "name": "QueriesAndControllerAlarmPolling"
+    },
+    {
+      "id": "cpp:CalendarTest.GoogleMeetAttendeeParsingSubjectCleaningAndOpResult",
+      "layer": "cpp-unit",
+      "suite": "CalendarTest",
+      "name": "GoogleMeetAttendeeParsingSubjectCleaningAndOpResult"
     },
     {
       "id": "cpp:CertDecisionController.AssistiveActivationNeedsMoreOptionsButNoGuard",
@@ -2328,6 +2358,12 @@
       "layer": "cpp-integration",
       "suite": "ComposerLayout",
       "name": "WarningDialogKeyboardActivationRespectsSafetyGuard"
+    },
+    {
+      "id": "cpp:ComposerMimeMdn.EmitsDispositionNotificationToOnlyWhenEnabled",
+      "layer": "cpp-unit",
+      "suite": "ComposerMimeMdn",
+      "name": "EmitsDispositionNotificationToOnlyWhenEnabled"
     },
     {
       "id": "cpp:ConformanceCorpus.PhishingCasesJson",
@@ -4034,10 +4070,10 @@
       "name": "CorruptedDiskCacheIsIgnoredAndRefetched"
     },
     {
-      "id": "cpp:Gravatar.MailViewGateRespectsOptInOfflineAndMitigations",
+      "id": "cpp:Gravatar.MailViewGateRespectsOptInAndOffline",
       "layer": "cpp-unit",
       "suite": "Gravatar",
-      "name": "MailViewGateRespectsOptInOfflineAndMitigations"
+      "name": "MailViewGateRespectsOptInAndOffline"
     },
     {
       "id": "cpp:Gravatar.NotFoundWritesNegativeCacheFor24Hours",
@@ -4466,6 +4502,12 @@
       "name": "FocusedAndOtherTabs"
     },
     {
+      "id": "cpp:Keymap.FormatShortcutKeysMacOs",
+      "layer": "cpp-unit",
+      "suite": "Keymap",
+      "name": "FormatShortcutKeysMacOs"
+    },
+    {
       "id": "cpp:Keymap.KeyboardShortcutsSheetKeys",
       "layer": "cpp-unit",
       "suite": "Keymap",
@@ -4626,6 +4668,24 @@
       "layer": "cpp-unit",
       "suite": "LayoutPreset",
       "name": "ClassicWritesItsOptionsAndAChangeShowsModified"
+    },
+    {
+      "id": "cpp:LayoutRepro.ScrubsAllSensitiveTokensPreservesLayoutAndCssParity",
+      "layer": "cpp-unit",
+      "suite": "LayoutRepro",
+      "name": "ScrubsAllSensitiveTokensPreservesLayoutAndCssParity"
+    },
+    {
+      "id": "cpp:LayoutRepro.TruncatesLargeDocumentsCleanlyWithinCap",
+      "layer": "cpp-unit",
+      "suite": "LayoutRepro",
+      "name": "TruncatesLargeDocumentsCleanlyWithinCap"
+    },
+    {
+      "id": "cpp:LayoutRepro.VerifierRejectsResidualPiiAndOversizedOutput",
+      "layer": "cpp-unit",
+      "suite": "LayoutRepro",
+      "name": "VerifierRejectsResidualPiiAndOversizedOutput"
     },
     {
       "id": "cpp:LinkDialog.AgreesWithTheScorer",
@@ -4842,6 +4902,12 @@
       "layer": "cpp-unit",
       "suite": "LiteDocument",
       "name": "PerfDeepNestedFlexboxAndLongParagraphDoNotBlowUp"
+    },
+    {
+      "id": "cpp:LiteDocument.RenderTelemetryReportsLayoutAndFontsWithoutPii",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "RenderTelemetryReportsLayoutAndFontsWithoutPii"
     },
     {
       "id": "cpp:LiteDocument.RendersMultiPagePdfWithPrintImages",
@@ -5276,6 +5342,30 @@
       "name": "ImportKillRestartExportIsExactlyOnceAndByteIdentical"
     },
     {
+      "id": "cpp:MailMergeTest.EnrichesMissingNameFromContactsFallback",
+      "layer": "cpp-unit",
+      "suite": "MailMergeTest",
+      "name": "EnrichesMissingNameFromContactsFallback"
+    },
+    {
+      "id": "cpp:MailMergeTest.HtmlEscapesValuesAndPreventsSmtpHeaderInjection",
+      "layer": "cpp-unit",
+      "suite": "MailMergeTest",
+      "name": "HtmlEscapesValuesAndPreventsSmtpHeaderInjection"
+    },
+    {
+      "id": "cpp:MailMergeTest.SinglePassPreventsDoubleExpansionAndSupportsFallbacks",
+      "layer": "cpp-unit",
+      "suite": "MailMergeTest",
+      "name": "SinglePassPreventsDoubleExpansionAndSupportsFallbacks"
+    },
+    {
+      "id": "cpp:MailViewStorageAndRelay.CompactionStoragePolicyAndServerScheduledSend",
+      "layer": "cpp-unit",
+      "suite": "MailViewStorageAndRelay",
+      "name": "CompactionStoragePolicyAndServerScheduledSend"
+    },
+    {
       "id": "cpp:Mailto.ControlsAndLimits",
       "layer": "cpp-unit",
       "suite": "Mailto",
@@ -5490,54 +5580,6 @@
       "layer": "cpp-integration",
       "suite": "Mime",
       "name": "RoundTripsPlainText"
-    },
-    {
-      "id": "cpp:MitigatedReader.M2SuppliesNoCidPart",
-      "layer": "cpp-unit",
-      "suite": "MitigatedReader",
-      "name": "M2SuppliesNoCidPart"
-    },
-    {
-      "id": "cpp:MitigatedReader.M3A11yVariantIsTextOnlyWithAnAt",
-      "layer": "cpp-unit",
-      "suite": "MitigatedReader",
-      "name": "M3A11yVariantIsTextOnlyWithAnAt"
-    },
-    {
-      "id": "cpp:MitigatedReader.M3ShowsTheSanitizersTextForHtmlOnlyMail",
-      "layer": "cpp-unit",
-      "suite": "MitigatedReader",
-      "name": "M3ShowsTheSanitizersTextForHtmlOnlyMail"
-    },
-    {
-      "id": "cpp:MitigatedReader.MalformedFileIsPlainTextToo",
-      "layer": "cpp-unit",
-      "suite": "MitigatedReader",
-      "name": "MalformedFileIsPlainTextToo"
-    },
-    {
-      "id": "cpp:MitigatedReader.MessageColoursFollowTheThemeAndTheirToggles",
-      "layer": "cpp-unit",
-      "suite": "MitigatedReader",
-      "name": "MessageColoursFollowTheThemeAndTheirToggles"
-    },
-    {
-      "id": "cpp:MitigatedReader.NoMitigationRendersTheHtmlWithItsCid",
-      "layer": "cpp-unit",
-      "suite": "MitigatedReader",
-      "name": "NoMitigationRendersTheHtmlWithItsCid"
-    },
-    {
-      "id": "cpp:MitigatedReader.PreferencesAreNeverChanged",
-      "layer": "cpp-unit",
-      "suite": "MitigatedReader",
-      "name": "PreferencesAreNeverChanged"
-    },
-    {
-      "id": "cpp:MitigationText.NamesWhatWhySinceAndTheEnd",
-      "layer": "cpp-unit",
-      "suite": "MitigationText",
-      "name": "NamesWhatWhySinceAndTheEnd"
     },
     {
       "id": "cpp:Months.LocalMonthUsesTheLocalZone",
@@ -5820,6 +5862,12 @@
       "layer": "cpp-unit",
       "suite": "PhishScore",
       "name": "UnauthenticatedListHeadersAndViaNeverDowngradeDanger"
+    },
+    {
+      "id": "cpp:PhishScore.VerifiedSameOrgPlatformRelayWithMatchingReplyToIsNotImpersonation",
+      "layer": "cpp-unit",
+      "suite": "PhishScore",
+      "name": "VerifiedSameOrgPlatformRelayWithMatchingReplyToIsNotImpersonation"
     },
     {
       "id": "cpp:PhishWire.OffsetFindingsAndEvents",
@@ -6494,6 +6542,12 @@
       "name": "SearchResultsSelectionAndDelete"
     },
     {
+      "id": "cpp:Profile.SearchSelectAllDeleteClearsOpenReaderMessage",
+      "layer": "cpp-unit",
+      "suite": "Profile",
+      "name": "SearchSelectAllDeleteClearsOpenReaderMessage"
+    },
+    {
       "id": "cpp:Profile.SelectAllAsyncAndSettingsCachesOffloadFromUiThread",
       "layer": "cpp-unit",
       "suite": "Profile",
@@ -6564,6 +6618,12 @@
       "layer": "cpp-unit",
       "suite": "Profile",
       "name": "UnifiedInboxesPagingAndCounts"
+    },
+    {
+      "id": "cpp:Profile.UnreadFolderDownArrowAdvancesAcrossPagesDuringAsyncChangeSet",
+      "layer": "cpp-unit",
+      "suite": "Profile",
+      "name": "UnreadFolderDownArrowAdvancesAcrossPagesDuringAsyncChangeSet"
     },
     {
       "id": "cpp:Profile.UnreadViewKeepsReadMessagesInSessionWithoutConveyorBelt",
@@ -6696,6 +6756,12 @@
       "layer": "cpp-unit",
       "suite": "ProtectedReader",
       "name": "DocscanDangerLabelsTheAttachment"
+    },
+    {
+      "id": "cpp:ProtectedReader.DocscanDoesNotBlockQueryWorkerReads",
+      "layer": "cpp-unit",
+      "suite": "ProtectedReader",
+      "name": "DocscanDoesNotBlockQueryWorkerReads"
     },
     {
       "id": "cpp:ProtectedReader.DocscanLinksListTheirChecksAndOpenThroughTheLinkDialog",
@@ -7946,48 +8012,6 @@
       "name": "UnansweredPromptTimesOutAndIsDismissed"
     },
     {
-      "id": "cpp:SecurityMitigations.Bounds",
-      "layer": "cpp-unit",
-      "suite": "SecurityMitigations",
-      "name": "Bounds"
-    },
-    {
-      "id": "cpp:SecurityMitigations.EachIdTurnsOnItsSwitchOnly",
-      "layer": "cpp-unit",
-      "suite": "SecurityMitigations",
-      "name": "EachIdTurnsOnItsSwitchOnly"
-    },
-    {
-      "id": "cpp:SecurityMitigations.FieldsAreKept",
-      "layer": "cpp-unit",
-      "suite": "SecurityMitigations",
-      "name": "FieldsAreKept"
-    },
-    {
-      "id": "cpp:SecurityMitigations.MalformedFailsClosed",
-      "layer": "cpp-unit",
-      "suite": "SecurityMitigations",
-      "name": "MalformedFailsClosed"
-    },
-    {
-      "id": "cpp:SecurityMitigations.OverridesAreKeyedToTheFileVersion",
-      "layer": "cpp-unit",
-      "suite": "SecurityMitigations",
-      "name": "OverridesAreKeyedToTheFileVersion"
-    },
-    {
-      "id": "cpp:SecurityMitigations.OverridesLiveInUiTomlOnly",
-      "layer": "cpp-unit",
-      "suite": "SecurityMitigations",
-      "name": "OverridesLiveInUiTomlOnly"
-    },
-    {
-      "id": "cpp:SecurityMitigations.ShippedDefaultListsNone",
-      "layer": "cpp-unit",
-      "suite": "SecurityMitigations",
-      "name": "ShippedDefaultListsNone"
-    },
-    {
       "id": "cpp:SendChecks.AttachRefusalTexts",
       "layer": "cpp-integration",
       "suite": "SendChecks",
@@ -8430,6 +8454,12 @@
       "layer": "cpp-unit",
       "suite": "SidebarPerson",
       "name": "SkipsCollapsedSectionsAndClosesCleanly"
+    },
+    {
+      "id": "cpp:SignInController.BeginWithClientForwardsCustomAndBuiltinOverrides",
+      "layer": "cpp-unit",
+      "suite": "SignInController",
+      "name": "BeginWithClientForwardsCustomAndBuiltinOverrides"
     },
     {
       "id": "cpp:SignInController.KeyringCallsAnswerLaterWithAWaitState",
@@ -9476,10 +9506,22 @@
       "name": "RandomizedStateMachineNeverHasTwoFocusedEdits"
     },
     {
+      "id": "cpp:UiMenuFont.ResolvesSystemUiFontAndMenuUnicodeGlyphsWithoutQuestionMarkFallback",
+      "layer": "cpp-unit",
+      "suite": "UiMenuFont",
+      "name": "ResolvesSystemUiFontAndMenuUnicodeGlyphsWithoutQuestionMarkFallback"
+    },
+    {
       "id": "cpp:UiTrace.DisabledIsNoOpAndEnabledRecordsContentFreeStats",
       "layer": "cpp-unit",
       "suite": "UiTrace",
       "name": "DisabledIsNoOpAndEnabledRecordsContentFreeStats"
+    },
+    {
+      "id": "cpp:UiTrace.RenderTelemetryIncludedEvenWhenProfilingDisabled",
+      "layer": "cpp-unit",
+      "suite": "UiTrace",
+      "name": "RenderTelemetryIncludedEvenWhenProfilingDisabled"
     },
     {
       "id": "cpp:UiTrace.RingBufferCapsAndRotatesLogFile",
@@ -9878,6 +9920,12 @@
       "name": "MissingHelperBinaryFailsLoudly"
     },
     {
+      "id": "cpp:WinSandbox.PrepareProfileDirPreservesActiveRoleLpacAceAndPrunesStaleSid",
+      "layer": "cpp-unit",
+      "suite": "WinSandbox",
+      "name": "PrepareProfileDirPreservesActiveRoleLpacAceAndPrunesStaleSid"
+    },
+    {
       "id": "cpp:WinServices.AttachmentsCarryInternetMotwAndHardenNames",
       "layer": "cpp-unit",
       "suite": "WinServices",
@@ -9978,6 +10026,30 @@
       "layer": "cpp-unit",
       "suite": "WinTransport",
       "name": "WinPollWakesOnPipeAndWakeEvent"
+    },
+    {
+      "id": "cpp:WindowHitTest.PopupOpenDisablesTitlebarDragAndTopResizeHitTest",
+      "layer": "cpp-unit",
+      "suite": "WindowHitTest",
+      "name": "PopupOpenDisablesTitlebarDragAndTopResizeHitTest"
+    },
+    {
+      "id": "cpp:WindowPlacement.FallsBackToPrimaryWhenSavedMonitorDisconnectedAndClampsOversizedRect",
+      "layer": "cpp-unit",
+      "suite": "WindowPlacement",
+      "name": "FallsBackToPrimaryWhenSavedMonitorDisconnectedAndClampsOversizedRect"
+    },
+    {
+      "id": "cpp:WindowPlacement.LiveTrackerIgnoresMinimizedAndFollowsMaximizedMonitorMoves",
+      "layer": "cpp-unit",
+      "suite": "WindowPlacement",
+      "name": "LiveTrackerIgnoresMinimizedAndFollowsMaximizedMonitorMoves"
+    },
+    {
+      "id": "cpp:WindowPlacement.RestoresWindowOnSecondaryPositiveAndNegativeMonitors",
+      "layer": "cpp-unit",
+      "suite": "WindowPlacement",
+      "name": "RestoresWindowOnSecondaryPositiveAndNegativeMonitors"
     },
     {
       "id": "fuzz:c/fuzz_pdf_preview_request",
@@ -10146,12 +10218,6 @@
       "layer": "fuzz",
       "suite": "fuzz-cc",
       "name": "fuzz_search_query"
-    },
-    {
-      "id": "fuzz:cc/fuzz_security_mitigations",
-      "layer": "fuzz",
-      "suite": "fuzz-cc",
-      "name": "fuzz_security_mitigations"
     },
     {
       "id": "fuzz:cc/fuzz_sieve_gen",
@@ -10418,6 +10484,12 @@
       "name": "header_copy_check"
     },
     {
+      "id": "gui:desktop-gui/hidpi_header_check",
+      "layer": "gui-xvfb",
+      "suite": "desktop-gui",
+      "name": "hidpi_header_check"
+    },
+    {
       "id": "gui:desktop-gui/install_update_check",
       "layer": "gui-xvfb",
       "suite": "desktop-gui",
@@ -10470,12 +10542,6 @@
       "layer": "gui-xvfb",
       "suite": "desktop-gui",
       "name": "menu_focus_check"
-    },
-    {
-      "id": "gui:desktop-gui/mitigations_check",
-      "layer": "gui-xvfb",
-      "suite": "desktop-gui",
-      "name": "mitigations_check"
     },
     {
       "id": "gui:desktop-gui/mobile_touch_check",
@@ -10706,6 +10772,30 @@
       "name": "kernel_floor_matches_architecture"
     },
     {
+      "id": "rust:graphein-confine::macos::escape_sbpl_path_rejects_relative_and_control_chars",
+      "layer": "rust-unit",
+      "suite": "graphein-confine::macos",
+      "name": "escape_sbpl_path_rejects_relative_and_control_chars"
+    },
+    {
+      "id": "rust:graphein-confine::macos::indexer_query_is_strictly_read_only_and_offline",
+      "layer": "rust-unit",
+      "suite": "graphein-confine::macos",
+      "name": "indexer_query_is_strictly_read_only_and_offline"
+    },
+    {
+      "id": "rust:graphein-confine::macos::pure_content_denies_network_and_writes",
+      "layer": "rust-unit",
+      "suite": "graphein-confine::macos",
+      "name": "pure_content_denies_network_and_writes"
+    },
+    {
+      "id": "rust:graphein-confine::macos::renderer_lite_reads_only_system_fonts_and_no_network",
+      "layer": "rust-unit",
+      "suite": "graphein-confine::macos",
+      "name": "renderer_lite_reads_only_system_fonts_and_no_network"
+    },
+    {
       "id": "rust:graphein-confine::previewer::allowlist_is_the_architecture_12",
       "layer": "rust-unit",
       "suite": "graphein-confine::previewer",
@@ -10770,6 +10860,12 @@
       "layer": "rust-unit",
       "suite": "graphein-crypto::gnupg",
       "name": "gnupg_reads_the_helper_and_the_helper_reads_gnupg"
+    },
+    {
+      "id": "rust:graphein-crypto::lib::drop_keygen_encrypt_decrypt_roundtrip",
+      "layer": "rust-unit",
+      "suite": "graphein-crypto::lib",
+      "name": "drop_keygen_encrypt_decrypt_roundtrip"
     },
     {
       "id": "rust:graphein-crypto::lib::library_values_are_the_wire_values",
@@ -11438,34 +11534,10 @@
       "name": "switch_removes_the_old_directory_once_the_reader_left_it"
     },
     {
-      "id": "rust:graphein-mail-core::account_session::can_skip_folder_from_status_enforces_all_safety_invariants",
+      "id": "rust:graphein-mail-core::account_removal::account_removal_auto_compacts_when_freelist_exceeds_1_mib",
       "layer": "rust-unit",
-      "suite": "graphein-mail-core::account_session",
-      "name": "can_skip_folder_from_status_enforces_all_safety_invariants"
-    },
-    {
-      "id": "rust:graphein-mail-core::account_session::extend_pending_folder_empty_advances_through_bound_for_later_empty",
-      "layer": "rust-unit",
-      "suite": "graphein-mail-core::account_session",
-      "name": "extend_pending_folder_empty_advances_through_bound_for_later_empty"
-    },
-    {
-      "id": "rust:graphein-mail-core::account_session::format_uid_set_chunks_bounds_count_and_line_length",
-      "layer": "rust-unit",
-      "suite": "graphein-mail-core::account_session",
-      "name": "format_uid_set_chunks_bounds_count_and_line_length"
-    },
-    {
-      "id": "rust:graphein-mail-core::account_session::gated_txt_transport_closes_on_broker_closed",
-      "layer": "rust-unit",
-      "suite": "graphein-mail-core::account_session",
-      "name": "gated_txt_transport_closes_on_broker_closed"
-    },
-    {
-      "id": "rust:graphein-mail-core::account_session::parse_copyuid_map_handles_ranges_lists_and_rejects_oversized",
-      "layer": "rust-unit",
-      "suite": "graphein-mail-core::account_session",
-      "name": "parse_copyuid_map_handles_ranges_lists_and_rejects_oversized"
+      "suite": "graphein-mail-core::account_removal",
+      "name": "account_removal_auto_compacts_when_freelist_exceeds_1_mib"
     },
     {
       "id": "rust:graphein-mail-core::account_tests::five_stage_plaintext_run_emits_progress_and_infers_roles",
@@ -11492,6 +11564,24 @@
       "name": "reconcile_bucketed_finds_orphans_and_missing_across_buckets"
     },
     {
+      "id": "rust:graphein-mail-core::cache_evict::effective_sync_window_days_combines_account_and_policy",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::cache_evict",
+      "name": "effective_sync_window_days_combines_account_and_policy"
+    },
+    {
+      "id": "rust:graphein-mail-core::cache_evict::lru_eviction_evicts_oldest_and_protects_starred_draft_and_outbox_blobs",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::cache_evict",
+      "name": "lru_eviction_evicts_oldest_and_protects_starred_draft_and_outbox_blobs"
+    },
+    {
+      "id": "rust:graphein-mail-core::caldav_writeback::save_update_and_delete_writeback_with_etag_and_retry",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::caldav_writeback",
+      "name": "save_update_and_delete_writeback_with_etag_and_retry"
+    },
+    {
       "id": "rust:graphein-mail-core::calendar_store::attendees_serialize_with_exact_keys",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::calendar_store",
@@ -11508,6 +11598,12 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::command_log",
       "name": "find_and_record_round_trip"
+    },
+    {
+      "id": "rust:graphein-mail-core::compact::compact_database_reclaims_space_verifies_integrity_and_preserves_rows",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::compact",
+      "name": "compact_database_reclaims_space_verifies_integrity_and_preserves_rows"
     },
     {
       "id": "rust:graphein-mail-core::conversations::backfill_after_advances_cursor_in_bounded_batches_and_threads_all",
@@ -11568,6 +11664,24 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::focus",
       "name": "esp_bulk_checks_pass_and_alignment"
+    },
+    {
+      "id": "rust:graphein-mail-core::google_meet::builds_sanitized_google_calendar_json_with_dedup_and_cap",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::google_meet",
+      "name": "builds_sanitized_google_calendar_json_with_dedup_and_cap"
+    },
+    {
+      "id": "rust:graphein-mail-core::google_meet::parses_hangout_link_and_entry_points_and_rejects_bad_uri",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::google_meet",
+      "name": "parses_hangout_link_and_entry_points_and_rejects_bad_uri"
+    },
+    {
+      "id": "rust:graphein-mail-core::google_meet::validates_strict_meet_urls_and_rejects_phishing",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::google_meet",
+      "name": "validates_strict_meet_urls_and_rejects_phishing"
     },
     {
       "id": "rust:graphein-mail-core::imap_batch_optimizations::batched_delete_server_drafts_collapses_into_one_store_and_expunge",
@@ -11696,6 +11810,24 @@
       "name": "mozilla_status_parses_hex_header"
     },
     {
+      "id": "rust:graphein-mail-core::merge_csv::parses_rfc4180_bom_quotes_dedup_and_cap",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::merge_csv",
+      "name": "parses_rfc4180_bom_quotes_dedup_and_cap"
+    },
+    {
+      "id": "rust:graphein-mail-core::merge_csv::rejects_oversized_nul_bad_utf8_cols_and_cell_limits",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::merge_csv",
+      "name": "rejects_oversized_nul_bad_utf8_cols_and_cell_limits"
+    },
+    {
+      "id": "rust:graphein-mail-core::merge_csv::supports_headerless_and_angle_bracket_addresses_and_strips_bidi",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::merge_csv",
+      "name": "supports_headerless_and_angle_bracket_addresses_and_strips_bidi"
+    },
+    {
       "id": "rust:graphein-mail-core::mod::uuid_v4_format_and_validation",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::mod",
@@ -11712,6 +11844,18 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::operations",
       "name": "keyword_sanitizes_non_atom_chars"
+    },
+    {
+      "id": "rust:graphein-mail-core::outbox_service::jmap_outbox_immediate_submission_uses_email_submission_set",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::outbox_service",
+      "name": "jmap_outbox_immediate_submission_uses_email_submission_set"
+    },
+    {
+      "id": "rust:graphein-mail-core::outbox_service::jmap_outbox_scheduled_submission_sends_rfc8621_send_at",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::outbox_service",
+      "name": "jmap_outbox_scheduled_submission_sends_rfc8621_send_at"
     },
     {
       "id": "rust:graphein-mail-core::parse_guard::disarm_all_clears_active_slots_and_blocks_new_begins",
@@ -11778,6 +11922,12 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::profile_backup",
       "name": "parse_x509_subject_dn_formats_valid_cert_and_rejects_garbage"
+    },
+    {
+      "id": "rust:graphein-mail-core::profile_backup::restore_validation_accepts_over_250k_blob_entries",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::profile_backup",
+      "name": "restore_validation_accepts_over_250k_blob_entries"
     },
     {
       "id": "rust:graphein-mail-core::profile_backup::zip_writer_and_reader_round_trip",
@@ -11868,6 +12018,12 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::segmenter",
       "name": "wrapped_and_localized_attribution"
+    },
+    {
+      "id": "rust:graphein-mail-core::server_caps::supports_server_scheduled_send_reflects_futurerelease_and_jmap",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::server_caps",
+      "name": "supports_server_scheduled_send_reflects_futurerelease_and_jmap"
     },
     {
       "id": "rust:graphein-mail-core::sqlite_batch_optimizations::build_docs_batch_matches_build_doc_identically_across_rich_messages",
@@ -11990,6 +12146,60 @@
       "name": "backfill_part_blobs_query_plan_avoids_full_mime_parts_scan"
     },
     {
+      "id": "rust:graphein-mail-core::tests::can_skip_folder_from_status_enforces_all_safety_invariants",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::tests",
+      "name": "can_skip_folder_from_status_enforces_all_safety_invariants"
+    },
+    {
+      "id": "rust:graphein-mail-core::tests::draft_appendlimit_and_imap_no_do_not_advance_synced_revision",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::tests",
+      "name": "draft_appendlimit_and_imap_no_do_not_advance_synced_revision"
+    },
+    {
+      "id": "rust:graphein-mail-core::tests::draft_clean_replace_expunges_unmodified_remote_version",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::tests",
+      "name": "draft_clean_replace_expunges_unmodified_remote_version"
+    },
+    {
+      "id": "rust:graphein-mail-core::tests::draft_conflict_preserves_remote_version_and_does_not_expunge",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::tests",
+      "name": "draft_conflict_preserves_remote_version_and_does_not_expunge"
+    },
+    {
+      "id": "rust:graphein-mail-core::tests::extend_pending_folder_empty_advances_through_bound_for_later_empty",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::tests",
+      "name": "extend_pending_folder_empty_advances_through_bound_for_later_empty"
+    },
+    {
+      "id": "rust:graphein-mail-core::tests::format_uid_set_chunks_bounds_count_and_line_length",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::tests",
+      "name": "format_uid_set_chunks_bounds_count_and_line_length"
+    },
+    {
+      "id": "rust:graphein-mail-core::tests::gated_txt_transport_closes_on_broker_closed",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::tests",
+      "name": "gated_txt_transport_closes_on_broker_closed"
+    },
+    {
+      "id": "rust:graphein-mail-core::tests::parse_copyuid_map_handles_ranges_lists_and_rejects_oversized",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::tests",
+      "name": "parse_copyuid_map_handles_ranges_lists_and_rejects_oversized"
+    },
+    {
+      "id": "rust:graphein-mail-core::tests::sync_window_days_builds_imap_search_since_criteria",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::tests",
+      "name": "sync_window_days_builds_imap_search_since_criteria"
+    },
+    {
       "id": "rust:graphein-mail-core::thunderbird::plans_mbox_and_maildir_and_skips_non_mail",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::thunderbird",
@@ -12024,6 +12234,18 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-ffi::lib",
       "name": "broker_replies_unblock_waiting_threads_and_cancel_all_unblocks_shutdown"
+    },
+    {
+      "id": "rust:graphein-mail-ffi::lib::docscan_and_crypto_ffi_detect_pdf_js_and_enforce_mode_separation",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-ffi::lib",
+      "name": "docscan_and_crypto_ffi_detect_pdf_js_and_enforce_mode_separation"
+    },
+    {
+      "id": "rust:graphein-mail-ffi::lib::drop_keygen_and_decrypt_ffi_roundtrip_and_file_streaming",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-ffi::lib",
+      "name": "drop_keygen_and_decrypt_ffi_roundtrip_and_file_streaming"
     },
     {
       "id": "rust:graphein-mail-ffi::lib::extract_text_and_preview_ffi_handle_valid_and_invalid_inputs",
@@ -12164,6 +12386,120 @@
       "name": "round_trip_with_sequence"
     },
     {
+      "id": "rust:graphein-relay::beacon::classifies_proxies_bots_and_direct_opens",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::beacon",
+      "name": "classifies_proxies_bots_and_direct_opens"
+    },
+    {
+      "id": "rust:graphein-relay::beacon::gif_header_and_trailer_are_valid",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::beacon",
+      "name": "gif_header_and_trailer_are_valid"
+    },
+    {
+      "id": "rust:graphein-relay::beacon::ip_hash_is_salted_and_fixed_length",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::beacon",
+      "name": "ip_hash_is_salted_and_fixed_length"
+    },
+    {
+      "id": "rust:graphein-relay::crypto::deterministic_webcrypto_ecdh_hkdf_vector",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::crypto",
+      "name": "deterministic_webcrypto_ecdh_hkdf_vector"
+    },
+    {
+      "id": "rust:graphein-relay::crypto::rejects_wrong_key_wrong_pin_tampering_and_truncation",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::crypto",
+      "name": "rejects_wrong_key_wrong_pin_tampering_and_truncation"
+    },
+    {
+      "id": "rust:graphein-relay::crypto::roundtrip_empty_small_exact_boundary_and_multichunk",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::crypto",
+      "name": "roundtrip_empty_small_exact_boundary_and_multichunk"
+    },
+    {
+      "id": "rust:graphein-relay::dyson_torture::dyson_atomic_burn_after_download_race_32_threads",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::dyson_torture",
+      "name": "dyson_atomic_burn_after_download_race_32_threads"
+    },
+    {
+      "id": "rust:graphein-relay::dyson_torture::dyson_beacon_o1_row_cap_and_ip_flood_memory_bound",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::dyson_torture",
+      "name": "dyson_beacon_o1_row_cap_and_ip_flood_memory_bound"
+    },
+    {
+      "id": "rust:graphein-relay::dyson_torture::dyson_disk_quota_and_max_files_race_16_threads",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::dyson_torture",
+      "name": "dyson_disk_quota_and_max_files_race_16_threads"
+    },
+    {
+      "id": "rust:graphein-relay::dyson_torture::dyson_gdrp1_header_validation_multi_tenant_and_csp_hardening",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::dyson_torture",
+      "name": "dyson_gdrp1_header_validation_multi_tenant_and_csp_hardening"
+    },
+    {
+      "id": "rust:graphein-relay::dyson_torture::dyson_http_request_smuggling_and_malformed_fuzz",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::dyson_torture",
+      "name": "dyson_http_request_smuggling_and_malformed_fuzz"
+    },
+    {
+      "id": "rust:graphein-relay::dyson_torture::dyson_slowloris_and_slow_post_defeated",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::dyson_torture",
+      "name": "dyson_slowloris_and_slow_post_defeated"
+    },
+    {
+      "id": "rust:graphein-relay::dyson_torture::dyson_spawned_binary_os_confinement_and_clean_sigterm",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::dyson_torture",
+      "name": "dyson_spawned_binary_os_confinement_and_clean_sigterm"
+    },
+    {
+      "id": "rust:graphein-relay::dyson_torture::dyson_xff_spoofing_cannot_bypass_rate_limit",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::dyson_torture",
+      "name": "dyson_xff_spoofing_cannot_bypass_rate_limit"
+    },
+    {
+      "id": "rust:graphein-relay::server::e2e_beacon_gif_and_proxy_classification",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::server",
+      "name": "e2e_beacon_gif_and_proxy_classification"
+    },
+    {
+      "id": "rust:graphein-relay::server::e2e_client_register_quotas_and_admin_report_isolation",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::server",
+      "name": "e2e_client_register_quotas_and_admin_report_isolation"
+    },
+    {
+      "id": "rust:graphein-relay::server::e2e_drop_multichunk_encrypt_upload_download_decrypt_burn",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::server",
+      "name": "e2e_drop_multichunk_encrypt_upload_download_decrypt_burn"
+    },
+    {
+      "id": "rust:graphein-relay::server::e2e_render_reports_security_and_two_stage_ttl",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::server",
+      "name": "e2e_render_reports_security_and_two_stage_ttl"
+    },
+    {
+      "id": "rust:graphein-relay::server::enforces_max_bytes_413_disk_quota_507_auth_401_and_expiry_sweeper",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::server",
+      "name": "enforces_max_bytes_413_disk_quota_507_auth_401_and_expiry_sweeper"
+    },
+    {
       "id": "rust:graphein-sanitizer::extract::extracts_docx_and_odt_and_rtf",
       "layer": "rust-unit",
       "suite": "graphein-sanitizer::extract",
@@ -12252,6 +12588,12 @@
       "layer": "rust-unit",
       "suite": "graphein-sanitizer::serve",
       "name": "text_request_round_trip"
+    },
+    {
+      "id": "rust:graphein-sqlite::lib::cancel_flag_interrupts_long_query_immediately",
+      "layer": "rust-unit",
+      "suite": "graphein-sqlite::lib",
+      "name": "cancel_flag_interrupts_long_query_immediately"
     },
     {
       "id": "rust:graphein-sqlite::lib::checkpoint_result_complete_requires_non_negative_full_backfill",
