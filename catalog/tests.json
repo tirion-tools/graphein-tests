@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "total_tests": 2216,
-  "catalog_sha256": "39357279175d4fc58dc5fc7be6e55c3f4f715b131d6aa8933d11877277e008e2",
+  "total_tests": 2218,
+  "catalog_sha256": "fb1a48b94502fef00d1b4323d3af265a8311fe94d24e864a163bd7720eb83cc9",
   "counts_by_layer": {
     "conformance": 219,
     "cpp-e2e": 50,
@@ -10,7 +10,7 @@
     "fuzz": 52,
     "gui-xvfb": 54,
     "integration-e2e": 1,
-    "rust-unit": 433
+    "rust-unit": 435
   },
   "tests": [
     {
@@ -11774,6 +11774,12 @@
       "name": "warm_revocation_cache_hit_completes_synchronously_without_spawning_worker"
     },
     {
+      "id": "rust:graphein-mail-core::imap_completeness_and_idle::header_page_with_large_headers_does_not_fail_oversized",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::imap_completeness_and_idle",
+      "name": "header_page_with_large_headers_does_not_fail_oversized"
+    },
+    {
       "id": "rust:graphein-mail-core::imap_completeness_and_idle::idle_wakes_promptly_for_open_body_and_backfill",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::imap_completeness_and_idle",
@@ -12234,6 +12240,12 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::tests",
       "name": "gated_txt_transport_closes_on_broker_closed"
+    },
+    {
+      "id": "rust:graphein-mail-core::tests::header_fetch_budget_scales_above_per_message_allowance_and_caps_at_default",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::tests",
+      "name": "header_fetch_budget_scales_above_per_message_allowance_and_caps_at_default"
     },
     {
       "id": "rust:graphein-mail-core::tests::parse_copyuid_map_handles_ranges_lists_and_rejects_oversized",

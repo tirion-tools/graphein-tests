@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2216`
-- **Catalog SHA-256 (`catalog_sha256`):** `39357279175d4fc58dc5fc7be6e55c3f4f715b131d6aa8933d11877277e008e2`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `c293350bd4f30b21136c2e309f4dc62e148fbfed20f4d39d3a333e9ed52e7047`
+- **Total tests:** `2218`
+- **Catalog SHA-256 (`catalog_sha256`):** `fb1a48b94502fef00d1b4323d3af265a8311fe94d24e864a163bd7720eb83cc9`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `3961991146c2c525ab16e742f14b47fe331922caccf5417c944bf48c2d3e8835`
 
 ## Breakdown by layer
 
@@ -19,7 +19,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `fuzz` | 52 |
 | `gui-xvfb` | 54 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 433 |
+| `rust-unit` | 435 |
 
 ## Suites
 
@@ -415,7 +415,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::focus` | 1 |
 | `rust-unit` | `graphein-mail-core::google_meet` | 3 |
 | `rust-unit` | `graphein-mail-core::imap_batch_optimizations` | 7 |
-| `rust-unit` | `graphein-mail-core::imap_completeness_and_idle` | 3 |
+| `rust-unit` | `graphein-mail-core::imap_completeness_and_idle` | 4 |
 | `rust-unit` | `graphein-mail-core::indexer_link` | 1 |
 | `rust-unit` | `graphein-mail-core::jmap_caldav_batching` | 5 |
 | `rust-unit` | `graphein-mail-core::journal_chaos` | 3 |
@@ -443,7 +443,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::sync_lifecycle_chaos` | 1 |
 | `rust-unit` | `graphein-mail-core::sync_progress_and_backfill` | 2 |
 | `rust-unit` | `graphein-mail-core::sync_store` | 1 |
-| `rust-unit` | `graphein-mail-core::tests` | 9 |
+| `rust-unit` | `graphein-mail-core::tests` | 10 |
 | `rust-unit` | `graphein-mail-core::thunderbird` | 1 |
 | `rust-unit` | `graphein-mail-core::watcher` | 3 |
 | `rust-unit` | `graphein-mail-core::writer` | 1 |
