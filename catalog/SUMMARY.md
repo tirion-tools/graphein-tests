@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2208`
-- **Catalog SHA-256 (`catalog_sha256`):** `b68bd32b57cb39352ba3a6b7c0ba90713a406d46d54cd63a85dff8e8a6875d77`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `325d0dcf67f2b066ea7af0b8a8690e06c8678a68e64a9edcc4b6320d5259a550`
+- **Total tests:** `2216`
+- **Catalog SHA-256 (`catalog_sha256`):** `39357279175d4fc58dc5fc7be6e55c3f4f715b131d6aa8933d11877277e008e2`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `c293350bd4f30b21136c2e309f4dc62e148fbfed20f4d39d3a333e9ed52e7047`
 
 ## Breakdown by layer
 
@@ -15,11 +15,11 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 219 |
 | `cpp-e2e` | 50 |
 | `cpp-integration` | 121 |
-| `cpp-unit` | 1283 |
+| `cpp-unit` | 1286 |
 | `fuzz` | 52 |
 | `gui-xvfb` | 54 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 428 |
+| `rust-unit` | 433 |
 
 ## Suites
 
@@ -195,7 +195,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `LiteComposerTest` | 11 |
 | `cpp-unit` | `LiteContainer` | 1 |
 | `cpp-unit` | `LiteCorpusTorture` | 4 |
-| `cpp-unit` | `LiteDocument` | 23 |
+| `cpp-unit` | `LiteDocument` | 24 |
 | `cpp-unit` | `LogPump` | 7 |
 | `cpp-unit` | `LookupSession` | 2 |
 | `cpp-unit` | `Loopback` | 11 |
@@ -246,7 +246,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `PreviewValidator` | 4 |
 | `cpp-unit` | `ProcCheckReal` | 1 |
 | `cpp-unit` | `ProcTree` | 12 |
-| `cpp-unit` | `Profile` | 44 |
+| `cpp-unit` | `Profile` | 46 |
 | `cpp-unit` | `ProfileFolder` | 7 |
 | `cpp-unit` | `ProtectedAttachment` | 11 |
 | `cpp-unit` | `ProtectedReader` | 11 |
@@ -369,7 +369,8 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-confine::fetcher` | 4 |
 | `rust-unit` | `graphein-confine::indexer` | 4 |
 | `rust-unit` | `graphein-confine::lib` | 1 |
-| `rust-unit` | `graphein-confine::macos` | 4 |
+| `rust-unit` | `graphein-confine::macos` | 5 |
+| `rust-unit` | `graphein-confine::macos_ipc` | 4 |
 | `rust-unit` | `graphein-confine::previewer` | 3 |
 | `rust-unit` | `graphein-confine::sanitizer` | 2 |
 | `rust-unit` | `graphein-crypto::confined` | 5 |

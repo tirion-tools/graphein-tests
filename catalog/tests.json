@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2208,
-  "catalog_sha256": "b68bd32b57cb39352ba3a6b7c0ba90713a406d46d54cd63a85dff8e8a6875d77",
+  "total_tests": 2216,
+  "catalog_sha256": "39357279175d4fc58dc5fc7be6e55c3f4f715b131d6aa8933d11877277e008e2",
   "counts_by_layer": {
     "conformance": 219,
     "cpp-e2e": 50,
     "cpp-integration": 121,
-    "cpp-unit": 1283,
+    "cpp-unit": 1286,
     "fuzz": 52,
     "gui-xvfb": 54,
     "integration-e2e": 1,
-    "rust-unit": 428
+    "rust-unit": 433
   },
   "tests": [
     {
@@ -4892,6 +4892,12 @@
       "name": "FindWheelScrollZoomAndA11yJson"
     },
     {
+      "id": "cpp:LiteDocument.LazyOffscreenImageDecodeAndFastScrollWhileLoading",
+      "layer": "cpp-unit",
+      "suite": "LiteDocument",
+      "name": "LazyOffscreenImageDecodeAndFastScrollWhileLoading"
+    },
+    {
       "id": "cpp:LiteDocument.LinkHoveredTracksMoveRightClickAndLeave",
       "layer": "cpp-unit",
       "suite": "LiteDocument",
@@ -6308,6 +6314,12 @@
       "name": "WalksTaskChildrenFastPath"
     },
     {
+      "id": "cpp:Profile.AccountSyncErrorDetailMapsEngineCodesAndPreservesOnFailedSyncDone",
+      "layer": "cpp-unit",
+      "suite": "Profile",
+      "name": "AccountSyncErrorDetailMapsEngineCodesAndPreservesOnFailedSyncDone"
+    },
+    {
       "id": "cpp:Profile.BlockListAddsAndRemovesRules",
       "layer": "cpp-unit",
       "suite": "Profile",
@@ -6624,6 +6636,12 @@
       "layer": "cpp-unit",
       "suite": "Profile",
       "name": "UnreadFolderDownArrowAdvancesAcrossPagesDuringAsyncChangeSet"
+    },
+    {
+      "id": "cpp:Profile.UnreadQuickFilterClearsAcrossFoldersAndAfterFavoritesUnread",
+      "layer": "cpp-unit",
+      "suite": "Profile",
+      "name": "UnreadQuickFilterClearsAcrossFoldersAndAfterFavoritesUnread"
     },
     {
       "id": "cpp:Profile.UnreadViewKeepsReadMessagesInSessionWithoutConveyorBelt",
@@ -10784,6 +10802,12 @@
       "name": "indexer_query_is_strictly_read_only_and_offline"
     },
     {
+      "id": "rust:graphein-confine::macos::mail_engine_and_indexer_allow_metadata_and_scoped_rw",
+      "layer": "rust-unit",
+      "suite": "graphein-confine::macos",
+      "name": "mail_engine_and_indexer_allow_metadata_and_scoped_rw"
+    },
+    {
       "id": "rust:graphein-confine::macos::pure_content_denies_network_and_writes",
       "layer": "rust-unit",
       "suite": "graphein-confine::macos",
@@ -10794,6 +10818,30 @@
       "layer": "rust-unit",
       "suite": "graphein-confine::macos",
       "name": "renderer_lite_reads_only_system_fonts_and_no_network"
+    },
+    {
+      "id": "rust:graphein-confine::macos_ipc::fragmented_header_and_body_reassemble",
+      "layer": "rust-unit",
+      "suite": "graphein-confine::macos_ipc",
+      "name": "fragmented_header_and_body_reassemble"
+    },
+    {
+      "id": "rust:graphein-confine::macos_ipc::framing_round_trip_and_eof",
+      "layer": "rust-unit",
+      "suite": "graphein-confine::macos_ipc",
+      "name": "framing_round_trip_and_eof"
+    },
+    {
+      "id": "rust:graphein-confine::macos_ipc::rejects_oversize_unexpected_fds_and_truncation",
+      "layer": "rust-unit",
+      "suite": "graphein-confine::macos_ipc",
+      "name": "rejects_oversize_unexpected_fds_and_truncation"
+    },
+    {
+      "id": "rust:graphein-confine::macos_ipc::scm_rights_round_trip_sets_cloexec_and_checks_nonexec_file",
+      "layer": "rust-unit",
+      "suite": "graphein-confine::macos_ipc",
+      "name": "scm_rights_round_trip_sets_cloexec_and_checks_nonexec_file"
     },
     {
       "id": "rust:graphein-confine::previewer::allowlist_is_the_architecture_12",
