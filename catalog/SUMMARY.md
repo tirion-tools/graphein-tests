@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2207`
-- **Catalog SHA-256 (`catalog_sha256`):** `177038f8b58e0406ed48c8b0d903ccee7e559d03d172dc763189249df4012e14`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `24058bf4fea1574ade37c382fe0757c7ab959fe551e57fbfb1e02fa0869cd983`
+- **Total tests:** `2208`
+- **Catalog SHA-256 (`catalog_sha256`):** `b2c5bf430e20d907c59f6b184e36dbc13745b64073e4165703cca4dfc164a915`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `cf5b682a94a08564c569940ec2d71174b2e3a9f9e78e104a18d1deba031d24d7`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 219 |
 | `cpp-e2e` | 50 |
 | `cpp-integration` | 121 |
-| `cpp-unit` | 1288 |
+| `cpp-unit` | 1289 |
 | `fuzz` | 52 |
 | `gui-xvfb` | 54 |
 | `integration-e2e` | 1 |
@@ -355,7 +355,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `WinServices` | 9 |
 | `cpp-unit` | `WinTransport` | 8 |
 | `cpp-unit` | `WindowHitTest` | 1 |
-| `cpp-unit` | `WindowPlacement` | 3 |
+| `cpp-unit` | `WindowPlacement` | 4 |
 | `fuzz` | `fuzz-c` | 1 |
 | `fuzz` | `fuzz-cc` | 30 |
 | `fuzz` | `fuzz-rs` | 21 |

@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2207,
-  "catalog_sha256": "177038f8b58e0406ed48c8b0d903ccee7e559d03d172dc763189249df4012e14",
+  "total_tests": 2208,
+  "catalog_sha256": "b2c5bf430e20d907c59f6b184e36dbc13745b64073e4165703cca4dfc164a915",
   "counts_by_layer": {
     "conformance": 219,
     "cpp-e2e": 50,
     "cpp-integration": 121,
-    "cpp-unit": 1288,
+    "cpp-unit": 1289,
     "fuzz": 52,
     "gui-xvfb": 54,
     "integration-e2e": 1,
@@ -10080,6 +10080,12 @@
       "layer": "cpp-unit",
       "suite": "WindowPlacement",
       "name": "RestoresWindowOnSecondaryPositiveAndNegativeMonitors"
+    },
+    {
+      "id": "cpp:WindowPlacement.ShowWindowPlanRestoresMinimizedOnWaylandAndDesktopWithoutDoubleClickFlicker",
+      "layer": "cpp-unit",
+      "suite": "WindowPlacement",
+      "name": "ShowWindowPlanRestoresMinimizedOnWaylandAndDesktopWithoutDoubleClickFlicker"
     },
     {
       "id": "fuzz:c/fuzz_pdf_preview_request",
