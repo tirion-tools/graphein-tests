@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2218`
-- **Catalog SHA-256 (`catalog_sha256`):** `fb1a48b94502fef00d1b4323d3af265a8311fe94d24e864a163bd7720eb83cc9`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `3961991146c2c525ab16e742f14b47fe331922caccf5417c944bf48c2d3e8835`
+- **Total tests:** `2207`
+- **Catalog SHA-256 (`catalog_sha256`):** `177038f8b58e0406ed48c8b0d903ccee7e559d03d172dc763189249df4012e14`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `24058bf4fea1574ade37c382fe0757c7ab959fe551e57fbfb1e02fa0869cd983`
 
 ## Breakdown by layer
 
@@ -15,11 +15,11 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 219 |
 | `cpp-e2e` | 50 |
 | `cpp-integration` | 121 |
-| `cpp-unit` | 1286 |
+| `cpp-unit` | 1288 |
 | `fuzz` | 52 |
 | `gui-xvfb` | 54 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 435 |
+| `rust-unit` | 422 |
 
 ## Suites
 
@@ -129,8 +129,8 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `Desc` | 1 |
 | `cpp-unit` | `DevAccount` | 4 |
 | `cpp-unit` | `Diagnostics` | 1 |
-| `cpp-unit` | `Discovery` | 15 |
-| `cpp-unit` | `DiscoveryDns` | 2 |
+| `cpp-unit` | `Discovery` | 16 |
+| `cpp-unit` | `DiscoveryDns` | 3 |
 | `cpp-unit` | `DiscoveryNamePolicy` | 1 |
 | `cpp-unit` | `DiscoveryWire` | 4 |
 | `cpp-unit` | `DisplayText` | 3 |
@@ -462,13 +462,6 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-sanitizer::lib` | 7 |
 | `rust-unit` | `graphein-sanitizer::serve` | 7 |
 | `rust-unit` | `graphein-sqlite::lib` | 3 |
-| `rust-unit` | `mail-auth::ar` | 2 |
-| `rust-unit` | `mail-auth::dkim` | 3 |
-| `rust-unit` | `mail-auth::dns` | 2 |
-| `rust-unit` | `mail-auth::evaluator` | 1 |
-| `rust-unit` | `mail-auth::policy` | 2 |
-| `rust-unit` | `mail-auth::tags` | 2 |
-| `rust-unit` | `mail-auth::verdicts` | 1 |
 | `rust-unit` | `mail-jmap::client` | 3 |
 | `rust-unit` | `mail-mime::address` | 2 |
 | `rust-unit` | `mail-mime::asn1` | 5 |

@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2218,
-  "catalog_sha256": "fb1a48b94502fef00d1b4323d3af265a8311fe94d24e864a163bd7720eb83cc9",
+  "total_tests": 2207,
+  "catalog_sha256": "177038f8b58e0406ed48c8b0d903ccee7e559d03d172dc763189249df4012e14",
   "counts_by_layer": {
     "conformance": 219,
     "cpp-e2e": 50,
     "cpp-integration": 121,
-    "cpp-unit": 1286,
+    "cpp-unit": 1288,
     "fuzz": 52,
     "gui-xvfb": 54,
     "integration-e2e": 1,
-    "rust-unit": 435
+    "rust-unit": 422
   },
   "tests": [
     {
@@ -2984,6 +2984,12 @@
       "name": "CancelStopsBeforeTheNextSource"
     },
     {
+      "id": "cpp:Discovery.DetectsMicrosoft365ViaAutodiscoverCnameBehindGatewayMx",
+      "layer": "cpp-unit",
+      "suite": "Discovery",
+      "name": "DetectsMicrosoft365ViaAutodiscoverCnameBehindGatewayMx"
+    },
+    {
       "id": "cpp:Discovery.HostedByListsEveryOutsideDomainWithItsRole",
       "layer": "cpp-unit",
       "suite": "Discovery",
@@ -3036,6 +3042,12 @@
       "layer": "cpp-unit",
       "suite": "Discovery",
       "name": "UsernameTemplates"
+    },
+    {
+      "id": "cpp:DiscoveryDns.ParsesAndQueriesCnameChain",
+      "layer": "cpp-unit",
+      "suite": "DiscoveryDns",
+      "name": "ParsesAndQueriesCnameChain"
     },
     {
       "id": "cpp:DiscoveryDns.QueriesTheFakeServerForTheTypedDomainOnly",
@@ -12666,84 +12678,6 @@
       "layer": "rust-unit",
       "suite": "graphein-sqlite::lib",
       "name": "memory_roundtrip_and_hardening"
-    },
-    {
-      "id": "rust:mail-auth::ar::parses_gmail_aar_and_m365_compauth",
-      "layer": "rust-unit",
-      "suite": "mail-auth::ar",
-      "name": "parses_gmail_aar_and_m365_compauth"
-    },
-    {
-      "id": "rust:mail-auth::ar::rejects_unclosed_comment_or_quote",
-      "layer": "rust-unit",
-      "suite": "mail-auth::ar",
-      "name": "rejects_unclosed_comment_or_quote"
-    },
-    {
-      "id": "rust:mail-auth::dkim::canonicalizes_body_simple_and_relaxed",
-      "layer": "rust-unit",
-      "suite": "mail-auth::dkim",
-      "name": "canonicalizes_body_simple_and_relaxed"
-    },
-    {
-      "id": "rust:mail-auth::dkim::canonicalizes_headers_and_strips_b_tag",
-      "layer": "rust-unit",
-      "suite": "mail-auth::dkim",
-      "name": "canonicalizes_headers_and_strips_b_tag"
-    },
-    {
-      "id": "rust:mail-auth::dkim::header_field_names_match_rfc5322_ftext",
-      "layer": "rust-unit",
-      "suite": "mail-auth::dkim",
-      "name": "header_field_names_match_rfc5322_ftext"
-    },
-    {
-      "id": "rust:mail-auth::dns::rejects_prime_rsa_modulus",
-      "layer": "rust-unit",
-      "suite": "mail-auth::dns",
-      "name": "rejects_prime_rsa_modulus"
-    },
-    {
-      "id": "rust:mail-auth::dns::try_name_validates_strictly",
-      "layer": "rust-unit",
-      "suite": "mail-auth::dns",
-      "name": "try_name_validates_strictly"
-    },
-    {
-      "id": "rust:mail-auth::evaluator::softseal_foreign_arc_seal_and_mismatched_originator_without_dkim_are_flagged",
-      "layer": "rust-unit",
-      "suite": "mail-auth::evaluator",
-      "name": "softseal_foreign_arc_seal_and_mismatched_originator_without_dkim_are_flagged"
-    },
-    {
-      "id": "rust:mail-auth::policy::loads_shipped_sealer_signers",
-      "layer": "rust-unit",
-      "suite": "mail-auth::policy",
-      "name": "loads_shipped_sealer_signers"
-    },
-    {
-      "id": "rust:mail-auth::policy::matches_exact_and_wildcard",
-      "layer": "rust-unit",
-      "suite": "mail-auth::policy",
-      "name": "matches_exact_and_wildcard"
-    },
-    {
-      "id": "rust:mail-auth::tags::caps_at_max_tags",
-      "layer": "rust-unit",
-      "suite": "mail-auth::tags",
-      "name": "caps_at_max_tags"
-    },
-    {
-      "id": "rust:mail-auth::tags::parses_first_wins_and_strips_ws",
-      "layer": "rust-unit",
-      "suite": "mail-auth::tags",
-      "name": "parses_first_wins_and_strips_ws"
-    },
-    {
-      "id": "rust:mail-auth::verdicts::parses_spam_status_spamd_and_pairs",
-      "layer": "rust-unit",
-      "suite": "mail-auth::verdicts",
-      "name": "parses_spam_status_spamd_and_pairs"
     },
     {
       "id": "rust:mail-jmap::client::call_batch_chains_multiple_methods_with_result_references",
