@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2208,
-  "catalog_sha256": "b2c5bf430e20d907c59f6b184e36dbc13745b64073e4165703cca4dfc164a915",
+  "total_tests": 2209,
+  "catalog_sha256": "7e9c9c72682fcca76ccd55caf3787685ca1f74c570eedfd4a26d8b5732fe5fde",
   "counts_by_layer": {
     "conformance": 219,
     "cpp-e2e": 50,
     "cpp-integration": 121,
-    "cpp-unit": 1289,
+    "cpp-unit": 1290,
     "fuzz": 52,
     "gui-xvfb": 54,
     "integration-e2e": 1,
@@ -10074,6 +10074,12 @@
       "layer": "cpp-unit",
       "suite": "WindowPlacement",
       "name": "LiveTrackerIgnoresMinimizedAndFollowsMaximizedMonitorMoves"
+    },
+    {
+      "id": "cpp:WindowPlacement.MinimizedZeroSizeFrameDoesNotFlipResponsiveLayoutOrBorderless",
+      "layer": "cpp-unit",
+      "suite": "WindowPlacement",
+      "name": "MinimizedZeroSizeFrameDoesNotFlipResponsiveLayoutOrBorderless"
     },
     {
       "id": "cpp:WindowPlacement.RestoresWindowOnSecondaryPositiveAndNegativeMonitors",
