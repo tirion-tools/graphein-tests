@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2215,
-  "catalog_sha256": "d16d6c08744bb82b9cf395c45b0a5bde93fecb59ae46af403dc4d6c225a0b4f5",
+  "total_tests": 2216,
+  "catalog_sha256": "741793491d8c388c1c85cce117a1f163ce3060101cc220478057f6be0210fae0",
   "counts_by_layer": {
     "conformance": 219,
     "cpp-e2e": 50,
     "cpp-integration": 121,
-    "cpp-unit": 1295,
+    "cpp-unit": 1296,
     "fuzz": 52,
     "gui-xvfb": 54,
     "integration-e2e": 1,
@@ -8622,6 +8622,12 @@
       "layer": "cpp-unit",
       "suite": "SignerId",
       "name": "OneRecipientOfTheKeysShape"
+    },
+    {
+      "id": "cpp:SingleInstance.OwnerDestructorCompletesPromptlyAndHandsOffMessages",
+      "layer": "cpp-unit",
+      "suite": "SingleInstance",
+      "name": "OwnerDestructorCompletesPromptlyAndHandsOffMessages"
     },
     {
       "id": "cpp:SmimeIds.IssuerSerialAndSkiFromARealCertificate",

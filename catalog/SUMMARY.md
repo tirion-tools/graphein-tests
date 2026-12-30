@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2215`
-- **Catalog SHA-256 (`catalog_sha256`):** `d16d6c08744bb82b9cf395c45b0a5bde93fecb59ae46af403dc4d6c225a0b4f5`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `61e737c68905acbc34c24cf747344b29290d14c33f4650fbf0b84d325c4fa60f`
+- **Total tests:** `2216`
+- **Catalog SHA-256 (`catalog_sha256`):** `741793491d8c388c1c85cce117a1f163ce3060101cc220478057f6be0210fae0`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `e0b2f00704405157daee5003d383986d2555ffa988c1764343101db8071546b1`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 219 |
 | `cpp-e2e` | 50 |
 | `cpp-integration` | 121 |
-| `cpp-unit` | 1295 |
+| `cpp-unit` | 1296 |
 | `fuzz` | 52 |
 | `gui-xvfb` | 54 |
 | `integration-e2e` | 1 |
@@ -310,6 +310,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `SignInPage` | 1 |
 | `cpp-unit` | `SignedInReader` | 2 |
 | `cpp-unit` | `SignerId` | 1 |
+| `cpp-unit` | `SingleInstance` | 1 |
 | `cpp-unit` | `SmimeIds` | 1 |
 | `cpp-unit` | `SocketPolicy` | 7 |
 | `cpp-unit` | `StemLanguages` | 1 |
