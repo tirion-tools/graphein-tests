@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2216`
-- **Catalog SHA-256 (`catalog_sha256`):** `741793491d8c388c1c85cce117a1f163ce3060101cc220478057f6be0210fae0`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `e0b2f00704405157daee5003d383986d2555ffa988c1764343101db8071546b1`
+- **Total tests:** `2231`
+- **Catalog SHA-256 (`catalog_sha256`):** `c3879c190a22e5c4ce26d8115dff672272370a28f4eb7ae24c62d9128988936d`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `1a3427008c3f4235a0c6d45933fc9dd5996abb96112ebfeeb2ef0b719a7b5cf9`
 
 ## Breakdown by layer
 
@@ -15,11 +15,11 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 219 |
 | `cpp-e2e` | 50 |
 | `cpp-integration` | 121 |
-| `cpp-unit` | 1296 |
+| `cpp-unit` | 1304 |
 | `fuzz` | 52 |
 | `gui-xvfb` | 54 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 423 |
+| `rust-unit` | 430 |
 
 ## Suites
 
@@ -202,6 +202,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `MailAddressPolicy` | 2 |
 | `cpp-unit` | `MailBroker` | 24 |
 | `cpp-unit` | `MailMergeTest` | 3 |
+| `cpp-unit` | `MailSandboxPolicy` | 1 |
 | `cpp-unit` | `MailViewStorageAndRelay` | 1 |
 | `cpp-unit` | `Mailto` | 6 |
 | `cpp-unit` | `MailtoCompose` | 2 |
@@ -249,7 +250,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `Profile` | 47 |
 | `cpp-unit` | `ProfileFolder` | 7 |
 | `cpp-unit` | `ProtectedAttachment` | 11 |
-| `cpp-unit` | `ProtectedReader` | 11 |
+| `cpp-unit` | `ProtectedReader` | 12 |
 | `cpp-unit` | `ProtectionChip` | 1 |
 | `cpp-unit` | `Provider` | 4 |
 | `cpp-unit` | `QrLines` | 2 |
@@ -269,7 +270,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `RemoteImagesView` | 7 |
 | `cpp-unit` | `RendererEnvelope` | 7 |
 | `cpp-unit` | `RendererMalformed` | 1 |
-| `cpp-unit` | `RendererService` | 21 |
+| `cpp-unit` | `RendererService` | 24 |
 | `cpp-unit` | `ReportPhishing` | 1 |
 | `cpp-unit` | `ResNqueryResolver` | 6 |
 | `cpp-unit` | `ResolveSystem` | 1 |
@@ -316,7 +317,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `StemLanguages` | 1 |
 | `cpp-unit` | `StructureFacts` | 4 |
 | `cpp-unit` | `Summarise` | 4 |
-| `cpp-unit` | `Supervisor` | 8 |
+| `cpp-unit` | `Supervisor` | 10 |
 | `cpp-unit` | `SupervisorInProcess` | 4 |
 | `cpp-unit` | `SyncDb` | 1 |
 | `cpp-unit` | `TargetSize` | 2 |
@@ -335,7 +336,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `TooltipState` | 4 |
 | `cpp-unit` | `TouchPhysics` | 8 |
 | `cpp-unit` | `TrackerHosts` | 3 |
-| `cpp-unit` | `Transport` | 8 |
+| `cpp-unit` | `Transport` | 9 |
 | `cpp-unit` | `TrustedAccountSource` | 1 |
 | `cpp-unit` | `TxtBroker` | 12 |
 | `cpp-unit` | `TxtNamePolicy` | 3 |
@@ -450,6 +451,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `graphein-mail-core::writer` | 1 |
 | `rust-unit` | `graphein-mail-ffi::lib` | 7 |
 | `rust-unit` | `graphein-mail::broker` | 1 |
+| `rust-unit` | `graphein-mail::main` | 1 |
 | `rust-unit` | `graphein-previewer::confined` | 4 |
 | `rust-unit` | `graphein-previewer::decode` | 7 |
 | `rust-unit` | `graphein-previewer::qr` | 3 |
@@ -467,12 +469,12 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `mail-mime::address` | 2 |
 | `rust-unit` | `mail-mime::asn1` | 5 |
 | `rust-unit` | `mail-mime::autocrypt` | 5 |
-| `rust-unit` | `mail-mime::compliance` | 2 |
+| `rust-unit` | `mail-mime::compliance` | 3 |
 | `rust-unit` | `mail-mime::corpus` | 6 |
 | `rust-unit` | `mail-mime::lists` | 1 |
-| `rust-unit` | `mail-mime::mbox` | 1 |
+| `rust-unit` | `mail-mime::mbox` | 2 |
 | `rust-unit` | `mail-mime::op` | 2 |
-| `rust-unit` | `mail-mime::parse` | 2 |
+| `rust-unit` | `mail-mime::parse` | 3 |
 | `rust-unit` | `mail-mime::pgp_packets` | 3 |
 | `rust-unit` | `mail-mime::pkcs12` | 4 |
 | `rust-unit` | `mail-mime::revocation` | 3 |
@@ -484,11 +486,11 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `mail-proto::budget` | 2 |
 | `rust-unit` | `mail-proto::caldav` | 3 |
 | `rust-unit` | `mail-proto::ical` | 3 |
-| `rust-unit` | `mail-proto::imap` | 5 |
+| `rust-unit` | `mail-proto::imap` | 7 |
 | `rust-unit` | `mail-proto::sieve` | 1 |
 | `rust-unit` | `mail-proto::sieve_gen` | 1 |
 | `rust-unit` | `mail-proto::sieve_reader` | 5 |
-| `rust-unit` | `mail-proto::smtp` | 1 |
+| `rust-unit` | `mail-proto::smtp` | 2 |
 | `rust-unit` | `mail-proto::tls_http` | 6 |
 | `rust-unit` | `mail-proto::vcard` | 2 |
 | `rust-unit` | `mail-signals::phish_corpus` | 2 |

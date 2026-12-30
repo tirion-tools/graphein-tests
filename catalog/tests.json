@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2216,
-  "catalog_sha256": "741793491d8c388c1c85cce117a1f163ce3060101cc220478057f6be0210fae0",
+  "total_tests": 2231,
+  "catalog_sha256": "c3879c190a22e5c4ce26d8115dff672272370a28f4eb7ae24c62d9128988936d",
   "counts_by_layer": {
     "conformance": 219,
     "cpp-e2e": 50,
     "cpp-integration": 121,
-    "cpp-unit": 1296,
+    "cpp-unit": 1304,
     "fuzz": 52,
     "gui-xvfb": 54,
     "integration-e2e": 1,
-    "rust-unit": 423
+    "rust-unit": 430
   },
   "tests": [
     {
@@ -5384,6 +5384,12 @@
       "name": "SinglePassPreventsDoubleExpansionAndSupportsFallbacks"
     },
     {
+      "id": "cpp:MailSandboxPolicy.SeccompAllowlistOmitsFchmod",
+      "layer": "cpp-unit",
+      "suite": "MailSandboxPolicy",
+      "name": "SeccompAllowlistOmitsFchmod"
+    },
+    {
       "id": "cpp:MailViewStorageAndRelay.CompactionStoragePolicyAndServerScheduledSend",
       "layer": "cpp-unit",
       "suite": "MailViewStorageAndRelay",
@@ -6782,6 +6788,12 @@
       "name": "SaveWritesExactlyTheBytesOnlyWhereAsked"
     },
     {
+      "id": "cpp:ProtectedReader.AttachmentOpenBlocksUntilAsyncDocscanCompletes",
+      "layer": "cpp-unit",
+      "suite": "ProtectedReader",
+      "name": "AttachmentOpenBlocksUntilAsyncDocscanCompletes"
+    },
+    {
       "id": "cpp:ProtectedReader.DecryptedAttachmentsOpenAndSaveThroughTheHooks",
       "layer": "cpp-unit",
       "suite": "ProtectedReader",
@@ -7340,6 +7352,12 @@
       "name": "IdleShutdownAfterClose"
     },
     {
+      "id": "cpp:RendererService.InboundReplyFloodIsCappedAndFailsCleanly",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "InboundReplyFloodIsCappedAndFailsCleanly"
+    },
+    {
       "id": "cpp:RendererService.KeyboardActivateIsOneGesture",
       "layer": "cpp-unit",
       "suite": "RendererService",
@@ -7368,6 +7386,12 @@
       "layer": "cpp-unit",
       "suite": "RendererService",
       "name": "LinkWithoutAForwardedClickIsNoGesture"
+    },
+    {
+      "id": "cpp:RendererService.NormalStreamingAboveBudgetSucceedsWhenDrained",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "NormalStreamingAboveBudgetSucceedsWhenDrained"
     },
     {
       "id": "cpp:RendererService.OneClickOpensAtMostOneLink",
@@ -7446,6 +7470,12 @@
       "layer": "cpp-unit",
       "suite": "RendererService",
       "name": "StaleClickIsNoGesture"
+    },
+    {
+      "id": "cpp:RendererService.StderrUsesBoundedLogPumpPipeInsteadOfRawFile",
+      "layer": "cpp-unit",
+      "suite": "RendererService",
+      "name": "StderrUsesBoundedLogPumpPipeInsteadOfRawFile"
     },
     {
       "id": "cpp:RendererService.UnsealedPoolClosesSession",
@@ -8744,6 +8774,12 @@
       "name": "SumsAccountsPerClassForTheTwoMonths"
     },
     {
+      "id": "cpp:Supervisor.BoundedChannelSendDoesNotHangWhenPeerStalls",
+      "layer": "cpp-unit",
+      "suite": "Supervisor",
+      "name": "BoundedChannelSendDoesNotHangWhenPeerStalls"
+    },
+    {
       "id": "cpp:Supervisor.DifferentReasonsOrLongLaunchesKeepRestarting",
       "layer": "cpp-unit",
       "suite": "Supervisor",
@@ -8760,6 +8796,12 @@
       "layer": "cpp-unit",
       "suite": "Supervisor",
       "name": "LauncherThatCannotStartIsRetriedWithBackoff"
+    },
+    {
+      "id": "cpp:Supervisor.MailSeccompAllowlistOmitsFchmod",
+      "layer": "cpp-unit",
+      "suite": "Supervisor",
+      "name": "MailSeccompAllowlistOmitsFchmod"
     },
     {
       "id": "cpp:Supervisor.ProfileTreeIsNarrowedToOwnerOnly",
@@ -9378,6 +9420,12 @@
       "layer": "cpp-unit",
       "suite": "Transport",
       "name": "ARecordPastTheFrameEndIsAViolation"
+    },
+    {
+      "id": "cpp:Transport.BoundedSendDoesNotHangWhenPeerStalls",
+      "layer": "cpp-unit",
+      "suite": "Transport",
+      "name": "BoundedSendDoesNotHangWhenPeerStalls"
     },
     {
       "id": "cpp:Transport.ContinuedRecordsJoinIntoOneFrame",
@@ -12398,6 +12446,12 @@
       "name": "duplex_pipe_read_timeout_returns_timed_out_promptly"
     },
     {
+      "id": "rust:graphein-mail::main::macos_preloads_system_ca_bundle_for_seatbelt_tls",
+      "layer": "rust-unit",
+      "suite": "graphein-mail::main",
+      "name": "macos_preloads_system_ca_bundle_for_seatbelt_tls"
+    },
+    {
       "id": "rust:graphein-previewer::confined::fail_closed_cases",
       "layer": "rust-unit",
       "suite": "graphein-previewer::confined",
@@ -12830,6 +12884,12 @@
       "name": "detects_repeated_from_and_attached_tricks"
     },
     {
+      "id": "rust:mail-mime::compliance::split_multipart_bounds_parts_on_excessive_boundaries",
+      "layer": "rust-unit",
+      "suite": "mail-mime::compliance",
+      "name": "split_multipart_bounds_parts_on_excessive_boundaries"
+    },
+    {
       "id": "rust:mail-mime::corpus::decodes_real_tnef_fixtures",
       "layer": "rust-unit",
       "suite": "mail-mime::corpus",
@@ -12878,6 +12938,12 @@
       "name": "mboxrd_round_trips_byte_identically"
     },
     {
+      "id": "rust:mail-mime::mbox::oversized_physical_line_does_not_split_or_unquote_at_1mib_boundary",
+      "layer": "rust-unit",
+      "suite": "mail-mime::mbox",
+      "name": "oversized_physical_line_does_not_split_or_unquote_at_1mib_boundary"
+    },
+    {
       "id": "rust:mail-mime::op::ecdh_encrypt_and_decrypt_cbc_and_gcm_roundtrip",
       "layer": "rust-unit",
       "suite": "mail-mime::op",
@@ -12900,6 +12966,12 @@
       "layer": "rust-unit",
       "suite": "mail-mime::parse",
       "name": "parses_multipart_and_enforces_limits"
+    },
+    {
+      "id": "rust:mail-mime::parse::rejects_excessive_tiny_boundary_parts_before_full_parse",
+      "layer": "rust-unit",
+      "suite": "mail-mime::parse",
+      "name": "rejects_excessive_tiny_boundary_parts_before_full_parse"
     },
     {
       "id": "rust:mail-mime::pgp_packets::handles_malformed_and_caps_recipients",
@@ -13070,6 +13142,12 @@
       "name": "fetch_uids_by_seq_extracts_all_uids"
     },
     {
+      "id": "rust:mail-proto::imap::malformed_utf8_untagged_lines_do_not_panic",
+      "layer": "rust-unit",
+      "suite": "mail-proto::imap",
+      "name": "malformed_utf8_untagged_lines_do_not_panic"
+    },
+    {
       "id": "rust:mail-proto::imap::parses_caps_ignores_compress_and_selects_qresync",
       "layer": "rust-unit",
       "suite": "mail-proto::imap",
@@ -13092,6 +13170,12 @@
       "layer": "rust-unit",
       "suite": "mail-proto::imap",
       "name": "uid_esearch_merges_multiple_untagged_lines"
+    },
+    {
+      "id": "rust:mail-proto::imap::uid_esearch_multiple_huge_ranges_do_not_redundantly_expand",
+      "layer": "rust-unit",
+      "suite": "mail-proto::imap",
+      "name": "uid_esearch_multiple_huge_ranges_do_not_redundantly_expand"
     },
     {
       "id": "rust:mail-proto::sieve::parses_greeting_list_and_literal_script",
@@ -13140,6 +13224,12 @@
       "layer": "rust-unit",
       "suite": "mail-proto::smtp",
       "name": "ehlo_and_chunking_transaction_tracks_phase"
+    },
+    {
+      "id": "rust:mail-proto::smtp::malformed_utf8_reply_separator_returns_error_without_panicking",
+      "layer": "rust-unit",
+      "suite": "mail-proto::smtp",
+      "name": "malformed_utf8_reply_separator_returns_error_without_panicking"
     },
     {
       "id": "rust:mail-proto::tls_http::brokered_http_evicts_connection_past_idle_timeout",
