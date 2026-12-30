@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2213`
-- **Catalog SHA-256 (`catalog_sha256`):** `ea0bdfb7d22cc58b079d25e975146f3dc6224c62f27cff645988b18c179b5e95`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `a145eeb615f74f5827e4c86ce3079c11023c7aa1f879bc037f5cc92f55957b29`
+- **Total tests:** `2215`
+- **Catalog SHA-256 (`catalog_sha256`):** `d16d6c08744bb82b9cf395c45b0a5bde93fecb59ae46af403dc4d6c225a0b4f5`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `61e737c68905acbc34c24cf747344b29290d14c33f4650fbf0b84d325c4fa60f`
 
 ## Breakdown by layer
 
@@ -15,11 +15,11 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 219 |
 | `cpp-e2e` | 50 |
 | `cpp-integration` | 121 |
-| `cpp-unit` | 1294 |
+| `cpp-unit` | 1295 |
 | `fuzz` | 52 |
 | `gui-xvfb` | 54 |
 | `integration-e2e` | 1 |
-| `rust-unit` | 422 |
+| `rust-unit` | 423 |
 
 ## Suites
 
@@ -188,7 +188,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `Layout` | 22 |
 | `cpp-unit` | `LayoutPreset` | 1 |
 | `cpp-unit` | `LayoutRepro` | 3 |
-| `cpp-unit` | `LinkDialog` | 6 |
+| `cpp-unit` | `LinkDialog` | 7 |
 | `cpp-unit` | `ListModel` | 3 |
 | `cpp-unit` | `ListSources` | 3 |
 | `cpp-unit` | `ListView` | 1 |
@@ -478,7 +478,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `rust-unit` | `mail-mime::summary` | 2 |
 | `rust-unit` | `mail-mime::text` | 1 |
 | `rust-unit` | `mail-mime::tnef` | 2 |
-| `rust-unit` | `mail-mime::verifier` | 2 |
+| `rust-unit` | `mail-mime::verifier` | 3 |
 | `rust-unit` | `mail-mime::wire` | 1 |
 | `rust-unit` | `mail-proto::budget` | 2 |
 | `rust-unit` | `mail-proto::caldav` | 3 |

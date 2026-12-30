@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2213,
-  "catalog_sha256": "ea0bdfb7d22cc58b079d25e975146f3dc6224c62f27cff645988b18c179b5e95",
+  "total_tests": 2215,
+  "catalog_sha256": "d16d6c08744bb82b9cf395c45b0a5bde93fecb59ae46af403dc4d6c225a0b4f5",
   "counts_by_layer": {
     "conformance": 219,
     "cpp-e2e": 50,
     "cpp-integration": 121,
-    "cpp-unit": 1294,
+    "cpp-unit": 1295,
     "fuzz": 52,
     "gui-xvfb": 54,
     "integration-e2e": 1,
-    "rust-unit": 422
+    "rust-unit": 423
   },
   "tests": [
     {
@@ -4722,6 +4722,12 @@
       "layer": "cpp-unit",
       "suite": "LinkDialog",
       "name": "LongRegistrableDomainsAreNamed"
+    },
+    {
+      "id": "cpp:LinkDialog.MathAlphanumericObfuscatedHostIsFlagged",
+      "layer": "cpp-unit",
+      "suite": "LinkDialog",
+      "name": "MathAlphanumericObfuscatedHostIsFlagged"
     },
     {
       "id": "cpp:LinkDialog.OverlongLinkIsWarnedNotOpened",
@@ -12984,6 +12990,12 @@
       "layer": "rust-unit",
       "suite": "mail-mime::verifier",
       "name": "mozilla_email_roots_are_embedded_and_parsed"
+    },
+    {
+      "id": "rust:mail-mime::verifier::rfc822_name_constraints_use_last_at_and_reject_unquoted_multi_at",
+      "layer": "rust-unit",
+      "suite": "mail-mime::verifier",
+      "name": "rfc822_name_constraints_use_last_at_and_reject_unquoted_multi_at"
     },
     {
       "id": "rust:mail-mime::verifier::sign_and_verify_detached_multipart_and_opaque_end_to_end",
