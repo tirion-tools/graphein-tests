@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2212,
-  "catalog_sha256": "0868c4b77325a1bea22c46f30adaa6de789ff7d0e4772d31fdcb07ccbf72e541",
+  "total_tests": 2213,
+  "catalog_sha256": "ea0bdfb7d22cc58b079d25e975146f3dc6224c62f27cff645988b18c179b5e95",
   "counts_by_layer": {
     "conformance": 219,
     "cpp-e2e": 50,
     "cpp-integration": 121,
-    "cpp-unit": 1293,
+    "cpp-unit": 1294,
     "fuzz": 52,
     "gui-xvfb": 54,
     "integration-e2e": 1,
@@ -6342,6 +6342,12 @@
       "layer": "cpp-unit",
       "suite": "Profile",
       "name": "ChangeSetAsyncReloadsAndCoalescesOffUiThread"
+    },
+    {
+      "id": "cpp:Profile.CheckNewMailAsyncClearsInFlightOnStaleChangeSetAndTracksChangeCount",
+      "layer": "cpp-unit",
+      "suite": "Profile",
+      "name": "CheckNewMailAsyncClearsInFlightOnStaleChangeSetAndTracksChangeCount"
     },
     {
       "id": "cpp:Profile.CommandsAndMultiSelection",
