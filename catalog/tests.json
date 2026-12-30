@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "total_tests": 2209,
-  "catalog_sha256": "7e9c9c72682fcca76ccd55caf3787685ca1f74c570eedfd4a26d8b5732fe5fde",
+  "total_tests": 2212,
+  "catalog_sha256": "0868c4b77325a1bea22c46f30adaa6de789ff7d0e4772d31fdcb07ccbf72e541",
   "counts_by_layer": {
     "conformance": 219,
     "cpp-e2e": 50,
     "cpp-integration": 121,
-    "cpp-unit": 1290,
+    "cpp-unit": 1293,
     "fuzz": 52,
     "gui-xvfb": 54,
     "integration-e2e": 1,
@@ -6860,6 +6860,12 @@
       "name": "EndpointRule"
     },
     {
+      "id": "cpp:Provider.GoogleOwnClientRequiresSecretAndRejectsBadSecret",
+      "layer": "cpp-unit",
+      "suite": "Provider",
+      "name": "GoogleOwnClientRequiresSecretAndRejectsBadSecret"
+    },
+    {
       "id": "cpp:QrLines.LongLinkKeepsTheRegistrableDomain",
       "layer": "cpp-unit",
       "suite": "QrLines",
@@ -8450,6 +8456,12 @@
       "name": "BuiltInClientSignsInThenFinishStoresTheRefreshToken"
     },
     {
+      "id": "cpp:SetupOAuth.OwnClientRequiresSecretAndTrimsPastedWhitespace",
+      "layer": "cpp-unit",
+      "suite": "SetupOAuth",
+      "name": "OwnClientRequiresSecretAndTrimsPastedWhitespace"
+    },
+    {
       "id": "cpp:SetupOAuth.ProviderForTheDraft",
       "layer": "cpp-unit",
       "suite": "SetupOAuth",
@@ -8916,6 +8928,12 @@
       "layer": "cpp-unit",
       "suite": "TextRoute",
       "name": "PasswordDialogTakesTheTextWhileSearchKeepsItsFocus"
+    },
+    {
+      "id": "cpp:TextRoute.SignInModalTakesPrecedenceOverSettings",
+      "layer": "cpp-unit",
+      "suite": "TextRoute",
+      "name": "SignInModalTakesPrecedenceOverSettings"
     },
     {
       "id": "cpp:TextSelection.BlockRangesCoverTheMiddleBlocksWhole",

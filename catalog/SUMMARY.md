@@ -4,9 +4,9 @@ Auto-generated from Graphein's live test suite and cryptographically bound to `M
 Every commit in `graphein-source` runs `tools/test_parity.py --verify` to prove **1-to-1 parity**
 between the tests executed in Graphein's CI and this public repository.
 
-- **Total tests:** `2209`
-- **Catalog SHA-256 (`catalog_sha256`):** `7e9c9c72682fcca76ccd55caf3787685ca1f74c570eedfd4a26d8b5732fe5fde`
-- **Manifest SHA-256 (`MANIFEST.sha256`):** `b2498bb1f14b61e0055be04872841a80c62742e41616306cd4b7099ecaea6ca4`
+- **Total tests:** `2212`
+- **Catalog SHA-256 (`catalog_sha256`):** `0868c4b77325a1bea22c46f30adaa6de789ff7d0e4772d31fdcb07ccbf72e541`
+- **Manifest SHA-256 (`MANIFEST.sha256`):** `a90199a2aea30010f3f0b79ef8823db32c07b3a4d259318d4e983798feb06722`
 
 ## Breakdown by layer
 
@@ -15,7 +15,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `conformance` | 219 |
 | `cpp-e2e` | 50 |
 | `cpp-integration` | 121 |
-| `cpp-unit` | 1290 |
+| `cpp-unit` | 1293 |
 | `fuzz` | 52 |
 | `gui-xvfb` | 54 |
 | `integration-e2e` | 1 |
@@ -251,7 +251,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ProtectedAttachment` | 11 |
 | `cpp-unit` | `ProtectedReader` | 11 |
 | `cpp-unit` | `ProtectionChip` | 1 |
-| `cpp-unit` | `Provider` | 3 |
+| `cpp-unit` | `Provider` | 4 |
 | `cpp-unit` | `QrLines` | 2 |
 | `cpp-unit` | `Queries` | 13 |
 | `cpp-unit` | `QueryWithDeadline` | 2 |
@@ -303,7 +303,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `ServerTrustRow` | 7 |
 | `cpp-unit` | `ServerTrustView` | 4 |
 | `cpp-unit` | `Session` | 22 |
-| `cpp-unit` | `SetupOAuth` | 3 |
+| `cpp-unit` | `SetupOAuth` | 4 |
 | `cpp-unit` | `SidebarPerson` | 4 |
 | `cpp-unit` | `SignInController` | 4 |
 | `cpp-unit` | `SignInFlow` | 11 |
@@ -320,7 +320,7 @@ between the tests executed in Graphein's CI and this public repository.
 | `cpp-unit` | `SyncDb` | 1 |
 | `cpp-unit` | `TargetSize` | 2 |
 | `cpp-unit` | `Testenv` | 1 |
-| `cpp-unit` | `TextRoute` | 6 |
+| `cpp-unit` | `TextRoute` | 7 |
 | `cpp-unit` | `TextSelection` | 6 |
 | `cpp-unit` | `TextSize` | 1 |
 | `cpp-unit` | `Theme` | 4 |
