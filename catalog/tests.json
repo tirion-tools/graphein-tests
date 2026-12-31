@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "total_tests": 2231,
-  "catalog_sha256": "c3879c190a22e5c4ce26d8115dff672272370a28f4eb7ae24c62d9128988936d",
+  "total_tests": 2274,
+  "catalog_sha256": "d10512ea10044480967a9b40e94ce8fd923d47f83cc2854d4c4383b00ab5fa66",
   "counts_by_layer": {
     "conformance": 219,
     "cpp-e2e": 50,
     "cpp-integration": 121,
-    "cpp-unit": 1304,
-    "fuzz": 52,
+    "cpp-unit": 1317,
+    "fuzz": 53,
     "gui-xvfb": 54,
     "integration-e2e": 1,
-    "rust-unit": 430
+    "rust-unit": 459
   },
   "tests": [
     {
@@ -3170,6 +3170,12 @@
       "name": "OneProcessForAMessagesAttachments"
     },
     {
+      "id": "cpp:DocscanUnit.H1BypassVariantsDetected",
+      "layer": "cpp-unit",
+      "suite": "DocscanUnit",
+      "name": "H1BypassVariantsDetected"
+    },
+    {
       "id": "cpp:DocscanUnit.ReplyValidation",
       "layer": "cpp-unit",
       "suite": "DocscanUnit",
@@ -3294,6 +3300,18 @@
       "layer": "cpp-unit",
       "suite": "EngineRequests",
       "name": "SendSideOpsWithoutKeyMaterial"
+    },
+    {
+      "id": "cpp:EnvelopeValidation.IndexerAndQueryEnvelopesValidated",
+      "layer": "cpp-unit",
+      "suite": "EnvelopeValidation",
+      "name": "IndexerAndQueryEnvelopesValidated"
+    },
+    {
+      "id": "cpp:ExtractBrokerC1.RejectsSymlinksAndShaMismatch",
+      "layer": "cpp-unit",
+      "suite": "ExtractBrokerC1",
+      "name": "RejectsSymlinksAndShaMismatch"
     },
     {
       "id": "cpp:Families.DirectionRangesApplyToEveryFamily",
@@ -4376,6 +4394,24 @@
       "name": "Detects"
     },
     {
+      "id": "cpp:IpcReaderSecurity.HighlightDeflateRoundTripAndRejectsOob",
+      "layer": "cpp-unit",
+      "suite": "IpcReaderSecurity",
+      "name": "HighlightDeflateRoundTripAndRejectsOob"
+    },
+    {
+      "id": "cpp:IpcReaderSecurity.RejectsOutOfBoundsHighlightSpan",
+      "layer": "cpp-unit",
+      "suite": "IpcReaderSecurity",
+      "name": "RejectsOutOfBoundsHighlightSpan"
+    },
+    {
+      "id": "cpp:IpcReaderSecurity.StalledHelperTimesOutCleanly",
+      "layer": "cpp-unit",
+      "suite": "IpcReaderSecurity",
+      "name": "StalledHelperTimesOutCleanly"
+    },
+    {
       "id": "cpp:Ispdb.ByMx",
       "layer": "cpp-unit",
       "suite": "Ispdb",
@@ -5234,6 +5270,12 @@
       "name": "DnsAndConnectFailures"
     },
     {
+      "id": "cpp:MailBroker.DraftSecretBoundToGrantedTestReq",
+      "layer": "cpp-unit",
+      "suite": "MailBroker",
+      "name": "DraftSecretBoundToGrantedTestReq"
+    },
+    {
       "id": "cpp:MailBroker.EngineRestartsReopenTheTxtGateOnlyAFewTimes",
       "layer": "cpp-unit",
       "suite": "MailBroker",
@@ -5874,6 +5916,12 @@
       "layer": "cpp-unit",
       "suite": "PhishScore",
       "name": "MinukiCommandLureCues"
+    },
+    {
+      "id": "cpp:PhishScore.NormalizeOnceAttachmentFilenamesAndDosStems",
+      "layer": "cpp-unit",
+      "suite": "PhishScore",
+      "name": "NormalizeOnceAttachmentFilenamesAndDosStems"
     },
     {
       "id": "cpp:PhishScore.SoftSealRelaySpoofAndSpfOnlyProviderPassNeverSuppressWarnings",
@@ -6788,10 +6836,22 @@
       "name": "SaveWritesExactlyTheBytesOnlyWhereAsked"
     },
     {
+      "id": "cpp:ProtectedReader.ActivateLinkFailsClosedWhilePhishOrManifestPending",
+      "layer": "cpp-unit",
+      "suite": "ProtectedReader",
+      "name": "ActivateLinkFailsClosedWhilePhishOrManifestPending"
+    },
+    {
       "id": "cpp:ProtectedReader.AttachmentOpenBlocksUntilAsyncDocscanCompletes",
       "layer": "cpp-unit",
       "suite": "ProtectedReader",
       "name": "AttachmentOpenBlocksUntilAsyncDocscanCompletes"
+    },
+    {
+      "id": "cpp:ProtectedReader.AttachmentSaveGateAndCautionDragBlocked",
+      "layer": "cpp-unit",
+      "suite": "ProtectedReader",
+      "name": "AttachmentSaveGateAndCautionDragBlocked"
     },
     {
       "id": "cpp:ProtectedReader.DecryptedAttachmentsOpenAndSaveThroughTheHooks",
@@ -6840,6 +6900,12 @@
       "layer": "cpp-unit",
       "suite": "ProtectedReader",
       "name": "OpenSendsOpenProtectedAndDecryptedPartsReplaceTheBody"
+    },
+    {
+      "id": "cpp:ProtectedReader.ReadBlobRejectsSymlinksAtAnyComponent",
+      "layer": "cpp-unit",
+      "suite": "ProtectedReader",
+      "name": "ReadBlobRejectsSymlinksAtAnyComponent"
     },
     {
       "id": "cpp:ProtectedReader.ReaderSurfacesDifferingSenderHeader",
@@ -8414,6 +8480,12 @@
       "name": "IndexCommittedReloadsAndRefreshes"
     },
     {
+      "id": "cpp:Session.MakeSnippetClampsOutOfBoundsSpan",
+      "layer": "cpp-unit",
+      "suite": "Session",
+      "name": "MakeSnippetClampsOutOfBoundsSpan"
+    },
+    {
       "id": "cpp:Session.NoReaderMeansHeadersOnly",
       "layer": "cpp-unit",
       "suite": "Session",
@@ -8814,6 +8886,12 @@
       "layer": "cpp-unit",
       "suite": "Supervisor",
       "name": "RestartLineNamesKindAttemptEndAndReason"
+    },
+    {
+      "id": "cpp:Supervisor.RxBudgetEnforcesCapAndReleasesOnLastLease",
+      "layer": "cpp-unit",
+      "suite": "Supervisor",
+      "name": "RxBudgetEnforcesCapAndReleasesOnLastLease"
     },
     {
       "id": "cpp:Supervisor.SandboxRefusalIsFinal",
@@ -10466,6 +10544,12 @@
       "name": "mail_smime"
     },
     {
+      "id": "fuzz:rs/mail_smtp",
+      "layer": "fuzz",
+      "suite": "fuzz-rs",
+      "name": "mail_smtp"
+    },
+    {
       "id": "fuzz:rs/mail_tnef",
       "layer": "fuzz",
       "suite": "fuzz-rs",
@@ -10904,6 +10988,12 @@
       "name": "escape_sbpl_path_rejects_relative_and_control_chars"
     },
     {
+      "id": "rust:graphein-confine::macos::fetcher_denies_network_and_all_roles_deny_fork",
+      "layer": "rust-unit",
+      "suite": "graphein-confine::macos",
+      "name": "fetcher_denies_network_and_all_roles_deny_fork"
+    },
+    {
       "id": "rust:graphein-confine::macos::indexer_query_is_strictly_read_only_and_offline",
       "layer": "rust-unit",
       "suite": "graphein-confine::macos",
@@ -11030,6 +11120,18 @@
       "name": "library_values_are_the_wire_values"
     },
     {
+      "id": "rust:graphein-crypto::main::bare_windows_process_fails_sandbox_self_check",
+      "layer": "rust-unit",
+      "suite": "graphein-crypto::main",
+      "name": "bare_windows_process_fails_sandbox_self_check"
+    },
+    {
+      "id": "rust:graphein-crypto::main::parse_action_handles_standalone_and_supervisor_forwarded_drop_flags",
+      "layer": "rust-unit",
+      "suite": "graphein-crypto::main",
+      "name": "parse_action_handles_standalone_and_supervisor_forwarded_drop_flags"
+    },
+    {
       "id": "rust:graphein-docscan::confined::bombs_stop_at_their_limits_confined",
       "layer": "rust-unit",
       "suite": "graphein-docscan::confined",
@@ -11144,6 +11246,18 @@
       "name": "nested_documents_stop_at_the_depth_limit"
     },
     {
+      "id": "rust:graphein-docscan::unpack::pdf_comment_separated_or_oversized_dict_before_asciihex_marks_skipped",
+      "layer": "rust-unit",
+      "suite": "graphein-docscan::unpack",
+      "name": "pdf_comment_separated_or_oversized_dict_before_asciihex_marks_skipped"
+    },
+    {
+      "id": "rust:graphein-docscan::unpack::pdf_comment_stream_does_not_skip_flate_launch_stream",
+      "layer": "rust-unit",
+      "suite": "graphein-docscan::unpack",
+      "name": "pdf_comment_stream_does_not_skip_flate_launch_stream"
+    },
+    {
       "id": "rust:graphein-docscan::unpack::pdf_expanded_view_appends_inflated_streams",
       "layer": "rust-unit",
       "suite": "graphein-docscan::unpack",
@@ -11154,6 +11268,12 @@
       "layer": "rust-unit",
       "suite": "graphein-docscan::unpack",
       "name": "pdf_png_predictor_stream_is_unpredicted_for_scanning"
+    },
+    {
+      "id": "rust:graphein-docscan::unpack::pdf_polyglot_docx_still_unpacks_zip_members",
+      "layer": "rust-unit",
+      "suite": "graphein-docscan::unpack",
+      "name": "pdf_polyglot_docx_still_unpacks_zip_members"
     },
     {
       "id": "rust:graphein-docscan::unpack::rtf_objdata_is_bounded",
@@ -11400,6 +11520,12 @@
       "layer": "rust-unit",
       "suite": "graphein-fetcher::ico",
       "name": "refuses_truncated_or_bad_ico"
+    },
+    {
+      "id": "rust:graphein-fetcher::ico::rejects_dib_dimension_bomb_before_allocating",
+      "layer": "rust-unit",
+      "suite": "graphein-fetcher::ico",
+      "name": "rejects_dib_dimension_bomb_before_allocating"
     },
     {
       "id": "rust:graphein-fetcher::psl::deep_hosts_and_long_labels",
@@ -11672,6 +11798,12 @@
       "name": "every_request_stays_inside_the_seccomp_allowlist"
     },
     {
+      "id": "rust:graphein-indexer::query::inflate_bounded_utf8_roundtrips_and_caps_zip_bomb",
+      "layer": "rust-unit",
+      "suite": "graphein-indexer::query",
+      "name": "inflate_bounded_utf8_roundtrips_and_caps_zip_bomb"
+    },
+    {
       "id": "rust:graphein-indexer::reclaim::a_file_the_reader_maps_is_unlinked_at_once_and_the_reader_keeps_reading",
       "layer": "rust-unit",
       "suite": "graphein-indexer::reclaim",
@@ -11942,6 +12074,18 @@
       "name": "jmap_sync_chains_mailbox_changes_and_get_in_one_post_and_gcs_destroyed_blobs"
     },
     {
+      "id": "rust:graphein-mail-core::jmap_session::sse_request_rejects_crlf_smuggling_non_https_userinfo_and_bad_auth",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::jmap_session",
+      "name": "sse_request_rejects_crlf_smuggling_non_https_userinfo_and_bad_auth"
+    },
+    {
+      "id": "rust:graphein-mail-core::jmap_session::sse_response_rejects_unterminated_16k_headers",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::jmap_session",
+      "name": "sse_response_rejects_unterminated_16k_headers"
+    },
+    {
       "id": "rust:graphein-mail-core::journal_chaos::causal_journal_same_message_chains_and_empty_trash_preserve_replay_integrity",
       "layer": "rust-unit",
       "suite": "graphein-mail-core::journal_chaos",
@@ -12018,6 +12162,12 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::outbox_service",
       "name": "jmap_outbox_scheduled_submission_sends_rfc8621_send_at"
+    },
+    {
+      "id": "rust:graphein-mail-core::outgoing_protection::split_message_handles_multibyte_utf8_header_names",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::outgoing_protection",
+      "name": "split_message_handles_multibyte_utf8_header_names"
     },
     {
       "id": "rust:graphein-mail-core::parse_guard::disarm_all_clears_active_slots_and_blocks_new_begins",
@@ -12180,6 +12330,12 @@
       "layer": "rust-unit",
       "suite": "graphein-mail-core::segmenter",
       "name": "wrapped_and_localized_attribution"
+    },
+    {
+      "id": "rust:graphein-mail-core::server_caps::multibyte_utf8_ehlo_lines_do_not_panic",
+      "layer": "rust-unit",
+      "suite": "graphein-mail-core::server_caps",
+      "name": "multibyte_utf8_ehlo_lines_do_not_panic"
     },
     {
       "id": "rust:graphein-mail-core::server_caps::supports_server_scheduled_send_reflects_futurerelease_and_jmap",
@@ -12500,6 +12656,12 @@
       "name": "fit_keeps_aspect_and_bounds"
     },
     {
+      "id": "rust:graphein-previewer::decode::limits_enforced_before_png_animation_probe",
+      "layer": "rust-unit",
+      "suite": "graphein-previewer::decode",
+      "name": "limits_enforced_before_png_animation_probe"
+    },
+    {
       "id": "rust:graphein-previewer::decode::sniff_uses_magic_only",
       "layer": "rust-unit",
       "suite": "graphein-previewer::decode",
@@ -12584,6 +12746,12 @@
       "name": "deterministic_webcrypto_ecdh_hkdf_vector"
     },
     {
+      "id": "rust:graphein-relay::crypto::gdrp2_authenticates_header_flags_and_verifies_declared_size",
+      "layer": "rust-unit",
+      "suite": "graphein-relay::crypto",
+      "name": "gdrp2_authenticates_header_flags_and_verifies_declared_size"
+    },
+    {
       "id": "rust:graphein-relay::crypto::rejects_wrong_key_wrong_pin_tampering_and_truncation",
       "layer": "rust-unit",
       "suite": "graphein-relay::crypto",
@@ -12614,10 +12782,10 @@
       "name": "dyson_disk_quota_and_max_files_race_16_threads"
     },
     {
-      "id": "rust:graphein-relay::dyson_torture::dyson_gdrp1_header_validation_multi_tenant_and_csp_hardening",
+      "id": "rust:graphein-relay::dyson_torture::dyson_gdrp2_header_validation_multi_tenant_and_csp_hardening",
       "layer": "rust-unit",
       "suite": "graphein-relay::dyson_torture",
-      "name": "dyson_gdrp1_header_validation_multi_tenant_and_csp_hardening"
+      "name": "dyson_gdrp2_header_validation_multi_tenant_and_csp_hardening"
     },
     {
       "id": "rust:graphein-relay::dyson_torture::dyson_http_request_smuggling_and_malformed_fuzz",
@@ -12998,6 +13166,12 @@
       "name": "import_pkcs12_roundtrips_modern_pbes2_and_legacy_rc2_40"
     },
     {
+      "id": "rust:mail-mime::pkcs12::pbes2_rejects_huge_key_length_and_enforces_kdf_budget",
+      "layer": "rust-unit",
+      "suite": "mail-mime::pkcs12",
+      "name": "pbes2_rejects_huge_key_length_and_enforces_kdf_budget"
+    },
+    {
       "id": "rust:mail-mime::pkcs12::pbkdf2_rfc6070_test_vector",
       "layer": "rust-unit",
       "suite": "mail-mime::pkcs12",
@@ -13058,16 +13232,40 @@
       "name": "decodes_minimal_tnef_with_attachment"
     },
     {
+      "id": "rust:mail-mime::tnef::inflate_rtf_rejects_short_comp_size_without_panicking",
+      "layer": "rust-unit",
+      "suite": "mail-mime::tnef",
+      "name": "inflate_rtf_rejects_short_comp_size_without_panicking"
+    },
+    {
       "id": "rust:mail-mime::tnef::rejects_bad_magic_and_bad_checksum",
       "layer": "rust-unit",
       "suite": "mail-mime::tnef",
       "name": "rejects_bad_magic_and_bad_checksum"
     },
     {
+      "id": "rust:mail-mime::tree::digest_html_truncation_handles_multibyte_utf8_at_512k_boundary",
+      "layer": "rust-unit",
+      "suite": "mail-mime::tree",
+      "name": "digest_html_truncation_handles_multibyte_utf8_at_512k_boundary"
+    },
+    {
+      "id": "rust:mail-mime::verifier::dfs_chain_bounds_20_cross_signed_intermediates_to_milliseconds",
+      "layer": "rust-unit",
+      "suite": "mail-mime::verifier",
+      "name": "dfs_chain_bounds_20_cross_signed_intermediates_to_milliseconds"
+    },
+    {
       "id": "rust:mail-mime::verifier::mozilla_email_roots_are_embedded_and_parsed",
       "layer": "rust-unit",
       "suite": "mail-mime::verifier",
       "name": "mozilla_email_roots_are_embedded_and_parsed"
+    },
+    {
+      "id": "rust:mail-mime::verifier::parse_content_type_is_quote_aware_and_decode_transfer_body_is_capped",
+      "layer": "rust-unit",
+      "suite": "mail-mime::verifier",
+      "name": "parse_content_type_is_quote_aware_and_decode_transfer_body_is_capped"
     },
     {
       "id": "rust:mail-mime::verifier::rfc822_name_constraints_use_last_at_and_reject_unquoted_multi_at",
@@ -13130,16 +13328,40 @@
       "name": "expands_rrule_with_byday_bymonth_exdate_and_rdate"
     },
     {
+      "id": "rust:mail-proto::ical::rejects_sub_daily_and_ancient_hostile_rrules_promptly",
+      "layer": "rust-unit",
+      "suite": "mail-proto::ical",
+      "name": "rejects_sub_daily_and_ancient_hostile_rrules_promptly"
+    },
+    {
+      "id": "rust:mail-proto::ical::strip_mailto_handles_multibyte_utf8_without_panicking",
+      "layer": "rust-unit",
+      "suite": "mail-proto::ical",
+      "name": "strip_mailto_handles_multibyte_utf8_without_panicking"
+    },
+    {
       "id": "rust:mail-proto::ical::unfolds_parses_vtimezone_vevent_valarm_and_roundtrips",
       "layer": "rust-unit",
       "suite": "mail-proto::ical",
       "name": "unfolds_parses_vtimezone_vevent_valarm_and_roundtrips"
     },
     {
+      "id": "rust:mail-proto::imap::append_and_uid_store_reject_crlf_and_paren_in_flags",
+      "layer": "rust-unit",
+      "suite": "mail-proto::imap",
+      "name": "append_and_uid_store_reject_crlf_and_paren_in_flags"
+    },
+    {
       "id": "rust:mail-proto::imap::fetch_uids_by_seq_extracts_all_uids",
       "layer": "rust-unit",
       "suite": "mail-proto::imap",
       "name": "fetch_uids_by_seq_extracts_all_uids"
+    },
+    {
+      "id": "rust:mail-proto::imap::literal_256mib_eof_does_not_preallocate_and_literal_flood_is_rejected",
+      "layer": "rust-unit",
+      "suite": "mail-proto::imap",
+      "name": "literal_256mib_eof_does_not_preallocate_and_literal_flood_is_rejected"
     },
     {
       "id": "rust:mail-proto::imap::malformed_utf8_untagged_lines_do_not_panic",
@@ -13262,6 +13484,12 @@
       "name": "http1_exchange_handles_chunked_and_custom_caldav_method"
     },
     {
+      "id": "rust:mail-proto::tls_http::non_public_ip_and_host_cover_ipv4_mapped_ipv6_and_zero_net",
+      "layer": "rust-unit",
+      "suite": "mail-proto::tls_http",
+      "name": "non_public_ip_and_host_cover_ipv4_mapped_ipv6_and_zero_net"
+    },
+    {
       "id": "rust:mail-proto::tls_http::redirect_guard_blocks_ssrf_and_scheme_downgrade",
       "layer": "rust-unit",
       "suite": "mail-proto::tls_http",
@@ -13274,10 +13502,28 @@
       "name": "marks_remote_photo_url_unusable_and_roundtrips_export_with_png"
     },
     {
+      "id": "rust:mail-proto::vcard::multibyte_utf8_email_and_tel_do_not_panic",
+      "layer": "rust-unit",
+      "suite": "mail-proto::vcard",
+      "name": "multibyte_utf8_email_and_tel_do_not_panic"
+    },
+    {
       "id": "rust:mail-proto::vcard::streams_vcard_with_photo_span_qp_and_unfolding",
       "layer": "rust-unit",
       "suite": "mail-proto::vcard",
       "name": "streams_vcard_with_photo_span_qp_and_unfolding"
+    },
+    {
+      "id": "rust:mail-signals::attachments::macos_auto_exec_and_windows_appref_ms_extensions_are_active",
+      "layer": "rust-unit",
+      "suite": "mail-signals::attachments",
+      "name": "macos_auto_exec_and_windows_appref_ms_extensions_are_active"
+    },
+    {
+      "id": "rust:mail-signals::links::utf8_multibyte_domain_tokens_do_not_panic",
+      "layer": "rust-unit",
+      "suite": "mail-signals::links",
+      "name": "utf8_multibyte_domain_tokens_do_not_panic"
     },
     {
       "id": "rust:mail-signals::phish_corpus::bench_computes_signals",
@@ -13290,6 +13536,12 @@
       "layer": "rust-unit",
       "suite": "mail-signals::phish_corpus",
       "name": "computes_signals_for_every_phish_bench_fixture"
+    },
+    {
+      "id": "rust:mail-signals::server_trust::internal_address_handles_multibyte_utf8_without_panicking",
+      "layer": "rust-unit",
+      "suite": "mail-signals::server_trust",
+      "name": "internal_address_handles_multibyte_utf8_without_panicking"
     },
     {
       "id": "rust:mail-signals::tests::attachments_sniff_double_ext_mismatch_and_zip",
@@ -13398,6 +13650,12 @@
       "layer": "rust-unit",
       "suite": "mail-signals::tests",
       "name": "urls_parsing_and_ipv4_forms"
+    },
+    {
+      "id": "rust:mail-signals::urls::utf8_multibyte_inputs_do_not_panic_on_prefix_checks",
+      "layer": "rust-unit",
+      "suite": "mail-signals::urls",
+      "name": "utf8_multibyte_inputs_do_not_panic_on_prefix_checks"
     }
   ]
 }
